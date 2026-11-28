@@ -835,6 +835,14 @@
    "editions": [
     "2026-11-28-morning"
    ]
+  },
+  {
+   "text": "Why do bananas wear sunscreen? Because they peel!",
+   "normalized": "why do bananas wear sunscreen because they peel",
+   "first_used": "2026-11-28",
+   "editions": [
+    "2026-11-28-evening"
+   ]
   }
  ],
  "quotes": [
@@ -1806,6 +1814,15 @@
    "first_used": "2026-11-28",
    "editions": [
     "2026-11-28-morning"
+   ]
+  },
+  {
+   "text": "“There is nothing either good or bad but thinking makes it so.”",
+   "attribution": "William Shakespeare, Hamlet, Act 2, Scene 2 (Hamlet to Rosencrantz); text checked against the Folger Shakespeare Library",
+   "normalized": "there is nothing either good or bad but thinking makes it so",
+   "first_used": "2026-11-28",
+   "editions": [
+    "2026-11-28-evening"
    ]
   }
  ]

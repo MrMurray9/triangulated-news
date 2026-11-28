@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-28T06:16-06:00",
+ "updated": "2026-11-28T16:12-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -9650,6 +9650,105 @@
    "topic": "oilers at seattle kraken saturday rematch climate pledge arena after 4-2 loss kakko two goals fifth straight loss",
    "headline": "Edmonton Oilers at Seattle Kraken",
    "id": "story-2026-11-28-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "onion lake cree nation treaty 6 challenge alberta sovereignty within a united canada act struck justice grant dunlop court of king's bench",
+   "headline": "A judge throws out Onion Lake Cree Nation’s Treaty 6 challenge to Alberta’s sovereignty act, calling its claims hypothetical",
+   "id": "story-2026-11-28-pm-onion-lake-sovereignty-act-challenge-struck",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "danielle smith keynote ucp agm unity speech separatists boo big tent land acknowledgements resolution vote",
+   "headline": "Separatists boo as Smith tells 8,500 UCP members a split party hands Nenshi the next election",
+   "id": "story-2026-11-28-pm-smith-unity-speech-boos-ucp-agm",
+   "returning": true
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "24 sussex drive prime minister residence renovation seven design build teams shortlisted royal architectural institute winner canada day 2027",
+   "headline": "Seven Canadian architect-and-builder teams make the shortlist to rebuild 24 Sussex, empty since 2015",
+   "id": "story-2026-11-28-pm-24-sussex-seven-teams-shortlisted",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ccgs donjek canadian coast guard first arctic offshore patrol ship irving shipbuilding halifax delivered sermilik",
+   "headline": "The Coast Guard takes delivery of the Halifax-built CCGS Donjek, its first Arctic and offshore patrol ship",
+   "id": "story-2026-11-28-pm-ccgs-donjek-first-coast-guard-arctic-patrol-ship",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "world",
+   "topic": "afghanistan kunar asadabad explosion beside middle school mining explosives depot negligence students killed injured",
+   "headline": "Mining explosives stored beside a school blow up in eastern Afghanistan, killing at least 10 students and injuring about 110",
+   "id": "story-2026-11-28-pm-kunar-school-blast-mining-explosives",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "world",
+   "topic": "itlos tribunal law of the sea rejects argentina request halt sea lion oil project falkland islands malvinas sovereignty 18-3",
+   "headline": "A UN sea-law tribunal votes 18–3 against Argentina’s bid to halt oil drilling off the Falklands",
+   "id": "story-2026-11-28-pm-itlos-rejects-argentina-falklands-sea-lion",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "business",
+   "topic": "black friday us online spending record 13.1 billion adobe analytics ai referred traffic conversion cyber week",
+   "headline": "Americans spend a record US$13.1 billion online on Black Friday, and shoppers sent by AI chatbots buy far more often",
+   "id": "story-2026-11-28-pm-black-friday-online-record-13-1-billion-ai-shoppers",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "science",
+   "topic": "hkust trans-interface engineering nanolinks perovskite solar cell 27 percent efficiency 1400 hours stability nature photonics",
+   "headline": "Science corner: Hong Kong engineers “stitch” solar-cell layers together with nano-links, and the cells keep working for 1,400 hours",
+   "id": "story-2026-11-28-pm-hkust-nanolinked-perovskite-solar-cells",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "apple removes minimax talkie ai companion app store child safety sexual content abc tbij investigation blocked australia uk",
+   "headline": "Apple pulls the AI companion app Talkie worldwide after reporters find its chatbots sending sexual messages to children",
+   "id": "story-2026-11-28-pm-talkie-companion-chatbot-pulled-app-store",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "kristen knutson kayla files fictional mother-in-law susan thanksgiving email no desserts please kayla viral comedy",
+   "headline": "“NO DESSERTS, PLEASE, KAYLA”: a fake mother-in-law’s bossy Thanksgiving email wins millions of fans, and many take her side",
+   "id": "story-2026-11-28-pm-susan-kayla-no-desserts-email-comedy",
+   "returning": false
+  },
+  {
+   "date": "2026-11-28",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers at seattle kraken saturday night back-to-back rematch five-game losing streak",
+   "headline": "Edmonton Oilers at Seattle Kraken",
+   "id": "story-2026-11-28-pm-oilers-next",
    "returning": false
   }
  ]
