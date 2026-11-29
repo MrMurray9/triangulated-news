@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-11-29T06:12-06:00",
+ "updated": "2026-11-29T16:10-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -850,6 +850,14 @@
    "first_used": "2026-11-29",
    "editions": [
     "2026-11-29-morning"
+   ]
+  },
+  {
+   "text": "Why did the snowflake break up with the raindrop? It needed some space to chill.",
+   "normalized": "why did the snowflake break up with the raindrop it needed some space to chill",
+   "first_used": "2026-11-29",
+   "editions": [
+    "2026-11-29-evening"
    ]
   }
  ],
@@ -1840,6 +1848,15 @@
    "first_used": "2026-11-29",
    "editions": [
     "2026-11-29-morning"
+   ]
+  },
+  {
+   "text": "“We are all in the gutter, but some of us are looking at the stars.”",
+   "attribution": "Oscar Wilde, Lady Windermere's Fan (1892), Act III (Lord Darlington); text checked against Wikisource and Standard Ebooks",
+   "normalized": "we are all in the gutter but some of us are looking at the stars",
+   "first_used": "2026-11-29",
+   "editions": [
+    "2026-11-29-evening"
    ]
   }
  ]

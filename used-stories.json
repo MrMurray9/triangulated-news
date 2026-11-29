@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-29T06:12-06:00",
+ "updated": "2026-11-29T16:08-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -9848,6 +9848,114 @@
    "topic": "oilers home vs buffalo sabres tuesday after overtime win in seattle ends five-game skid",
    "headline": "Buffalo Sabres at Edmonton Oilers",
    "id": "story-2026-11-29-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta 38.5 million emergency health services 16 ambulances 24-7 coverage drayton valley lloydminster central communications centre paramedic training",
+   "headline": "Alberta puts $38.5 million into 16 more ambulances, and Edmonton, St. Albert and Sherwood Park are among those getting extra crews",
+   "id": "story-2026-11-29-pm-ems-16-ambulances-38m",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "smith clarifies lagrange abortion comments no review only third-trimester statistics ndp hoffman",
+   "headline": "Smith says Alberta will not change abortion access, and the only thing being checked is whether rare third-trimester abortions happen here",
+   "id": "story-2026-11-29-pm-smith-only-third-trimester-check",
+   "returning": true
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "health canada recall lock de-icer winter proof kleen-flo motomaster prestone recochem leak ethanol fire hazard 416480",
+   "headline": "Check the glovebox: 416,000 small bottles of lock de-icer sold this fall are recalled because they can leak flammable ethanol",
+   "id": "story-2026-11-29-pm-lock-deicer-recall-416k",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "world",
+   "topic": "israel security cabinet approves international stabilization force isf pilot gaza disarm hamas kosovo albania morocco board of peace ben-gvir",
+   "headline": "Israel lets a first, 4,000-strong international force into Gaza with one job: disarming Hamas",
+   "id": "story-2026-11-29-pm-israel-oks-gaza-isf-pilot",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "world",
+   "topic": "houthis seven-point ceasefire proposal saudi arabia oman mediation al-mashat al-maliki un roadmap aden red line ras isa",
+   "headline": "The Houthis say they’ve offered Saudi Arabia a seven-point truce through Oman, and Riyadh replies the war can end “tomorrow” under the UN plan",
+   "id": "story-2026-11-29-pm-houthis-seven-point-truce-offer",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "world",
+   "topic": "spain election result pp wins 132 seats vox 53 majority feijoo sanchez concedes turnout 79.6",
+   "headline": "Spain swings right: Feijóo’s PP wins, and with Vox it has a clear majority, ending Sánchez’s eight years in power",
+   "id": "story-2026-11-29-pm-spain-pp-vox-majority-result",
+   "returning": true
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "business",
+   "topic": "mda space completes acquisition blue canyon technologies rtx 620 million mda space usa denver defence satellites",
+   "headline": "MDA Space, the Canadarm maker, closes its US$620-million purchase of Colorado satellite builder Blue Canyon",
+   "id": "story-2026-11-29-pm-mda-closes-blue-canyon",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "business",
+   "topic": "verizon talks buy fidium fiber broadband 6 billion searchlight capital bcimc british columbia investment management",
+   "headline": "Verizon is in talks to buy fibre provider Fidium for about US$6 billion, and a B.C. pension manager is one of the sellers",
+   "id": "story-2026-11-29-pm-verizon-fidium-talks",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science huazhong university lead sulfide pbs infrared imager grown directly on readout chip chemical bath deposition monolithic in situ integration nature",
+   "headline": "Science corner: Wuhan engineers grow an infrared camera sensor straight onto its chip from a room-temperature bath, skipping a fiddly bonding step",
+   "id": "story-2026-11-29-pm-pbs-infrared-grown-on-chip",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "sap confirms security incident github project granite stolen employee tokens source code der spiegel possibly ai-assisted signing keys",
+   "headline": "SAP confirms a break-in on its GitHub, where attackers reportedly used stolen staff tokens, and possibly AI tools, to copy and alter code",
+   "id": "story-2026-11-29-pm-sap-github-breach-project-granite",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral man mohit climbs street light rescue dog fell from balcony jaago ceremony ghar ke kalesh",
+   "headline": "A dog tumbles off a balcony and gets stuck up a streetlight, so a wedding guest named Mohit climbs up and carries it down",
+   "id": "story-2026-11-29-pm-streetlight-dog-rescue-climb",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers home tuesday buffalo sabres start of homestand capitals thursday doors 6 pm",
+   "headline": "Buffalo Sabres at Edmonton Oilers",
+   "id": "story-2026-11-29-pm-oilers-next",
    "returning": false
   }
  ]
