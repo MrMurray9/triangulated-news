@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-11-28T06:17-06:00",
+ "updated": "2026-11-29T06:12-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -842,6 +842,14 @@
    "first_used": "2026-11-28",
    "editions": [
     "2026-11-28-evening"
+   ]
+  },
+  {
+   "text": "How do you know when the moon has had enough to eat? When it's full!",
+   "normalized": "how do you know when the moon has had enough to eat when its full",
+   "first_used": "2026-11-29",
+   "editions": [
+    "2026-11-29-morning"
    ]
   }
  ],
@@ -1823,6 +1831,15 @@
    "first_used": "2026-11-28",
    "editions": [
     "2026-11-28-evening"
+   ]
+  },
+  {
+   "text": "“No space of regret can make amends for one life’s opportunity misused!”",
+   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave One (Marley's Ghost to Scrooge); text checked against Shmoop's full text and the Dickens Project (UC Santa Cruz)",
+   "normalized": "no space of regret can make amends for one lifes opportunity misused",
+   "first_used": "2026-11-29",
+   "editions": [
+    "2026-11-29-morning"
    ]
   }
  ]

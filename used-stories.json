@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-28T16:12-06:00",
+ "updated": "2026-11-29T06:12-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -9749,6 +9749,114 @@
    "topic": "oilers at seattle kraken saturday night back-to-back rematch five-game losing streak",
    "headline": "Edmonton Oilers at Seattle Kraken",
    "id": "story-2026-11-28-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton blatchford urban reserve kehewin executive committee pause framework land sale",
+   "headline": "Edmonton pauses Kehewin’s plan for the city’s first urban reserve, in Blatchford, while it writes rules for selling land",
+   "id": "story-2026-11-29-am-blatchford-urban-reserve-paused",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "ucp agm unity slate sweeps eight board seats resolutions end land acknowledgements washrooms blackfoot confederacy",
+   "headline": "Smith’s “unity” slate wins all eight UCP board seats, and members vote to end government land acknowledgements",
+   "id": "story-2026-11-29-am-ucp-unity-slate-sweeps-board",
+   "returning": true
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "quebec court of appeal oath to the king mnas bill 4 ruling monday national assembly protest",
+   "headline": "Quebec’s Court of Appeal rules Monday on whether MNAs can sit without swearing allegiance to the King, a day before the legislature returns",
+   "id": "story-2026-11-29-am-quebec-oath-king-appeal-ruling-monday",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "saskatchewan union of nurses sun strike vote mobility clause wages nurse-to-patient ratios saho",
+   "headline": "Saskatchewan nurses begin five days of strike balloting Monday, their first step toward job action since 2008",
+   "id": "story-2026-11-29-am-sask-nurses-strike-ballot-begins",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "world",
+   "topic": "spain snap general election voting sanchez feijoo pp vox abascal housing",
+   "headline": "Spaniards go to the polls today, and surveys suggest the conservatives and far-right Vox could oust Sánchez",
+   "id": "story-2026-11-29-am-spain-goes-to-the-polls",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "world",
+   "topic": "albania tirana protest clashes edi rama resign independence day tear gas",
+   "headline": "Albania’s Independence Day turns violent as thousands in Tirana demand Prime Minister Edi Rama resign",
+   "id": "story-2026-11-29-am-albania-independence-day-clashes",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "business",
+   "topic": "akipia michal strnad buys insolvent german car lock maker kiekert",
+   "headline": "Czech billionaire Michal Strnad’s AKIPIA buys Kiekert, the insolvent German firm that invented central locking",
+   "id": "story-2026-11-29-am-akipia-buys-kiekert-car-locks",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science uganda mrna vaccine trial bundibugyo moderna mrna-1469 children uvri",
+   "headline": "Science corner: Uganda begins Africa’s first trial of an mRNA vaccine, aimed at the Bundibugyo virus, and it will include children",
+   "id": "story-2026-11-29-am-uganda-mrna-bundibugyo-vaccine-trial",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "japan revise ai law penalties frontier ai providers report serious incidents inspections",
+   "headline": "Japan plans to make top AI providers report serious incidents, with penalties for ignoring government orders",
+   "id": "story-2026-11-29-am-japan-ai-law-penalties-draft",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral jeddah security guard ali al-qarni saves boy from oncoming truck cctv",
+   "headline": "A Jeddah security worker sprints into traffic and pulls a small boy clear, seconds before a truck rolls past",
+   "id": "story-2026-11-29-am-jeddah-guard-saves-boy-from-truck",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral barn owl trust owls in towels wrap owl tutorial 24 million views dartmoor",
+   "headline": "A Devon charity’s calm lesson on wrapping a barn owl in a towel becomes a 24-million-view hit",
+   "id": "story-2026-11-29-am-barn-owl-towel-wrap-clip",
+   "returning": false
+  },
+  {
+   "date": "2026-11-29",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers home vs buffalo sabres tuesday after overtime win in seattle ends five-game skid",
+   "headline": "Buffalo Sabres at Edmonton Oilers",
+   "id": "story-2026-11-29-am-oilers-next",
    "returning": false
   }
  ]
