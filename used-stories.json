@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-30T06:13-06:00",
+ "updated": "2026-11-30T16:13-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10109,6 +10109,159 @@
    "topic": "oilers home tuesday buffalo sabres homestand opener rested capitals thursday hyman out",
    "headline": "Buffalo Sabres at Edmonton Oilers",
    "id": "story-2026-11-30-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "calgary stage 4 outdoor water restrictions extended into week of dec 7 bearspaw south feeder main valve welding worker safety airdrie",
+   "headline": "Calgary’s water limits now last into next week: a valve near unfinished welding on the old feeder main raised a worker-safety risk",
+   "id": "story-2026-11-30-pm-calgary-water-limits-into-next-week",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "smith tells kinew focus on manitoba equalization bill 21 quebec secularism notwithstanding clause legislative racism",
+   "headline": "Smith tells Manitoba’s Kinew to mind his own province after he calls Quebec’s secularism law racist and sexist",
+   "id": "story-2026-11-30-pm-kinew-told-to-focus-on-manitoba",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canada-led defence security and resilience bank dsrb charter signed luxembourg nine nations champagne 100 billion euros",
+   "headline": "Nine countries sign the charter for the Canada-led Defence, Security and Resilience Bank, but big economies stay out for now",
+   "id": "story-2026-11-30-pm-defence-bank-charter-luxembourg",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "quebec court of appeal suspends oath to king order mnas sit national assembly dec 1 weitzman st-pierre plamondon",
+   "headline": "Appeal judge lifts the oath order, so PQ members can sit Tuesday without pledging loyalty to the Crown",
+   "id": "story-2026-11-30-pm-pq-members-sit-tuesday-no-oath",
+   "returning": true
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "world",
+   "topic": "sarkozy appeal court upholds five-year sentence libya gadhafi campaign financing criminal conspiracy court of cassation",
+   "headline": "Sarkozy loses his appeal and keeps a five-year sentence over Libyan campaign money, but stays free while he goes to France’s top court",
+   "id": "story-2026-11-30-pm-sarkozy-loses-libya-appeal",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "world",
+   "topic": "sweden riksdag kristersson second term prime minister center party switches minority government sweden democrats",
+   "headline": "Sweden’s parliament gives Ulf Kristersson a second term, 78 days after his bloc narrowly lost the election, as the Centre Party switches sides",
+   "id": "story-2026-11-30-pm-kristersson-second-term-riksdag",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "world",
+   "topic": "lebanon arrests bassam al-hassan assad general 2013 ghouta chemical attack french warrant austin tice",
+   "headline": "Lebanon arrests Bassam al-Hassan, an Assad-era general wanted by France over the 2013 Ghouta chemical attack",
+   "id": "story-2026-11-30-pm-lebanon-arrests-ghouta-general",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "business",
+   "topic": "statistics canada third quarter gdp 2.2 per cent annualized beats forecast september decline bank of canada rate hike december 9",
+   "headline": "Canada’s economy grows at a 2.2% pace in the third quarter, beating forecasts and firming bets on a Bank of Canada hike next week",
+   "id": "story-2026-11-30-pm-q3-gdp-beats-rate-hike-bets",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "business",
+   "topic": "lvmh louis vuitton ceo pietro beccari steps down damien bertrand january 2027 sliding sales luxury",
+   "headline": "LVMH replaces Louis Vuitton’s CEO after more than two years of slipping sales, naming deputy Damien Bertrand from January",
+   "id": "story-2026-11-30-pm-louis-vuitton-bertrand-ceo",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "science",
+   "topic": "university of toronto bullvalene rubik's cube molecule stretchable conductive plastic semiconductor canadian light source helen tran",
+   "headline": "Science corner: a shape-shifting “Rubik’s Cube” molecule lets a plastic semiconductor stretch twice as far without cracking",
+   "id": "story-2026-11-30-pm-bullvalene-stretchy-semiconductor",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "uk prime minister burnham ai tipping point dwp pensions cyberattack ai-enabled ai security institute letter g20 compact",
+   "headline": "Britain’s PM says AI is at a “tipping point” after confirming a weekend hack of the pensions department was AI-enabled",
+   "id": "story-2026-11-30-pm-burnham-tipping-point-dwp-hack",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "amodei essay delays next model pretraining six weeks 14-day wait recursive self-improvement speed limit openai altman superintelligence limits",
+   "headline": "Amodei delays his company’s next AI model by six weeks and asks for a legal “speed limit” on AI building AI, and OpenAI echoes the call",
+   "id": "story-2026-11-30-pm-amodei-delays-model-speed-limit",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral tennessee highway patrol trooper skyler kearney thanksgiving meal man in rain claiborne county facebook photo rachel webb",
+   "headline": "A Tennessee trooper brings a man walking in the rain a Thanksgiving plate, then sits down on the sidewalk to eat with him",
+   "id": "story-2026-11-30-pm-trooper-shares-thanksgiving-meal",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral air india cabin crew kirti sings mere dholna with shreya ghoshal mid-air instagram",
+   "headline": "An Air India flight attendant asks Shreya Ghoshal for a song, and the star joins her in a hushed mid-air “Mere Dholna” duet",
+   "id": "story-2026-11-30-pm-air-india-crew-duet-shreya-ghoshal",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral mumbai chai tea seller arun walks 25 km daily saves 1.05 lakh motorcycle father fatehpur humans of bombay instagram",
+   "headline": "A Mumbai chai seller walks 25 km a day selling ₹10 cups, saves ₹1.05 lakh, and buys his father a motorcycle",
+   "id": "story-2026-11-30-pm-chai-seller-walks-25km-bike-father",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral united airlines flight crew carries sleeping toddlers mom of three st louis ground stop dixie lynn photo",
+   "headline": "Two off-duty flight attendants carry a mom’s sleeping twins off a late flight while the pilots haul her bags",
+   "id": "story-2026-11-30-pm-united-crew-carries-sleeping-kids",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers home tuesday buffalo sabres homestand capitals thursday",
+   "headline": "Buffalo Sabres at Edmonton Oilers",
+   "id": "story-2026-11-30-pm-oilers-next",
    "returning": false
   }
  ]

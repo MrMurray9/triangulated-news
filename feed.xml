@@ -5,8 +5,127 @@
     <link>https://mrmurray9.github.io/triangulated-news/</link>
     <description>Daily news digest — stories confirmed by multiple independent outlets, each with a Community Note and, where available, a verified YouTube news clip. Includes Joke of the day and Quote of the day on the homepage. Wire reprints count as one. Sources exclude BBC, CNN, CBC, and Radio-Canada. Viral on social highlights confirmed true videos circulating worldwide, plus select claim checks.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:13:00 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:13:00 -0600</lastBuildDate>
     <atom:link href="https://mrmurray9.github.io/triangulated-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jaryd’s News — Monday, November 30, 2026 (evening edition)</title>
+      <link>https://mrmurray9.github.io/triangulated-news/</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/edition</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Evening edition: Calgary’s water limits extended; Smith and Kinew spar over Bill 21; nine countries sign the Canada-led defence bank charter; Quebec MNAs sit without the oath; Sarkozy loses his appeal; Kristersson gets a second term; Lebanon arrests an Assad-era general; Q3 GDP beats forecasts; a new Louis Vuitton CEO; a stretchy Rubik’s Cube molecule; Burnham’s AI warning; Amodei’s model delay; four feel-good viral stories; and Edmonton events.</description>
+    </item>
+    <item>
+      <title>Calgary’s water limits now last into next week: a valve near unfinished welding on the old feeder main raised a worker-safety risk</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-calgary-water-limits-into-next-week</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-calgary-water-limits-into-next-week</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Crews began refilling the original Bearspaw South feeder main on the weekend so it could carry water again while the new pipe is finished. They stopped after a fresh safety assessment found that if a nearby valve failed while the pipe was full, workers still welding there could be in danger (City of Calgary; CityNews Calgary).</description>
+    </item>
+    <item>
+      <title>Smith tells Manitoba’s Kinew to mind his own province after he calls Quebec’s secularism law racist and sexist</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-kinew-told-to-focus-on-manitoba</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-kinew-told-to-focus-on-manitoba</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Manitoba Premier Wab Kinew doubled down Monday on his criticism of Quebec’s Bill 21, calling it the “No. 1 moral issue in Canada” in his legislature and saying the law is both racist and sexist (The Canadian Press; Winnipeg Free Press).</description>
+    </item>
+    <item>
+      <title>Nine countries sign the charter for the Canada-led Defence, Security and Resilience Bank, but big economies stay out for now</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-defence-bank-charter-luxembourg</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-defence-bank-charter-luxembourg</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Canada, Albania, Belgium, Greece, Latvia, Luxembourg, Romania, Turkey and Ukraine signed the founding charter in Luxembourg on Monday. Lithuania attended and plans to join once its internal steps are done (Reuters via Global News; Defense News).</description>
+    </item>
+    <item>
+      <title>Appeal judge lifts the oath order, so PQ members can sit Tuesday without pledging loyalty to the Crown</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-pq-members-sit-tuesday-no-oath</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-pq-members-sit-tuesday-no-oath</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Weitzman let the Parti Québécois government appeal the lower-court ruling and paused the part that required the oath, pointing to the “unprecedented situation” of the legislature opening Dec. 1 (Montreal Gazette; The Globe and Mail).</description>
+    </item>
+    <item>
+      <title>Sarkozy loses his appeal and keeps a five-year sentence over Libyan campaign money, but stays free while he goes to France’s top court</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-sarkozy-loses-libya-appeal</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-sarkozy-loses-libya-appeal</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>The Paris Court of Appeal upheld Nicolas Sarkozy’s conviction for criminal conspiracy over efforts to get money from Moammar Gadhafi’s regime for his 2007 presidential run. It confirmed the five-year term but didn’t order him back to prison (AP via Los Angeles Times; Hespress/AFP).</description>
+    </item>
+    <item>
+      <title>Sweden’s parliament gives Ulf Kristersson a second term, 78 days after his bloc narrowly lost the election, as the Centre Party switches sides</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-kristersson-second-term-riksdag</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-kristersson-second-term-riksdag</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Kristersson needed only to avoid a majority voting against him in the 349-seat Riksdag. He got 127 votes in favour and 158 against, with 63 abstentions (AP via Los Angeles Times).</description>
+    </item>
+    <item>
+      <title>Lebanon arrests Bassam al-Hassan, an Assad-era general wanted by France over the 2013 Ghouta chemical attack</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-lebanon-arrests-ghouta-general</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-lebanon-arrests-ghouta-general</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Maj. Gen. Bassam al-Hassan, a former top aide to ousted Syrian president Bashar Assad, was arrested in Lebanon over his alleged role in the 2013 chemical weapons attack near Damascus that killed hundreds of people, judicial and security officials said (AP via The Hamilton Spectator; Times of Israel).</description>
+    </item>
+    <item>
+      <title>Canada’s economy grows at a 2.2% pace in the third quarter, beating forecasts and firming bets on a Bank of Canada hike next week</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-q3-gdp-beats-rate-hike-bets</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-q3-gdp-beats-rate-hike-bets</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Statistics Canada said real GDP rose at a 2.2% annualized rate from July to September, ahead of economists’ 1.5% forecast and the Bank of Canada’s 2% estimate. The second quarter was revised up to 4.1% (The Canadian Press via Winnipeg Free Press; Reuters).</description>
+    </item>
+    <item>
+      <title>LVMH replaces Louis Vuitton’s CEO after more than two years of slipping sales, naming deputy Damien Bertrand from January</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-louis-vuitton-bertrand-ceo</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-louis-vuitton-bertrand-ceo</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Pietro Beccari will hand the CEO job at LVMH’s biggest brand to Damien Bertrand on Jan. 1, 2027. Beccari stays as Louis Vuitton’s chairman and as head of LVMH Fashion Group (Il Sole 24 Ore; Oui Speak Fashion).</description>
+    </item>
+    <item>
+      <title>Science corner: a shape-shifting “Rubik’s Cube” molecule lets a plastic semiconductor stretch twice as far without cracking</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-bullvalene-stretchy-semiconductor</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-bullvalene-stretchy-semiconductor</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>University of Toronto chemists added bullvalene, a molecule whose bonds keep breaking and re-forming so it constantly changes shape, to a conductive plastic (Interesting Engineering; Good News Network).</description>
+    </item>
+    <item>
+      <title>Britain’s PM says AI is at a “tipping point” after confirming a weekend hack of the pensions department was AI-enabled</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-burnham-tipping-point-dwp-hack</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-burnham-tipping-point-dwp-hack</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Andy Burnham told the Commons Liaison Committee that “the speed and nature of the activity” in Friday’s attack on the Department for Work and Pensions shows it was “enabled using AI tools.” He said there’s no evidence personal data was taken and payments are continuing (PA via Yahoo; RNZ/AFP).</description>
+    </item>
+    <item>
+      <title>Amodei delays his company’s next AI model by six weeks and asks for a legal “speed limit” on AI building AI, and OpenAI echoes the call</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-amodei-delays-model-speed-limit</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-amodei-delays-model-speed-limit</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>In an essay Monday, Anthropic CEO Dario Amodei said the company has delayed pre-training its next model by at least six weeks and could delay further “if we are not satisfied with our safety and security progress by January” (CyberScoop; BNN Bloomberg/Reuters).</description>
+    </item>
+    <item>
+      <title>A Tennessee trooper brings a man walking in the rain a Thanksgiving plate, then sits down on the sidewalk to eat with him</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-trooper-shares-thanksgiving-meal</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-trooper-shares-thanksgiving-meal</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Trooper Skyler Kearney of the Tennessee Highway Patrol spotted a man he recognized walking along a highway in Claiborne County on Thanksgiving and asked whether he’d eaten anything warm. He hadn’t (NewsChannel 5; WVLT/Gray News).</description>
+    </item>
+    <item>
+      <title>An Air India flight attendant asks Shreya Ghoshal for a song, and the star joins her in a hushed mid-air “Mere Dholna” duet</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-air-india-crew-duet-shreya-ghoshal</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-air-india-crew-duet-shreya-ghoshal</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>The video shows Kirti telling the Bollywood singer, “It’s my dream, and it’s coming true today,” before the two sing the famous sargam from “Mere Dholna,” from the 2007 film Bhool Bhulaiyaa (Hindustan Times; India Today).</description>
+    </item>
+    <item>
+      <title>A Mumbai chai seller walks 25 km a day selling ₹10 cups, saves ₹1.05 lakh, and buys his father a motorcycle</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-chai-seller-walks-25km-bike-father</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-chai-seller-walks-25km-bike-father</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>Arun, from a farming village in Fatehpur, Uttar Pradesh, told Humans of Bombay he carries thermoses of tea on foot from 6 a.m. to 11 p.m., covering up to 25 km “until my feet blister” (Hindustan Times).</description>
+    </item>
+    <item>
+      <title>Two off-duty flight attendants carry a mom’s sleeping twins off a late flight while the pilots haul her bags</title>
+      <link>https://mrmurray9.github.io/triangulated-news/#story-2026-11-30-pm-united-crew-carries-sleeping-kids</link>
+      <guid isPermaLink="false">https://mrmurray9.github.io/triangulated-news/2026-11-30/evening/story-2026-11-30-pm-united-crew-carries-sleeping-kids</guid>
+      <pubDate>Mon, 30 Nov 2026 16:13:00 -0600</pubDate>
+      <description>The mom had been stranded more than 24 hours during the FAA’s nationwide ground stop, travelling alone with a baby and twins of about two. All three fell asleep on the late flight to St. Louis (KMOV/Gray News; Hearst Television).</description>
+    </item>
     <item>
       <title>Jaryd’s News — Monday, November 30, 2026 (morning edition)</title>
       <link>https://mrmurray9.github.io/triangulated-news/</link>
