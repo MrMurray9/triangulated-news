@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-29T16:08-06:00",
+ "updated": "2026-11-30T06:13-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -9956,6 +9956,159 @@
    "topic": "oilers home tuesday buffalo sabres start of homestand capitals thursday doors 6 pm",
    "headline": "Buffalo Sabres at Edmonton Oilers",
    "id": "story-2026-11-29-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton zoning bylaw rollback provincial directive five-day public hearing january 21 270 infill permits 1500 fewer homes dan williams knack janz",
+   "headline": "Edmonton sets five January days for a public hearing on the zoning rollback the province ordered, as 270 infill permits race in under the old rules",
+   "id": "story-2026-11-30-am-zoning-hearing-five-days-january",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "world aquatics moves diving world cup montreal to mexico artistic swimming markham removed russia belarus athletes neutral van koeverden",
+   "headline": "World Aquatics pulls two 2027 World Cups out of Montreal and Markham because Canada won’t admit Russian and Belarusian teams",
+   "id": "story-2026-11-30-am-world-aquatics-pulls-montreal-markham",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "toronto police shut down masar badil event arrests bay elm inset counter terrorism samidoun listed terrorist entity",
+   "headline": "Toronto police break up a gathering they say Masar Badil organized and make arrests, a week after Ottawa listed it as a terrorist group",
+   "id": "story-2026-11-30-am-toronto-police-shut-masar-badil-event",
+   "returning": true
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "duterte icc trial opens hague pleads not guilty crimes against humanity drug war davao death squad",
+   "headline": "Duterte pleads not guilty as the first trial of a former Asian leader opens at the International Criminal Court",
+   "id": "story-2026-11-30-am-duterte-pleads-not-guilty-icc",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "kim jong un state visit china xi jinping train dandong beijing g20 miami nis kcna xinhua",
+   "headline": "Kim Jong Un boards a train for his first state visit to China, two weeks before Xi meets Trump at the G20",
+   "id": "story-2026-11-30-am-kim-train-state-visit-beijing",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "magnitude 7.4 earthquake aleutian islands rat islands tsunami warning cancelled attu shemya adak aftershocks",
+   "headline": "A magnitude 7.4 quake shakes Alaska’s far Aleutians, and a tsunami warning is lifted within two hours after no waves show up",
+   "id": "story-2026-11-30-am-aleutians-m74-tsunami-warning-cancelled",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "pakistan deploys troops saudi arabia houthi attacks mecca joint defence agreement lahore corps ras isa coalition strike",
+   "headline": "Pakistan sends troops to Saudi Arabia under a new defence pact, as the Saudi-led coalition strikes a Houthi-held Yemeni port",
+   "id": "story-2026-11-30-am-pakistan-troops-land-saudi-mecca-pact",
+   "returning": true
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "business",
+   "topic": "targa resources acquire kinetik 13.3 billion permian delaware gas gathering blackstone cash stock",
+   "headline": "Targa agrees to buy Permian pipeline operator Kinetik in a US$13.3-billion deal",
+   "id": "story-2026-11-30-am-targa-kinetik-permian-deal",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "business",
+   "topic": "clariant acquire ashland 4.7 billion all cash 74 per share cd&r anchor investor adsorbents sale minerals technologies",
+   "headline": "Switzerland’s Clariant will buy U.S. ingredient maker Ashland for US$4.7 billion and bring in CD&R as a big new shareholder",
+   "id": "story-2026-11-30-am-clariant-ashland-4-7b",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "business",
+   "topic": "accenture buys 70 percent iav volkswagen engineering joint venture software-defined vehicles",
+   "headline": "Accenture takes 70% of Volkswagen’s engineering arm IAV to turn it into an AI-driven design shop for cars and beyond",
+   "id": "story-2026-11-30-am-accenture-iav-70-percent-volkswagen",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science cnr nanotec fieramosca cesium lead bromide polariton waveguide chip lasing amplification phase control room temperature nature",
+   "headline": "Science corner: one tiny crystal chip makes, boosts and steers its own light at room temperature, a step toward computers that think in light",
+   "id": "story-2026-11-30-am-polariton-circuit-lases-amplifies-light",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "queensland pauses western downs digital park dalby anthropic data centre 1.44 gigawatt 60 business days bleijie",
+   "headline": "Queensland freezes the decision on a A$32-billion AI campus that was to host Anthropic’s first Australian data centre",
+   "id": "story-2026-11-30-am-queensland-pauses-dalby-ai-campus",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openai delhi high court appeal ani copyright indian law cannot cover overseas ai training servers abroad",
+   "headline": "OpenAI asks an Indian court to rule that local copyright law can’t reach AI training done on servers abroad",
+   "id": "story-2026-11-30-am-openai-india-overseas-training-appeal",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "google deepmind koray kavukcuoglu financial times recursive self-improvement gemini releases human oversight",
+   "headline": "Google DeepMind’s new chief says AI that helps build better AI is behind Gemini’s recent leap, and promises humans stay in charge",
+   "id": "story-2026-11-30-am-deepmind-chief-credits-self-improvement",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral istanbul istiklal street cleaner gulum istac photographer kimbuyasiin instagram 30 million views",
+   "headline": "A street photographer asks an Istanbul sweeper for a portrait, she insists on posing with her broom, and 30 million people love it",
+   "id": "story-2026-11-30-am-istiklal-street-sweeper-gulum-photos",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral 79-year-old doordash driver brian patrick diana seo door camera chicken gofundme 100000 frisco prosper texas",
+   "headline": "A 79-year-old DoorDash driver limps up with a cane and a bag of chicken, and strangers raise more than US$100,000 for him",
+   "id": "story-2026-11-30-am-doordash-driver-79-gofundme",
+   "returning": false
+  },
+  {
+   "date": "2026-11-30",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers home tuesday buffalo sabres homestand opener rested capitals thursday hyman out",
+   "headline": "Buffalo Sabres at Edmonton Oilers",
+   "id": "story-2026-11-30-am-oilers-next",
    "returning": false
   }
  ]
