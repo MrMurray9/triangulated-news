@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-11-30T16:13-06:00",
+ "updated": "2026-12-01T06:21-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10262,6 +10262,204 @@
    "topic": "oilers home tuesday buffalo sabres homestand capitals thursday",
    "headline": "Buffalo Sabres at Edmonton Oilers",
    "id": "story-2026-11-30-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary mayor farkas apologizes matt riley tourette syndrome coprolalia budget public hearing chabot point of privilege accessibility",
+   "headline": "Calgary’s mayor apologizes to a man with Tourette syndrome whose call-in to a budget hearing was cut off by a councillor",
+   "id": "story-2026-12-01-am-calgary-mayor-apology-tourette-speaker",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "government of canada networks unauthorized activity ai-enabled tools ocio websites offline global affairs nexcol export permits breach anand",
+   "headline": "Ottawa says intruders using AI tools got into federal networks and warns some government websites may go offline",
+   "id": "story-2026-12-01-am-ottawa-detects-ai-enabled-network-intrusion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "canada sanctions 41 entities one individual russia missile program special economic measures anand nato foreign ministers brussels",
+   "headline": "Canada sanctions 41 companies and one person tied to the missiles Russia fires at Ukrainian cities",
+   "id": "story-2026-12-01-am-canada-targets-russian-missile-makers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "former prime ministers chretien harper national unity trump trade war ottawa music canada leadership dialogue order of canada joke",
+   "headline": "Chrétien and Harper, old rivals, agree on one thing: Trump’s threats have left Canada more united than ever",
+   "id": "story-2026-12-01-am-chretien-harper-share-stage-unity",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "netanyahu backed off strike iran this week failed us support trump axios new israeli government kan regional officials",
+   "headline": "Netanyahu was “a step away” from striking Iran this week but backed off without U.S. support, officials say",
+   "id": "story-2026-12-01-am-netanyahu-holds-off-iran-strike",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "russia daytime missile drone attack kyiv killed obolonskyi bridges closed zelenskyy warning tu-160 cherkasy bridge",
+   "headline": "Russia hits Kyiv in a rare daytime missile and drone attack, killing at least five and shutting every bridge over the Dnipro",
+   "id": "story-2026-12-01-am-kyiv-daytime-missile-barrage",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "un fact-finding mission report israel war crimes possible crimes against humanity lebanon hezbollah war crimes northern israel turk peled",
+   "headline": "UN investigators say Israel committed war crimes in Lebanon and possibly crimes against humanity; Israel calls the report an “Ode to Hezbollah”",
+   "id": "story-2026-12-01-am-un-inquiry-war-crimes-findings",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "kim jong un state visit china xi jinping beijing great hall of the people talks welcome ceremony return thursday",
+   "headline": "Xi greets Kim with a state ceremony at the Great Hall of the People, and the two hold about two hours of talks",
+   "id": "story-2026-12-01-am-xi-greets-kim-great-hall-talks",
+   "returning": true
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "business",
+   "topic": "spacex tesla all-stock merger near deal year-end wsj committees exchange ratio premium musk empire",
+   "headline": "SpaceX and Tesla are closing in on an all-stock merger that could be agreed by year-end, the Wall Street Journal reports",
+   "id": "story-2026-12-01-am-musk-rocket-carmaker-merger-talks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "business",
+   "topic": "south korea november exports record 121.6 billion semiconductors 62.98 billion trade surplus 1 trillion year",
+   "headline": "South Korea’s exports nearly double to a record US$121.6 billion in November, and chips make up more than half",
+   "id": "story-2026-12-01-am-korea-shipments-double-memory-boom",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "business",
+   "topic": "anglo american completes sale australian steelmaking coal dhilmar 3.9 billion earnout teck merger anglo teck copper",
+   "headline": "Anglo American finishes selling its Australian steelmaking coal mines for up to US$3.9 billion, clearing the way to focus on its Teck merger",
+   "id": "story-2026-12-01-am-anglo-exits-coking-coal-before-teck",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science princeton living neurons 3d electronic mesh scaffold biocomputer pattern recognition nature electronics tian-ming fu sturm energy-efficient ai",
+   "headline": "Science corner: Princeton grows tens of thousands of living brain cells through a 3D web of wires, and teaches the hybrid to tell signals apart",
+   "id": "story-2026-12-01-am-living-neuron-mesh-learns-patterns",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic four papers lattice cryptography post-quantum encryption weaknesses unreleased claude models cryptography incident review group aaronson kobeissi",
+   "headline": "Anthropic says unreleased Claude models found theoretical weak spots in the math behind post-quantum encryption, but nothing breakable today",
+   "id": "story-2026-12-01-am-claude-papers-lattice-cryptography",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "oxford university press word of the year 2026 slopaganda ai-generated propaganda doomerism microdrama post-literate grathwohl",
+   "headline": "Oxford’s word of the year is “slopaganda,” low-quality AI-made propaganda, and its example features Canada geese with machine guns",
+   "id": "story-2026-12-01-am-oxford-word-of-year-ai-propaganda",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "nvidia jensen huang capitol hill house foreign affairs select committee china closed-door interview senate banking thursday export controls compliance chief",
+   "headline": "Nvidia’s Jensen Huang faces Congress for the first time since his return, starting with a closed-door House interview today",
+   "id": "story-2026-12-01-am-huang-closed-door-house-interview",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral sarrah strimel bentley o canada lyrics flub islanders second chance maple leafs flyers scotiabank arena standing ovation",
+   "headline": "The singer who flubbed “O Canada” on Long Island gets a do-over in Toronto, nails it, and gets a standing ovation",
+   "id": "story-2026-12-01-am-anthem-singer-nails-second-try",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral google account banned noah dunnagan railway x post sundar pichai sms verification antigravity terms updated",
+   "headline": "An engineer’s “my google account got banned” post blows up on X, and Google’s CEO replies with a fix: SMS recovery for locked accounts",
+   "id": "story-2026-12-01-am-locked-out-engineer-post-gets-ceo-fix",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral toledo police department mock warrants ohio state buckeyes michigan 45-0 ohio revised code facebook post",
+   "headline": "Toledo police issue joke “warrants” for the Ohio State Buckeyes after a 45-0 rout of Michigan, and even Wolverines fans laugh",
+   "id": "story-2026-12-01-am-toledo-officers-mock-warrants-buckeyes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral indiana state police lowell post troopers chase runaway pig here piggy piggy local farm facebook glen fifield",
+   "headline": "Two Indiana state troopers chase a runaway pig using “Here, piggy, piggy, piggy” and “Would you please just stop?!”",
+   "id": "story-2026-12-01-am-lowell-runaway-hog-caught",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral christ the redeemer rio de janeiro sea of clouds corcovado marcio amaro humberto baddini drone real not ai",
+   "headline": "Rio’s Christ the Redeemer seems to float on a waterfall of clouds, and the photographers say yes, it’s real",
+   "id": "story-2026-12-01-am-rio-statue-floats-on-clouds",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral fact check dominique charrier chilean surfer nazare real wave ai-generated fake video falsely identified instagram",
+   "headline": "Fake: the viral AI clip labelled as Chile’s Domi Charrier at Nazaré isn’t her, but her real giant-wave ride is",
+   "id": "story-2026-12-01-am-surfer-real-wave-fake-clip",
+   "returning": false
+  },
+  {
+   "date": "2026-12-01",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers home tonight sabres draisaitl overtime seattle snapped skid levi former team capitals thursday",
+   "headline": "Buffalo Sabres at Edmonton Oilers",
+   "id": "story-2026-12-01-am-oilers-next",
    "returning": false
   }
  ]
