@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-02T06:15-06:00",
+ "updated": "2026-12-02T16:14-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10640,6 +10640,150 @@
    "topic": "oilers home thursday capitals mcdavid shootout sabres levi draisaitl 26 goals chicago sunday",
    "headline": "Washington Capitals at Edmonton Oilers",
    "id": "story-2026-12-02-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton 40 km/h speed limit 12 business improvement areas whyte avenue 124 street safe mobility lamarre pedestrian safety",
+   "headline": "Edmonton cuts the speed limit to 40 km/h on 12 busy shopping streets, including Whyte Avenue and 124 Street",
+   "id": "story-2026-12-02-pm-slower-streets-whyte-124-street",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta bill 43 transportation safe and sensible roads act amendment bike lane removal costs split province municipalities dreeshen knack 30 days notice",
+   "headline": "Alberta will now help pay to rip out bike lanes it orders removed, and Edmonton’s mayor calls the bill “less bad”",
+   "id": "story-2026-12-02-pm-province-to-share-cycle-track-removal-bill",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ambassador mark wiseman ottawa speech canada us relations tariffs section 232 trillion trade 80 per cent tariff-free agree to disagree hillman",
+   "headline": "Canada’s ambassador in Washington says a practical tariff deal is within reach: “We can just agree to disagree on the fundamentals”",
+   "id": "story-2026-12-02-pm-wiseman-upbeat-on-washington",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "cyberattack government of canada contained mcguinty no retaliation state-sponsored cse national defence recruitment portal export permits incyber",
+   "headline": "Hack is contained, the defence minister says, but Canada won’t strike back even if a foreign state did it",
+   "id": "story-2026-12-02-pm-mcguinty-breach-contained-no-payback",
+   "returning": true
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "world",
+   "topic": "rubio nato foreign ministers brussels war spreading metastasizing poland shoot down missiles benghazi corvette albania libya rutte",
+   "headline": "At NATO, Rubio warns the war could spread “in ways that are almost unimaginable” as Poland asks allies about shooting down missiles",
+   "id": "story-2026-12-02-pm-rubio-brussels-metastasizing-warning",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "world",
+   "topic": "united arab emirates quits quad sudan peace group rsf ceasefire gargash egypt saudi arabia united states civilian-led government",
+   "headline": "The UAE quits the four-country group trying to end Sudan’s war, saying members couldn’t agree on a path to peace",
+   "id": "story-2026-12-02-pm-emirates-exit-sudan-quad",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "world",
+   "topic": "trump presidential determination syria eligible us military assistance defense articles sharaa federal register normalising ties",
+   "headline": "Trump declares Syria eligible for U.S. military aid, the latest step in thawing ties with Damascus",
+   "id": "story-2026-12-02-pm-damascus-eligible-for-us-arms",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "business",
+   "topic": "ford recall 704000 escape bronco sport carbon monoxide catalytic converter crack two deaths nhtsa august 2027 fix",
+   "headline": "Ford recalls more than 704,000 Escape and Bronco Sport SUVs over carbon monoxide leaks tied to two possible deaths",
+   "id": "story-2026-12-02-pm-escape-bronco-sport-exhaust-recall",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "business",
+   "topic": "brazil gdp third quarter contracts 0.4 per cent first since 2021 ibge high interest rates services household spending",
+   "headline": "Brazil’s economy shrinks 0.4% in the third quarter, its first contraction since 2021, as sky-high interest rates bite",
+   "id": "story-2026-12-02-pm-brazil-gdp-shrinks-high-rates",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science shell quest carbon capture storage induced earthquakes central alberta magnitude 4.3 geophysical research letters ryan schultz eth zurich saline aquifer",
+   "headline": "Science corner: the Alberta carbon-storage site near Edmonton has set off a decade of small quakes, a new study finds",
+   "id": "story-2026-12-02-pm-science-quest-ccs-induced-quakes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "amazon aws ergo open-weight model 1.1 trillion parameters mixture of experts coding agents trainium bedrock hugging face reinvent",
+   "headline": "Amazon releases Ergo, a free, downloadable AI model built for coding and AI agents, to compete with cheap Chinese models",
+   "id": "story-2026-12-02-pm-aws-ergo-open-weights",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "jeff dean discovery loop seed round 1.2 billion radical ventures khosla public benefit corporation ai for science hinton",
+   "headline": "Jeff Dean’s new AI-for-science startup raises a US$1.2-billion first round, led in part by Toronto’s Radical Ventures",
+   "id": "story-2026-12-02-pm-discovery-loop-billion-seed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "icecat amsterdam lawsuit chatgpt gptbot scraping product database 155 million euros district court text and data mining exemption",
+   "headline": "A Dutch product-data company sues ChatGPT’s maker for €155 million, saying its bots scraped a paid database",
+   "id": "story-2026-12-02-pm-icecat-amsterdam-scraping-suit",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral facebook pallbearers korean war veteran john bernard tabor 94 georgia national cemetery canton 400 strangers in their honor funeral kimberly ware patriot guard",
+   "headline": "A Georgia funeral home asks on Facebook for a few pallbearers for a veteran with no family, and about 400 strangers show up",
+   "id": "story-2026-12-02-pm-georgia-veteran-400-mourners",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral instagram bride wedding dress extra seat southwest airlines flight attendant napkins marriage advice nnedy obiwuru everylastlayer austin",
+   "headline": "A bride has to buy her giant wedding dress its own plane seat, so the flight crew gets the whole cabin to write her marriage advice",
+   "id": "story-2026-12-02-pm-wedding-gown-seat-napkin-advice",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers home thursday capitals ovechkin farewell tour last game edmonton mcdavid six-game point streak calgary saturday",
+   "headline": "Washington Capitals at Edmonton Oilers",
+   "id": "story-2026-12-02-pm-oilers-next",
    "returning": false
   }
  ]
