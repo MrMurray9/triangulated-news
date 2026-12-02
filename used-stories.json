@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-01T06:21-06:00",
+ "updated": "2026-12-02T06:15-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10460,6 +10460,186 @@
    "topic": "oilers home tonight sabres draisaitl overtime seattle snapped skid levi former team capitals thursday",
    "headline": "Buffalo Sabres at Edmonton Oilers",
    "id": "story-2026-12-01-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "elections alberta annual report chief electoral officer mcclure voter list security investigations opt-in staffing petitions recall bill amery",
+   "headline": "Alberta’s elections watchdog says it’s stretched to an “unsustainable” limit and wants the power to start its own investigations",
+   "id": "story-2026-12-02-am-elections-agency-wants-power-to-investigate",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton-decore mla sharif haji northgate centre jewellery store robbery banner video instinct police investigating",
+   "headline": "Armed only with a store banner, an Edmonton MLA is caught on video trying to stop two jewellery thieves at Northgate Centre",
+   "id": "story-2026-12-02-am-mla-banner-northgate-jewellery-thieves",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton police teens 14 16 charged stolen forklift hit and run death 20-year-old 140 avenue 134 street august",
+   "headline": "A 14-year-old is charged with dangerous driving causing death after a stolen forklift killed a 20-year-old rider in north Edmonton",
+   "id": "story-2026-12-02-am-forklift-death-youths-charged",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "nutrition north canada reforms chartrand subsidy recalibration 610 million harvesters support grant pond inlet nunavut food prices april 2027",
+   "headline": "Ottawa overhauls Nutrition North to even out grocery prices across the North, and says a Pond Inlet family could save about $2,200 a month",
+   "id": "story-2026-12-02-am-northern-food-subsidy-overhaul",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "china extends visa-free entry canadians 49 countries end of 2028 30 days tourism business foreign ministry",
+   "headline": "Canadians can keep visiting mainland China without a visa until the end of 2028, Beijing says",
+   "id": "story-2026-12-02-am-beijing-keeps-door-open-30-days",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "cyberattack global affairs nexcol 125000 files 4600 people organizations carney confirms data compromised ai threat recruitment website mcguinty",
+   "headline": "Carney confirms data was stolen in the AI-assisted hack: about 125,000 export-permit files touching 4,600 people and organizations",
+   "id": "story-2026-12-02-am-carney-confirms-files-taken-4600-affected",
+   "returning": true
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "southern california storm flooding mudslides ventura county lake sherwood camarillo rescues santa clara river presumed dead el nino",
+   "headline": "A stalled storm dumps nearly 25 cm of rain on parts of Southern California, sending mud into homes and leaving a 72-year-old man presumed dead",
+   "id": "story-2026-12-02-am-ventura-county-deluge-man-missing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "pentagon department of war china space weapon test orbit kinetic satellite october trump mao ning peaceful use",
+   "headline": "The Pentagon confirms China recently tested a weapon in orbit, and Trump says the U.S. is “testing a lot of things in space” too",
+   "id": "story-2026-12-02-am-beijing-orbital-weapon-test-confirmed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "india lok sabha passes bill expand parliament 850 seats delimitation reserve third seats women modi 363 166 rajya sabha",
+   "headline": "India’s lower house votes to grow Parliament by half, to about 850 seats, with a third reserved for women",
+   "id": "story-2026-12-02-am-lok-sabha-votes-850-seats-women-third",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "sant boi de llobregat fire ground floor apartment four dead injured camps blancs catalonia firefighters grate window",
+   "headline": "Four people die in a pre-dawn flat fire near Barcelona, where about a dozen people lived in one apartment",
+   "id": "story-2026-12-02-am-sant-boi-flat-fire-four-dead",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "business",
+   "topic": "warren buffett dies 96 berkshire hathaway oracle of omaha greg abel howard buffett giving pledge geico bnsf",
+   "headline": "Warren Buffett, the “Oracle of Omaha” who built Berkshire Hathaway into a trillion-dollar giant, dies at 96",
+   "id": "story-2026-12-02-am-oracle-of-omaha-dead-at-96",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "business",
+   "topic": "scotiabank bank of nova scotia fourth quarter profit 2.78 billion provision credit losses 991 million revenue 10.17 billion adjusted 2.16",
+   "headline": "Scotiabank earns $2.78 billion in its fourth quarter, up 26% from a year ago, as it sets aside less for bad loans",
+   "id": "story-2026-12-02-am-scotia-q4-profit-2-78-billion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "business",
+   "topic": "safran theon international night vision controlling stake 70.11 percent 47 euros exclusivity hadjiminas defence",
+   "headline": "France’s Safran gets exclusive talks to buy control of night-vision maker Theon at €47 a share",
+   "id": "story-2026-12-02-am-safran-exclusivity-theon-stake",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science esa gaia data release 4 dr4 map two billion stars 2.8 billion objects 26 dormant black holes 8200 exoplanet candidates gaia bh21 650 light-years",
+   "headline": "Science corner: Europe’s retired Gaia telescope releases a 3D atlas of nearly two billion stars, and it holds the closest black hole yet found",
+   "id": "story-2026-12-02-am-gaia-dr4-two-billion-star-atlas",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "parents eight states class action lawsuit google gemini schools chromebooks classroom eastern district texas injunction cheating",
+   "headline": "Parents from eight U.S. states sue Google to get its Gemini AI out of school Chromebooks and classroom apps",
+   "id": "story-2026-12-02-am-families-ask-judge-pull-gemini-classrooms",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "nvidia jensen huang testimony congress admitted chips diverted china meeks moolenaar megaspeed export controls",
+   "headline": "After hours of questioning, Nvidia’s Huang concedes some of its chips were diverted to China, lawmakers say",
+   "id": "story-2026-12-02-am-huang-concedes-diversion-under-oath",
+   "returning": true
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral doordash driver walks into funeral eulogy doordash for sarah gadsden alabama dunnington widow laugh facebook tiktok",
+   "headline": "“DoorDash for Sarah?” A delivery driver walks into a funeral mid-eulogy, and the grieving family can’t stop laughing",
+   "id": "story-2026-12-02-am-delivery-driver-wanders-into-eulogy",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook marketplace 1968 international harvester tow truck cole schmidt grandfather ron vink rob allor army veteran gave free whitehall michigan",
+   "headline": "A Michigan tow-truck driver spots his late grandpa’s truck on Facebook Marketplace, and the seller drives five hours to give it to him",
+   "id": "story-2026-12-02-am-stranger-gifts-grandpas-tow-truck",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral oklahoma city police girl called 911 family hungry officers pooled money groceries dinner single mom southwest division",
+   "headline": "A girl calls 911 because her family is out of food, and Oklahoma City officers pool their own money to fill grocery carts",
+   "id": "story-2026-12-02-am-okc-police-buy-groceries-after-911-call",
+   "returning": false
+  },
+  {
+   "date": "2026-12-02",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers home thursday capitals mcdavid shootout sabres levi draisaitl 26 goals chicago sunday",
+   "headline": "Washington Capitals at Edmonton Oilers",
+   "id": "story-2026-12-02-am-oilers-next",
    "returning": false
   }
  ]

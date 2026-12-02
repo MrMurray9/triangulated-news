@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-01T06:21-06:00",
+ "updated": "2026-12-02T06:15-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -882,6 +882,14 @@
    "first_used": "2026-12-01",
    "editions": [
     "2026-12-01-morning"
+   ]
+  },
+  {
+   "text": "What do you call a polar bear wearing earmuffs? Anything you want. He can’t hear you.",
+   "normalized": "what do you call a polar bear wearing earmuffs anything you want he cant hear you",
+   "first_used": "2026-12-02",
+   "editions": [
+    "2026-12-02-morning"
    ]
   }
  ],
@@ -1908,6 +1916,15 @@
    "first_used": "2026-12-01",
    "editions": [
     "2026-12-01-morning"
+   ]
+  },
+  {
+   "text": "Kindred spirits are not so scarce as I used to think. It’s splendid to find out there are so many of them in the world.",
+   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter 19",
+   "normalized": "kindred spirits are not so scarce as i used to think its splendid to find out there are so many of them in the world",
+   "first_used": "2026-12-02",
+   "editions": [
+    "2026-12-02-morning"
    ]
   }
  ]
