@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-02T16:14-06:00",
+ "updated": "2026-12-03T06:20-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -898,6 +898,14 @@
    "first_used": "2026-12-02",
    "editions": [
     "2026-12-02-evening"
+   ]
+  },
+  {
+   "text": "Why was the Christmas tree so bad at knitting? It kept dropping its needles.",
+   "normalized": "why was the christmas tree so bad at knitting it kept dropping its needles",
+   "first_used": "2026-12-03",
+   "editions": [
+    "2026-12-03-morning"
    ]
   }
  ],
@@ -1942,6 +1950,15 @@
    "first_used": "2026-12-02",
    "editions": [
     "2026-12-02-evening"
+   ]
+  },
+  {
+   "text": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.",
+   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Five; Scrooge on Christmas morning (verified against the Standard Ebooks text)",
+   "normalized": "i am as light as a feather i am as happy as an angel i am as merry as a schoolboy",
+   "first_used": "2026-12-03",
+   "editions": [
+    "2026-12-03-morning"
    ]
   }
  ]

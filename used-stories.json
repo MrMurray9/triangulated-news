@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-02T16:14-06:00",
+ "updated": "2026-12-03T06:20-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10784,6 +10784,141 @@
    "topic": "oilers home thursday capitals ovechkin farewell tour last game edmonton mcdavid six-game point streak calgary saturday",
    "headline": "Washington Capitals at Edmonton Oilers",
    "id": "story-2026-12-02-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta high-speed rail request for proposals private sector calgary red deer edmonton 300 km/h dreeshen passenger rail master plan",
+   "headline": "Alberta asks private companies to bid on a 300 km/h train linking Edmonton, Red Deer and Calgary",
+   "id": "story-2026-12-03-am-high-speed-rail-bids",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "own the podium federal funding ends 2027 olympic paralympic high-performance sport van koeverden shoemaker vancouver 2010",
+   "headline": "Ottawa will stop funding Own the Podium next year, ending the medal program created for Vancouver 2010",
+   "id": "story-2026-12-03-am-own-the-podium-funding-ends",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "carney climate plan video address framework net-zero 2050 dabrusin bill c-39 building canada strong final vote",
+   "headline": "Ottawa’s new climate approach arrives today by video, and an insider says it’s more framework than plan",
+   "id": "story-2026-12-03-am-federal-climate-framework-video",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "world",
+   "topic": "nepal august floods 3915 missing declared dead death certificates glacier bhotekoshi foreigners 623 ndrrma uprety",
+   "headline": "Nepal formally rules that 3,915 people lost in August’s glacier flood have died, so families can finally get death certificates",
+   "id": "story-2026-12-03-am-nepal-flood-death-certificates",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "world",
+   "topic": "epstein files transparency act ii senate unanimous house 419-4 trump desk doj redactions survivors massie",
+   "headline": "A second Epstein files bill passes the Senate unanimously and goes to Trump, who hasn’t said if he’ll sign it",
+   "id": "story-2026-12-03-am-epstein-bill-two-to-trump",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "world",
+   "topic": "spain feijoo abascal pp vox coalition talks negotiating team far right government sanchez election 132 seats 52",
+   "headline": "Spain’s conservatives and the far-right Vox open talks on a government, which could put the far right in power for the first time since Franco",
+   "id": "story-2026-12-03-am-spain-pp-vox-talks-begin",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "business",
+   "topic": "bitcoin plunge two-year low 52000 crypto selloff quantum post-quantum warning nsa ether liquidations etf outflows",
+   "headline": "Bitcoin plunges to its lowest price in more than two years, near US$52,000, after Big Tech’s encryption warning spooks crypto",
+   "id": "story-2026-12-03-am-bitcoin-two-year-low-quantum",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "business",
+   "topic": "european commission meta preliminary findings digital services act scam ads facebook instagram virkkunen fine 6% turnover",
+   "headline": "The EU accuses Meta of not doing enough to stop scam ads on Facebook and Instagram, and a fine could follow",
+   "id": "story-2026-12-03-am-eu-meta-scam-ads-dsa",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "business",
+   "topic": "rbc cibc fourth quarter profit dividend increase record year royal bank canadian imperial bank of commerce td earnings",
+   "headline": "RBC and CIBC both raise their dividends after higher quarterly profits, and CIBC posts a record year",
+   "id": "story-2026-12-03-am-rbc-cibc-dividend-hikes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner lightning cloud-to-ground strikes 76 140 percent 2100 climate machine learning krause technical university munich earths future alaska wildfires",
+   "headline": "Science corner: in a hot, high-emissions future, lightning could hit the ground more than twice as often by 2100",
+   "id": "story-2026-12-03-am-lightning-could-double",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "china nrta microdramas ai-generated crackdown domineering ceo time travel reincarnation tropes algorithms short drama 430000",
+   "headline": "China orders streaming apps to cut back on formula AI “microdramas” about bossy CEOs and time travel",
+   "id": "story-2026-12-03-am-china-ai-microdrama-curbs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "post-quantum cryptography joint statement amazon anthropic apple google microsoft openai oracle cloudflare nsa cisa frontier ai cryptography",
+   "headline": "Eight tech giants now tell everyone to switch to quantum-proof encryption “as soon as possible,” and the NSA backs them up",
+   "id": "story-2026-12-03-am-big-tech-post-quantum-call",
+   "returning": true
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral x spotify wrapped audio twin website saba momtselidze vibe-coded 95000 users alexandr wang",
+   "headline": "Spotify Wrapped gave everyone a mystery “Audio Twin,” X begged to meet theirs, and one developer built a site in a day to do it",
+   "id": "story-2026-12-03-am-spotify-audio-twin-finder",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral video assam guwahati marathon proposal bikram sutar sarmistha agasthi tezpur runners ring rose",
+   "headline": "Two runners who met through running get engaged at the Guwahati Marathon, and the video melts hearts across India",
+   "id": "story-2026-12-03-am-guwahati-marathon-proposal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-03",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers capitals tonight ovechkin final visit edmonton mcdavid point streak rogers place",
+   "headline": "Washington Capitals at Edmonton Oilers",
+   "id": "story-2026-12-03-am-oilers-next",
    "returning": false
   }
  ]
