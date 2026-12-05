@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-03T06:20-06:00",
+ "updated": "2026-12-05T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -10919,6 +10919,159 @@
    "topic": "oilers capitals tonight ovechkin final visit edmonton mcdavid point streak rogers place",
    "headline": "Washington Capitals at Edmonton Oilers",
    "id": "story-2026-12-03-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta ndp court of king's bench challenge 91-seat electoral map boundaries charter effective representation nenshi expedited hearing",
+   "headline": "Alberta’s NDP goes to court to throw out the new 91-seat election map, saying it breaks Charter voting rights",
+   "id": "story-2026-12-05-pm-ndp-sues-over-91-seat-map",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton police 16-year-old driver charged dangerous driving causing death pedestrian 69-year-old woman 50 street 23 avenue july hyundai kona",
+   "headline": "A 16-year-old driver is charged with dangerous driving causing death, five months after a 69-year-old woman was killed on 23 Avenue",
+   "id": "story-2026-12-05-pm-teen-driver-charged-mill-woods-crosswalk",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "carney charlemagne prize 2027 aachen first canadian european unity laschet transatlantic eu canada alliance",
+   "headline": "Carney will be the first Canadian to win Europe’s Charlemagne Prize, honoured as a “transatlantic European”",
+   "id": "story-2026-12-05-pm-carney-charlemagne-prize",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "talk nicholas durocher ottawa canada first eurovision representative 2027 burgas bulgaria public vote run away to mars",
+   "headline": "Ottawa’s TALK will be Canada’s first-ever Eurovision act after a national vote",
+   "id": "story-2026-12-05-pm-talk-canada-first-eurovision",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canadian influencer jacob hillhouse ice custody los angeles river raft storm visa overstay removal manager mchugh",
+   "headline": "The Canadian influencer who rafted the flooded Los Angeles River is now in ICE custody, facing removal for overstaying his visa",
+   "id": "story-2026-12-05-pm-hillhouse-ice-custody",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "world",
+   "topic": "china fujian ningde expressway tunnel truck fire 26 killed bus smoke driver detained",
+   "headline": "A truck fire fills a Chinese highway tunnel with smoke and kills 26 people, most of them on a bus stuck behind it",
+   "id": "story-2026-12-05-pm-fujian-tunnel-fire",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "world",
+   "topic": "gambia presidential election marbles drums barrow third term jammeh ecowas observers",
+   "headline": "Gambians pick a president by dropping marbles into drums, with Adama Barrow seeking a third term",
+   "id": "story-2026-12-05-pm-gambia-marble-vote",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "business",
+   "topic": "barrick mining reko diq pakistan balochistan attack baloch liberation front hostages eight killed suspends operations australian south african",
+   "headline": "Barrick halts its giant Pakistan mine after militants kill eight workers, including three foreigners, in a 24-hour siege",
+   "id": "story-2026-12-05-pm-barrick-reko-diq-attack",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "business",
+   "topic": "christine lagarde world economic forum chair davos ecb president leaves 2027 fink hoffmann schwab",
+   "headline": "Christine Lagarde will leave the European Central Bank to run the World Economic Forum, the group behind Davos",
+   "id": "story-2026-12-05-pm-lagarde-to-lead-wef",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "business",
+   "topic": "bitcoin plunge below 41000 lowest since january 2024 quantum encryption fears extreme fear crypto selloff",
+   "headline": "Bitcoin keeps sliding, dipping below US$41,000 for the first time since January 2024 before bouncing back near US$44,000",
+   "id": "story-2026-12-05-pm-bitcoin-below-41000",
+   "returning": true
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner cartagena roman amphitheater 390 human skulls 22 horse skulls second punic war scipio qart hadasht 209 bc noguera",
+   "headline": "Science corner: archaeologists find about 390 human skulls buried under a Roman amphitheatre in Spain, possibly from a battle 2,200 years ago",
+   "id": "story-2026-12-05-pm-cartagena-390-skulls",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "tumbler ridge shooter chatgpt logs unsealed judge corley openai altman lawsuits stored communications act redactions van rootselaar",
+   "headline": "A U.S. judge orders the Tumbler Ridge shooter’s ChatGPT conversations made public, rejecting OpenAI’s bid to keep them sealed",
+   "id": "story-2026-12-05-pm-tumbler-ridge-chatgpt-logs-unsealed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "mi6 chief blaise metreweli doha forum speech ai catastrophic risks chemical biological weapons crisis hotlines china humans in control",
+   "headline": "Britain’s MI6 chief warns AI could speed up chemical and biological weapons, and calls for crisis hotlines with China",
+   "id": "story-2026-12-05-pm-mi6-chief-ai-catastrophic-risks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral x cisf jawan k9 dog dance dilruba dilnasheen bond beyond duty india security force",
+   "headline": "An Indian security officer dances with his K9 partner to a trending song, and the dog joins in on its hind legs",
+   "id": "story-2026-12-05-pm-cisf-k9-dance",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral facebook ohio apartment fire neighbor blade hunker kicks door rescues dog kristiana ross security video",
+   "headline": "During an Ohio apartment fire, a neighbour gets his own dogs out, then kicks in the door next door to save hers",
+   "id": "story-2026-12-05-pm-ohio-neighbour-kicks-door-saves-dog",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral doorbell video 79-year-old doordash driver brian patrick cane diana seo prosper texas gofundme 119000",
+   "headline": "A 79-year-old DoorDash driver climbs the steps with a cane, and strangers raise more than US$119,000 so he can stop working seven days a week",
+   "id": "story-2026-12-05-pm-doordash-driver-79-fundraiser",
+   "returning": false
+  },
+  {
+   "date": "2026-12-05",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers road trip chicago blackhawks sunday hyman injured reserve marjala recalled capitals win minnesota buffalo",
+   "headline": "Edmonton Oilers at Chicago Blackhawks",
+   "id": "story-2026-12-05-pm-oilers-next",
    "returning": false
   }
  ]

@@ -907,6 +907,14 @@
    "editions": [
     "2026-12-03-morning"
    ]
+  },
+  {
+   "text": "What do elves learn in school? The elf-abet.",
+   "normalized": "what do elves learn in school the elf abet",
+   "first_used": "2026-12-05",
+   "editions": [
+    "2026-12-05-evening"
+   ]
   }
  ],
  "quotes": [
@@ -1959,6 +1967,15 @@
    "first_used": "2026-12-03",
    "editions": [
     "2026-12-03-morning"
+   ]
+  },
+  {
+   "text": "“At Christmas I no more desire a rose / Than wish a snow in May’s new-fangled shows, / But like of each thing that in season grows.”",
+   "attribution": "William Shakespeare, Love's Labour's Lost, Act 1, Scene 1, Berowne (verified against the Folger Shakespeare text)",
+   "normalized": "at christmas i no more desire a rose than wish a snow in mays new fangled shows but like of each thing that in season grows",
+   "first_used": "2026-12-05",
+   "editions": [
+    "2026-12-05-evening"
    ]
   }
  ]
