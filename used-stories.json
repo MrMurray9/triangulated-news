@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-05T16:16-06:00",
+ "updated": "2026-12-06T06:13-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11072,6 +11072,168 @@
    "topic": "oilers road trip chicago blackhawks sunday hyman injured reserve marjala recalled capitals win minnesota buffalo",
    "headline": "Edmonton Oilers at Chicago Blackhawks",
    "id": "story-2026-12-05-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "sylvan lake stabbing homicide 18-year-old man killed second 18-year-old injured stars air ambulance rcmp major crimes unit friday night",
+   "headline": "An 18-year-old dies and another 18-year-old is flown to hospital after a late-night stabbing outside a Sylvan Lake home",
+   "id": "story-2026-12-06-am-sylvan-lake-stabbing-18-year-old-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton police aggravated assault motivated by hatred combatting hate act bill c-9 first charges somali community leader fowzia 62 hijab 118 avenue richard kyle payne nccm",
+   "headline": "A 62-year-old Somali community leader was shoved into a tree on 118 Avenue, and Edmonton police use Canada’s new stand-alone hate charge",
+   "id": "story-2026-12-06-am-combatting-hate-act-charge-118-avenue",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "brantford brant south federal byelection monday december 7 poilievre leadership test kevin davis appointed candidate dave carrol independent conservative stronghold",
+   "headline": "Brantford votes Monday in a byelection that’s become a test of Poilievre, with an ex-Conservative organizer running against the party’s hand-picked candidate",
+   "id": "story-2026-12-06-am-brantford-byelection-poilievre-test",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "northern resident killer whales orcas trapped wainwright basin prince rupert port edward cordero twilight bridge playback calls metlakatla bay cetology jared towers",
+   "headline": "A mother orca and her son have been stuck in a B.C. basin for weeks, and they won’t swim under one bridge to get out",
+   "id": "story-2026-12-06-am-trapped-orcas-wont-pass-bridge",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "world",
+   "topic": "nidal hasan executed firing squad fort hood 2009 shooting 13 killed first us military execution since 1961 army",
+   "headline": "The Army executes Fort Hood gunman Nidal Hasan by firing squad, the first U.S. military execution since 1961",
+   "id": "story-2026-12-06-am-fort-hood-gunman-executed-firing-squad",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "world",
+   "topic": "nigeria plateau state barkin ladi coordinated attacks villages killed 72 80 houses burnt berom youth motorcycle ban mutfwang",
+   "headline": "Gunmen attack a string of villages in central Nigeria, killing at least 72 people and burning about 1,000 homes",
+   "id": "story-2026-12-06-am-plateau-village-attacks-nigeria",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "world",
+   "topic": "mh370 malaysia airlines search resumes ocean infinity no find no fee december 6 239 people boeing 777 indian ocean families",
+   "headline": "The hunt for flight MH370 restarts today, more than 12 years after the jet vanished with 239 people aboard",
+   "id": "story-2026-12-06-am-mh370-ocean-search-restarts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "world",
+   "topic": "israel strike gaza city kills hamas qassam brigades armed wing chief nafez sbeih daraj six killed two children netanyahu katz",
+   "headline": "An Israeli strike in Gaza City kills the head of Hamas’s armed wing, and a hospital says six people died, including two children",
+   "id": "story-2026-12-06-am-hamas-armed-wing-chief-sbeih-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "business",
+   "topic": "bank of japan boj tells government raise policy rate 1.25 to 1.5 percent kyodo third hike this year december meeting yen ueda",
+   "headline": "Japan’s central bank tells Tokyo it plans to lift its key rate to 1.5%, a third increase this year, Kyodo reports",
+   "id": "story-2026-12-06-am-bank-of-japan-rate-to-1-5",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "business",
+   "topic": "spicejet auditors disclaimer of opinion going concern fy26 loss 1843 crore negative net worth flight suspension december 5-10 kalyaniwalla mistry",
+   "headline": "SpiceJet’s auditors refuse to sign off on its books and warn the Indian airline may not survive, as it pauses flights for days",
+   "id": "story-2026-12-06-am-spicejet-auditors-going-concern",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science faintest supernova ever sn 2024vjm ngc 6744 blackgem la silla white dwarf survived type iax nature astronomy radboud",
+   "headline": "Science corner: astronomers catch the dimmest supernova ever seen, a star that may have half-exploded and lived",
+   "id": "story-2026-12-06-am-faintest-supernova-sn-2024vjm",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "toronto city council motion one-year moratorium interim control bylaw hyperscale ai data centres alejandra bravo 5000 square metres mississauga ontario",
+   "headline": "Toronto council will vote this week on a one-year freeze on giant AI data centres, which would make it one of North America’s largest cities to limit them",
+   "id": "story-2026-12-06-am-toronto-weighs-ai-data-centre-pause",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "etsy sellers close shops ai training terms of use member content christmas holiday rush kruti patel goyal copycat aaron millard cognitive surplus",
+   "headline": "Long-time Etsy sellers delete their shops right before Christmas over new terms letting Etsy train AI on their work",
+   "id": "story-2026-12-06-am-etsy-sellers-quit-over-ai-terms",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openai anthropic joint statement speed up post-quantum encryption migration first half 2027 google mozilla drop p-256 chrome warning march 15 nsa warning",
+   "headline": "OpenAI and Anthropic confirm their AI found weak spots in internet encryption, and Chrome will warn on some secure sites after March 15",
+   "id": "story-2026-12-06-am-openai-anthropic-speed-encryption-fix",
+   "returning": true
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral x pope leo xiv jennifer hudson respect aretha franklin vatican concert with the poor paul vi hall sings along fellow chicagoan",
+   "headline": "Jennifer Hudson sings “Respect” at the Vatican, and Pope Leo XIV happily spells out R-E-S-P-E-C-T along with her",
+   "id": "story-2026-12-06-am-pope-leo-spells-respect-with-jhud",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook cat blueberry sealed amazon return box ups 600 miles south dakota omaha nebraska khloe's kat project rebekah veal vet ride home",
+   "headline": "A cat named Blueberry sneaks into an Amazon return box and gets shipped almost 600 miles, and a Facebook post finds him a ride home",
+   "id": "story-2026-12-06-am-blueberry-cat-ships-600-miles",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral instagram sikkim monk reel hey bhagwaan thar six-pack abs endless money monks himalayan lip-sync sunglasses",
+   "headline": "A monk in sunglasses lip-syncs a prayer for “one Thar, six-pack abs and endless money,” and India can’t stop laughing",
+   "id": "story-2026-12-06-am-sikkim-monk-thar-wishlist-reel",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers at blackhawks sunday five-game road trip three-game win streak 20-7-4 mcdavid point streak blackhawks shut out back to back",
+   "headline": "Edmonton Oilers at Chicago Blackhawks",
+   "id": "story-2026-12-06-am-oilers-next",
    "returning": false
   }
  ]

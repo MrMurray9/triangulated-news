@@ -915,6 +915,14 @@
    "editions": [
     "2026-12-05-evening"
    ]
+  },
+  {
+   "text": "What did the hat say to the scarf? You hang around. I'll go on ahead.",
+   "normalized": "what did the hat say to the scarf you hang around ill go on ahead",
+   "first_used": "2026-12-06",
+   "editions": [
+    "2026-12-06-morning"
+   ]
   }
  ],
  "quotes": [
@@ -1976,6 +1984,15 @@
    "first_used": "2026-12-05",
    "editions": [
     "2026-12-05-evening"
+   ]
+  },
+  {
+   "text": "silly things do cease to be silly if they are done by sensible people in an impudent way.",
+   "attribution": "Jane Austen, Emma (1815), Volume II, Chapter VIII (Emma's thoughts on Frank Churchill); text verified against Project Gutenberg eBook #158",
+   "normalized": "silly things do cease to be silly if they are done by sensible people in an impudent way",
+   "first_used": "2026-12-06",
+   "editions": [
+    "2026-12-06-morning"
    ]
   }
  ]
