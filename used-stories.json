@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-06T06:13-06:00",
+ "updated": "2026-12-06T16:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11234,6 +11234,168 @@
    "topic": "oilers at blackhawks sunday five-game road trip three-game win streak 20-7-4 mcdavid point streak blackhawks shut out back to back",
    "headline": "Edmonton Oilers at Chicago Blackhawks",
    "id": "story-2026-12-06-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "peter guthrie resigns progressive tory party of alberta leader will not seek re-election 2027 airdrie-cochrane mla leadership race ex-ucp cabinet minister procurement",
+   "headline": "Peter Guthrie quits as leader of Alberta’s Progressive Tories a year in, and won’t run again in 2027",
+   "id": "story-2026-12-06-pm-guthrie-quits-progressive-tory-leadership",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "narendra modi canada visit december 11 12 toronto rogers centre rally carney likely to attend reuters trade deal sikhs for justice protest nijjar",
+   "headline": "Modi will hold a Rogers Centre rally Friday on his first visit to Canada in a decade, and Carney is likely to be there, Reuters reports",
+   "id": "story-2026-12-06-pm-modi-canada-visit-stadium-rally",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ecole polytechnique massacre 37th anniversary december 6 white roses 14 women montreal misogyny maud cohen national day of remembrance action on violence against women",
+   "headline": "White roses mark 37 years since the Polytechnique massacre, as the school’s president warns misogyny is rising among young people",
+   "id": "story-2026-12-06-pm-polytechnique-37-years-white-roses",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "world",
+   "topic": "gadi eisenkot tells herzog formed government minority emergency government knesset confidence vote within week oust netanyahu yashar 47 seats",
+   "headline": "Hours before his deadline, Gadi Eisenkot says he has a government ready to replace Netanyahu, and Israel’s parliament votes within a week",
+   "id": "story-2026-12-06-pm-eisenkot-forms-government-oust-netanyahu",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "world",
+   "topic": "houthi drone strikes faisaliah tower riyadh landmark skyscraper limited damage no injuries fifth office tower since november saudi coalition sanaa",
+   "headline": "A Houthi drone slams into Riyadh’s landmark Faisaliah Tower, a day after the rebels threatened to hit it",
+   "id": "story-2026-12-06-pm-houthi-drone-hits-faisaliah-tower",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "world",
+   "topic": "us f-16 crash strait of hormuz december 4 incorrect targeting another us aircraft friendly fire centcom pilot ejected pentagon retires term friendly fire",
+   "headline": "The U.S. military says the F-16 that went down near the Strait of Hormuz was hit by “incorrect targeting” from another American aircraft",
+   "id": "story-2026-12-06-pm-f16-downed-by-us-aircraft-hormuz",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "world",
+   "topic": "chuck schumer will not seek reelection 2028 retire senate democratic leader pass the baton 45 years congress ocasio-cortez",
+   "headline": "Chuck Schumer, the Senate’s top Democrat, says he won’t run again in 2028: “It’s time to pass the torch”",
+   "id": "story-2026-12-06-pm-schumer-wont-run-2028",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "world",
+   "topic": "gambia election results adama barrow wins third term 39 percent ousainou darboe 34 percent concedes marbles independent electoral commission",
+   "headline": "Adama Barrow wins a third term in Gambia with about 39% of the marble vote, and his main rival concedes",
+   "id": "story-2026-12-06-pm-barrow-wins-third-term-gambia",
+   "returning": true
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "business",
+   "topic": "us stock exchanges overnight trading 23/5 launch sunday nasdaq nyse arca cboe edgx memx 24x 9pm to 4am eastern thin liquidity risks",
+   "headline": "Wall Street starts trading stocks almost around the clock tonight, with an overnight session from 7 p.m. to 2 a.m. Edmonton time",
+   "id": "story-2026-12-06-pm-us-exchanges-start-23-hour-trading",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "business",
+   "topic": "samsung electronics talks acquire modexus solutions formerly modine 15 billion data centre cooling airedale bloomberg report shares surge 64%",
+   "headline": "Samsung is in talks to buy U.S. data-centre cooling maker Modexus for about US$15 billion, which would be its biggest deal ever",
+   "id": "story-2026-12-06-pm-samsung-modexus-15-billion-talks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "business",
+   "topic": "barrick reko diq mine attack pakistan 2000 kg car bomb hostages pakistan accuses india raw india rejects baloch liberation front",
+   "headline": "Pakistan says a 2,000-kg car bomb opened the attack on Barrick’s Reko Diq mine, and blames India’s spy agency, which India denies",
+   "id": "story-2026-12-06-pm-reko-diq-car-bomb-pakistan-blames-india",
+   "returning": true
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "science",
+   "topic": "tromerosaurus solumons new tyrannosaur species dinosaur provincial park alberta smaug lonely mountain horns mark powers university of alberta journal of vertebrate paleontology",
+   "headline": "Science corner: a scarred, horned tyrannosaur from Alberta’s badlands is a new species, named for Smaug’s Lonely Mountain",
+   "id": "story-2026-12-06-pm-tromerosaurus-dragon-tyrannosaur-alberta",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "uk business secretary jonathan reynolds refuses ai law regulate frontier models extinction warnings hyperbolic jaan tallinn mi6 london march",
+   "headline": "Britain’s business secretary rules out a new AI law, and calls warnings that AI could wipe out humanity “fairly hyperbolic”",
+   "id": "story-2026-12-06-pm-uk-reynolds-rejects-ai-law-hyperbolic",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "bill gates open letter congress ai highest priority seven-point agenda first 100 days tax rules favour hiring safety checks frontier models federal ai office ai companions children",
+   "headline": "Bill Gates tells the new U.S. Congress to make AI its top priority, with a seven-step plan for its first 100 days",
+   "id": "story-2026-12-06-pm-bill-gates-letter-congress-ai-100-days",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral x japanese ambassador sasayama bows to shoebill sushi entebbe zoo uganda bird bows back embassy peak diplomacy",
+   "headline": "Japan’s ambassador bows to a shoebill named Sushi at a Ugandan zoo, and the giant bird bows right back",
+   "id": "story-2026-12-06-pm-ambassador-bows-shoebill-sushi",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral youtube chanticleer choir brahmam okkate annamacharya telugu song swiss church rheinfelden solsberg festival vineel garisa mahal 5 million views",
+   "headline": "A Grammy-winning U.S. choir sings a 500-year-old Telugu song in a Swiss church, and millions watch it on YouTube",
+   "id": "story-2026-12-06-pm-chanticleer-brahmam-okkate-swiss-church",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral instagram kerala auto-rickshaw driver stops buys chips chocolates schoolchildren niha sahadev some people make the world softer",
+   "headline": "A Kerala auto-rickshaw driver makes a surprise stop to buy chips and chocolate for the kids he drives to school, and they cheer",
+   "id": "story-2026-12-06-pm-kerala-autorickshaw-snack-stop-kids",
+   "returning": false
+  },
+  {
+   "date": "2026-12-06",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers at blackhawks tonight marjala nhl debut hyman injured reserve murphy dach dickinson return chicago then minnesota tuesday",
+   "headline": "Edmonton Oilers at Chicago Blackhawks",
+   "id": "story-2026-12-06-pm-oilers-next",
    "returning": false
   }
  ]

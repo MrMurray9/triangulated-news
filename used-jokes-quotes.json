@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-03T06:20-06:00",
+ "updated": "2026-12-06T16:20-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -922,6 +922,14 @@
    "first_used": "2026-12-06",
    "editions": [
     "2026-12-06-morning"
+   ]
+  },
+  {
+   "text": "How do snowmen get around? By riding an icicle.",
+   "normalized": "how do snowmen get around by riding an icicle",
+   "first_used": "2026-12-06",
+   "editions": [
+    "2026-12-06-evening"
    ]
   }
  ],
@@ -1993,6 +2001,15 @@
    "first_used": "2026-12-06",
    "editions": [
     "2026-12-06-morning"
+   ]
+  },
+  {
+   "text": "Happy, happy Christmas, that can win us back to the delusions of our childish days; that can recall to the old man the pleasures of his youth",
+   "attribution": "Charles Dickens, The Pickwick Papers (1837), Chapter XXVIII (A Good-Humoured Christmas Chapter); text verified against Project Gutenberg eBook #580",
+   "normalized": "happy happy christmas that can win us back to the delusions of our childish days that can recall to the old man the pleasures of his youth",
+   "first_used": "2026-12-06",
+   "editions": [
+    "2026-12-06-evening"
    ]
   }
  ]
