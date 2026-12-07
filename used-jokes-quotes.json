@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-07T06:16-06:00",
+ "updated": "2026-12-07T16:15-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -938,6 +938,14 @@
    "first_used": "2026-12-07",
    "editions": [
     "2026-12-07-morning"
+   ]
+  },
+  {
+   "text": "What kind of motorcycle does Santa ride? A Holly Davidson.",
+   "normalized": "what kind of motorcycle does santa ride a holly davidson",
+   "first_used": "2026-12-07",
+   "editions": [
+    "2026-12-07-evening"
    ]
   }
  ],
@@ -2027,6 +2035,15 @@
    "first_used": "2026-12-07",
    "editions": [
     "2026-12-07-morning"
+   ]
+  },
+  {
+   "text": "Maybe Christmas, he thought, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more!",
+   "attribution": "Dr. Seuss (Theodor Seuss Geisel), How the Grinch Stole Christmas! (Random House, 1957); text checked against Wikiquote's entry for the book",
+   "normalized": "maybe christmas he thought doesnt come from a store maybe christmas perhaps means a little bit more",
+   "first_used": "2026-12-07",
+   "editions": [
+    "2026-12-07-evening"
    ]
   }
  ]

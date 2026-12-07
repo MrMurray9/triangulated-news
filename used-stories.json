@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-07T06:15-06:00",
+ "updated": "2026-12-07T16:14-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11549,6 +11549,159 @@
    "topic": "oilers at wild tuesday minnesota four-game win streak beat blackhawks 4-2 four unanswered goals road trip buffalo ottawa",
    "headline": "Edmonton Oilers at Minnesota Wild",
    "id": "story-2026-12-07-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta free id cards children under 14 personal health number citizenship marker registry service alberta nally newborns",
+   "headline": "Alberta parents can now get free photo-optional ID cards for kids under 14, with the health number built in",
+   "id": "story-2026-12-07-pm-free-id-cards-kids-under-14",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "parks canada lake louise visitor use management plan moraine lake 6000 daily visitor cap 2029 banff paradise valley closure shuttle",
+   "headline": "Moraine Lake will be capped at 6,000 visitors a day by 2029 under a new Parks Canada plan for the Lake Louise area",
+   "id": "story-2026-12-07-pm-moraine-lake-daily-visitor-cap",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "yuesheng wang former hydro-quebec researcher acquitted economic espionage china security of information act longueuil judge marcoux battery",
+   "headline": "A former Hydro-Québec researcher, the first person in Canada charged with economic espionage, is acquitted",
+   "id": "story-2026-12-07-pm-hydro-quebec-wang-acquitted",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "carney first ever first ministers meeting inuit leaders mississauga natan obed itk arctic defence 32 billion northern defence infrastructure roadmap housing",
+   "headline": "Carney holds the first-ever meeting of premiers and Inuit leaders, and promises Arctic defence projects will be built with Inuit",
+   "id": "story-2026-12-07-pm-first-ministers-inuit-leaders-meeting",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canadian pilot steven mylrea ontario leaflets havana cuba emergency landing crash everglades national park missing search monroe county",
+   "headline": "Florida sheriff now says the Canadian pilot who dropped leaflets on Havana appears to be OK after his Everglades crash, and may be avoiding contact",
+   "id": "story-2026-12-07-pm-mylrea-not-in-harms-way-sheriff",
+   "returning": true
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "world",
+   "topic": "jessica lancini convicted murderer escapes haren prison brussels swaps clothes 15-year-old daughter belgium most wanted",
+   "headline": "A woman serving 30 years for murder walks out of a Belgian prison by swapping clothes with her 15-year-old daughter",
+   "id": "story-2026-12-07-pm-belgian-prisoner-swaps-with-daughter",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "world",
+   "topic": "liang jie cai chinese chef brooklyn subway beating death 17-year-old indicted murder eric gonzalez china protest",
+   "headline": "A 17-year-old is indicted for murder in the subway beating death of a Chinese chef in Brooklyn, as China demands punishment",
+   "id": "story-2026-12-07-pm-nyc-subway-chef-murder-indictment",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "world",
+   "topic": "pearl harbor 85th anniversary remembrance ceremony honolulu december 7 1941 survivors burgum moment of silence 7:55",
+   "headline": "Pearl Harbor marks 85 years with a moment of silence at 7:55 a.m., and only about 10 survivors are still alive",
+   "id": "story-2026-12-07-pm-pearl-harbor-85th-anniversary",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "business",
+   "topic": "wall street stocks fall nvidia 5.7 percent delayed quarterly report micron ai selloff s&p 500 down 1 percent nasdaq fed meeting",
+   "headline": "Nvidia drops 5.7% after delaying its quarterly report, leading an AI sell-off that pulls the S&P 500 down 1%",
+   "id": "story-2026-12-07-pm-nvidia-leads-ai-selloff-wall-street",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "business",
+   "topic": "sipri top 100 arms companies revenue record 766 billion 2025 anduril palantir military ai europe ukraine",
+   "headline": "The world’s 100 biggest arms makers took in a record US$766 billion last year, and AI firms Anduril and Palantir grew fastest",
+   "id": "story-2026-12-07-pm-sipri-arms-revenue-record-766b",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "science",
+   "topic": "geminid meteor shower 2026 peak december 13 14 asteroid 3200 phaethon crescent moon sets early dark skies 150 per hour",
+   "headline": "Science corner: the Geminids, often the year’s best meteor shower, peak next Sunday night under nicely dark skies",
+   "id": "story-2026-12-07-pm-geminids-peak-dark-sky-dec-13",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "science",
+   "topic": "nasa nancy grace roman space telescope first images release december 7 agu san francisco wide field 100 times hubble dark energy",
+   "headline": "NASA’s Roman telescope sends back its first seven pictures, including a 1.3-billion-pixel view of the Carina Nebula with 2.5 million stars",
+   "id": "story-2026-12-07-pm-roman-telescope-first-images-released",
+   "returning": true
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "nvidia openai microsoft notion consortium ai agents interoperability exchange data standards model context protocol agent2agent",
+   "headline": "Nvidia, OpenAI and Microsoft team up on a group meant to let AI agents from different companies share information",
+   "id": "story-2026-12-07-pm-nvidia-openai-microsoft-agent-consortium",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "nsa weighs restrictions ai cryptography research security clearances google openai anthropic paused at nsa request altman government oversight",
+   "headline": "The NSA is weighing security clearances for AI code-breaking research, and Google, OpenAI and Anthropic have already paused that work",
+   "id": "story-2026-12-07-pm-nsa-weighs-ai-crypto-clearances",
+   "returning": true
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral facebook pinky pink stuffed otter lost bismarck airport maintenance crew job kolton reis returned owner sophie beulah",
+   "headline": "A little girl’s lost stuffed otter gets a job with the Bismarck airport crew, becomes a Facebook star, then flies home",
+   "id": "story-2026-12-07-pm-pinky-otter-airport-job",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral instagram banksy michael caine tribute cctv cameras eyes gwydyr house whitehall london ipcress file",
+   "headline": "Banksy turns two security cameras on a London wall into Michael Caine’s famous sleepy eyes",
+   "id": "story-2026-12-07-pm-banksy-michael-caine-cctv-tribute",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers at wild tuesday minnesota road trip buffalo ottawa montreal sportsnet one",
+   "headline": "Edmonton Oilers at Minnesota Wild",
+   "id": "story-2026-12-07-pm-oilers-next",
    "returning": false
   }
  ]
