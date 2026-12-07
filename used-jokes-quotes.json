@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-06T16:20-06:00",
+ "updated": "2026-12-07T06:16-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -930,6 +930,14 @@
    "first_used": "2026-12-06",
    "editions": [
     "2026-12-06-evening"
+   ]
+  },
+  {
+   "text": "What do you call an old snowman? Water.",
+   "normalized": "what do you call an old snowman water",
+   "first_used": "2026-12-07",
+   "editions": [
+    "2026-12-07-morning"
    ]
   }
  ],
@@ -2010,6 +2018,15 @@
    "first_used": "2026-12-06",
    "editions": [
     "2026-12-06-evening"
+   ]
+  },
+  {
+   "text": "it is good to be children sometimes, and never better than at Christmas, when its mighty Founder was a child himself",
+   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Three (The Second of the Three Spirits); text verified against Project Gutenberg eBook #46",
+   "normalized": "it is good to be children sometimes and never better than at christmas when its mighty founder was a child himself",
+   "first_used": "2026-12-07",
+   "editions": [
+    "2026-12-07-morning"
    ]
   }
  ]

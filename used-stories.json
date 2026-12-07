@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-06T16:19-06:00",
+ "updated": "2026-12-07T06:15-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11396,6 +11396,159 @@
    "topic": "oilers at blackhawks tonight marjala nhl debut hyman injured reserve murphy dach dickinson return chicago then minnesota tuesday",
    "headline": "Edmonton Oilers at Chicago Blackhawks",
    "id": "story-2026-12-06-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary hitmen final teddy bear toss scotiabank saddledome 25189 stuffed toys bode laylin prince george cougars scotia place",
+   "headline": "Calgary fans throw 25,189 teddy bears onto the ice in the last Teddy Bear Toss at the Saddledome",
+   "id": "story-2026-12-07-am-hitmen-final-saddledome-teddy-bear-toss",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "city of calgary fire department bills ecco recycling 4.2 million landfill fire response invoice farkas tax roll injunction contempt",
+   "headline": "Calgary sends a $4.2-million bill to the company whose landfill fire has burned since September",
+   "id": "story-2026-12-07-am-calgary-bills-ecco-landfill-fire-costs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "bank of canada interest rate decision wednesday december 9 second hike expected 2.75 percent macklem energy price shock jobs gdp",
+   "headline": "The Bank of Canada is expected to raise rates again Wednesday, which would push its key rate to 2.75%",
+   "id": "story-2026-12-07-am-bank-of-canada-second-hike-expected",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "canadian pilot steven mylrea ontario leaflets havana cuba emergency landing crash everglades national park missing search monroe county",
+   "headline": "An Ontario pilot who dropped leaflets over Havana is being searched for after an emergency landing in the Everglades, though he posts that he’s fine",
+   "id": "story-2026-12-07-am-ontario-pilot-cuba-leaflets-everglades",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "world",
+   "topic": "somalia baidoa fighting federal forces militia former south west state president laftagareen at least 40 killed",
+   "headline": "At least 40 people are killed as Somali government troops and a former regional leader’s fighters battle for Baidoa",
+   "id": "story-2026-12-07-am-baidoa-clashes-somalia",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "world",
+   "topic": "nigeria declared ebola free 42 days no new cases bundibugyo pate tedros swiss woman imported case congo outbreak",
+   "headline": "Nigeria declares itself Ebola-free after 42 days with no new cases, as Congo’s outbreak passes 6,000 deaths",
+   "id": "story-2026-12-07-am-ebola-free-declaration-abuja",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "world",
+   "topic": "thomas begay navajo code talker dies 101 albuquerque world war ii marines iwo jima last surviving",
+   "headline": "Thomas Begay, one of the last Navajo Code Talkers of the Second World War, dies at about 101",
+   "id": "story-2026-12-07-am-navajo-code-talker-thomas-begay-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "business",
+   "topic": "tesla spacex end business combination merger talks valuation deadlock special committee dissolved sec filing musk premarket",
+   "headline": "Tesla and SpaceX call off merger talks after failing to agree on price, and Tesla shares drop sharply before the open",
+   "id": "story-2026-12-07-am-tesla-spacex-merger-called-off",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "business",
+   "topic": "lg energy solution cyberattack production halted 15 plants seven resume ochang ransomware lg cns battery tesla gm",
+   "headline": "A cyberattack shuts down LG Energy Solution’s battery plants worldwide, and only seven of 15 are back so far",
+   "id": "story-2026-12-07-am-lg-energy-solution-cyberattack-plants",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "business",
+   "topic": "comac c919 c909 orders 210 220 jets zhuhai airshow china 2026 spdb financial leasing air china sichuan airlines",
+   "headline": "China’s plane maker COMAC books orders for 210 C919 jets on the first day of the Zhuhai air show",
+   "id": "story-2026-12-07-am-comac-c919-orders-zhuhai-airshow",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "science",
+   "topic": "nasa nancy grace roman space telescope first images release december 7 agu san francisco wide field 100 times hubble dark energy",
+   "headline": "Science corner: NASA shows the first pictures from its Roman Space Telescope this afternoon, with a view 100 times wider than Hubble’s",
+   "id": "story-2026-12-07-am-roman-telescope-first-images-today",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "taiwan ministry of economic affairs working with us investigate ai servers transshipment china third countries export controls judicial investigation",
+   "headline": "Taiwan says it’s working with the U.S. to catch AI servers being smuggled to China through other countries",
+   "id": "story-2026-12-07-am-taiwan-us-probe-ai-servers-china",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "dario amodei ai pause only if china joins verifiable global pause pace the frontier slowdown x posts shares dip",
+   "headline": "Anthropic’s CEO says he’d back a worldwide pause on advanced AI only if China joins and it can be checked",
+   "id": "story-2026-12-07-am-amodei-global-halt-china-condition",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral x kenyan vegetable seller nairobi speaks fluent gujarati kem cho harsh goenka gujaratization of the world",
+   "headline": "A vegetable seller in Nairobi greets shoppers with “Kem cho?” in fluent Gujarati, and an Indian billionaire’s post sends it viral",
+   "id": "story-2026-12-07-am-kenya-vendor-speaks-gujarati",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook united airlines flight crew carries sleeping toddlers mom of three st louis ground stop dixie lynn humanity at its finest",
+   "headline": "A United flight crew carries a stranded mom’s sleeping toddlers through the St. Louis airport, and the photo melts Facebook",
+   "id": "story-2026-12-07-am-united-crew-carries-sleeping-toddlers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook bandit magpie bridgend wales steals from shops chases pets moved to wildlife sanctuary james russell",
+   "headline": "Bandit, a magpie famous on Facebook for stealing from shops and chasing pets in a Welsh village, is moving to a wildlife sanctuary",
+   "id": "story-2026-12-07-am-bandit-magpie-moves-to-sanctuary",
+   "returning": false
+  },
+  {
+   "date": "2026-12-07",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers at wild tuesday minnesota four-game win streak beat blackhawks 4-2 four unanswered goals road trip buffalo ottawa",
+   "headline": "Edmonton Oilers at Minnesota Wild",
+   "id": "story-2026-12-07-am-oilers-next",
    "returning": false
   }
  ]
