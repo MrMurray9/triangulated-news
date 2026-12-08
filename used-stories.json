@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-07T16:14-06:00",
+ "updated": "2026-12-08T06:23-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11702,6 +11702,159 @@
    "topic": "oilers at wild tuesday minnesota road trip buffalo ottawa montreal sportsnet one",
    "headline": "Edmonton Oilers at Minnesota Wild",
    "id": "story-2026-12-07-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton day spaces winter 1 million funding double hours four locations evenings weekends homelessness knack ihuman youth society",
+   "headline": "Edmonton puts $1 million into keeping four daytime warming spaces open twice as long this winter",
+   "id": "story-2026-12-08-am-edmonton-doubles-winter-day-space-hours",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary stage 4 outdoor water restrictions expected lifted this week bearspaw south feeder main filled flushing testing 500 million litres",
+   "headline": "Calgary’s Stage 4 water limits should end later this week, now that the repaired main feeder pipe is full again",
+   "id": "story-2026-12-08-am-calgary-water-limits-end-this-week",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "pentagon us military remove canada canadian forces select us-hosted exercises wargames new york times weiskopf email f-35 defence spending norad nato",
+   "headline": "The Pentagon is quietly cutting Canadian troops out of some U.S.-run military exercises and war games, reports say",
+   "id": "story-2026-12-08-am-pentagon-drops-canada-from-some-exercises",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "parks canada 40 million annual funding maintain all park wardens dabrusin cuts backlash warden detachments nwt nahanni wood buffalo yellowknife",
+   "headline": "After a backlash over cuts, Ottawa finds $40 million a year so national parks can keep all their wardens",
+   "id": "story-2026-12-08-am-ottawa-adds-40m-to-keep-park-wardens",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "brantford brant south federal byelection results liberal joy odonnell wins kevin davis concedes saint-hyacinthe bagot acton ndp laurier sainte-marie poilievre",
+   "headline": "Liberals flip Brantford–Brant South and a Bloc seat in Monday’s byelections, but lose a Montreal riding to the NDP",
+   "id": "story-2026-12-08-am-liberals-flip-brantford-and-bloc-seat",
+   "returning": true
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "world",
+   "topic": "germany afd ulrich siegmund elected premier saxony-anhalt first far-right state government since world war ii second ballot 44 of 89 votes merz",
+   "headline": "Far-right AfD takes power in a German state for the first time, as Ulrich Siegmund wins Saxony-Anhalt’s premier vote on a second try",
+   "id": "story-2026-12-08-am-afd-siegmund-wins-saxony-anhalt",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "world",
+   "topic": "hegseth draft memo halt all us military support ukraine withdraw troops europe government shutdown friday trump truth social foreign aid zelenskyy finland",
+   "headline": "If the U.S. government shuts down Friday, the Pentagon is ready to cut off Ukraine and pull some troops out of Europe, a draft memo says",
+   "id": "story-2026-12-08-am-hegseth-shutdown-plan-ukraine-europe",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "world",
+   "topic": "uk under-16 social media ban may 26 2027 lisa nandy infinite scroll recommender algorithms 200 platforms youtube kids ofcom 20 million fines",
+   "headline": "Britain sets May 26 as the day under-16s get locked out of apps like TikTok, Instagram and YouTube, unless they drop their addictive features",
+   "id": "story-2026-12-08-am-uk-sets-may-26-teen-social-media-ban",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "business",
+   "topic": "iata forecast global airline net profit 21.6 billion 2026 13.9 billion 2027 record jet fuel bill 438 billion iran war airfares 499",
+   "headline": "Airlines’ profits are set to fall by more than half this year and keep sliding in 2027, as jet fuel costs hit a record, IATA says",
+   "id": "story-2026-12-08-am-iata-airline-profits-fuel-squeeze",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "business",
+   "topic": "european commission digital markets act gatekeeper designation amazon web services aws microsoft azure cloud six months comply ribera amazon court challenge",
+   "headline": "The EU puts Amazon’s and Microsoft’s cloud businesses under its strictest Big Tech rules, and Amazon says it will fight it in court",
+   "id": "story-2026-12-08-am-eu-names-aws-azure-cloud-gatekeepers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "science",
+   "topic": "dinosaur tooth enamel nitrogen isotopes food web trophic level alberta dinosaur park formation raptor dromaeosaurus saurornitholestes above tyrannosaurs nature ecology evolution leichliter",
+   "headline": "Science corner: chemistry in a 75-million-year-old tooth from Alberta suggests a Labrador-sized raptor ate higher on the food chain than T. rex’s cousins",
+   "id": "story-2026-12-08-am-alberta-raptor-tooth-tops-food-chain",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "science",
+   "topic": "brazil scientists map world largest tropical marine forest abrolhos bank brown algae 14500 square km current biology carbon",
+   "headline": "Science corner: Brazilian scientists map an underwater seaweed forest about 19 times the size of New York City",
+   "id": "story-2026-12-08-am-brazil-maps-giant-seaweed-forest",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "uk consultation extend online safety act standalone ai chatbots illegal content ofcom fines 18 million crime and policing act section 216a seven weeks",
+   "headline": "Britain wants AI chatbots that don’t search the web to follow its online safety law too, with fines of up to 10% of revenue",
+   "id": "story-2026-12-08-am-uk-moves-chatbots-under-safety-law",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "alibaba ath happywan ai video model 45 second clips single pass 70 reference inputs sound closed weights wan fal runway",
+   "headline": "Alibaba’s new HappyWan AI makes 45-second videos, with sound, in one go, but this time it won’t share the model",
+   "id": "story-2026-12-08-am-alibaba-happywan-45-second-video",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook ten busan bus union leaders lift suv out of snowy ditch biei hokkaido japan mayor jeon jae-soo found them",
+   "headline": "Ten men from Busan lift a stranger’s SUV out of a snowy ditch in Japan, and their mayor goes on Facebook to find them",
+   "id": "story-2026-12-08-am-busan-bus-drivers-lift-car-in-hokkaido",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral instagram retired indian air force chief amar preet singh makes aloo parathas kitchen daughter just dont retire four-star parathas",
+   "headline": "India’s just-retired air force chief trades the cockpit for the kitchen, rolling out “four-star parathas” for his family",
+   "id": "story-2026-12-08-am-ex-air-chief-four-star-parathas",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers at wild tonight minnesota st paul division leaders sportsnet one buffalo thursday",
+   "headline": "Edmonton Oilers at Minnesota Wild",
+   "id": "story-2026-12-08-am-oilers-next",
    "returning": false
   }
  ]
