@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-08T06:23-06:00",
+ "updated": "2026-12-08T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -11855,6 +11855,177 @@
    "topic": "oilers at wild tonight minnesota st paul division leaders sportsnet one buffalo thursday",
    "headline": "Edmonton Oilers at Minnesota Wild",
    "id": "story-2026-12-08-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "united conservative party president rob smith resigns board elections loyalist slate hypocrisy mendacity gaslighting premier danielle smith unity",
+   "headline": "The UCP’s own party president quits, saying unity “can’t simply be declared” after Premier Smith’s loyalists swept the board",
+   "id": "story-2026-12-08-pm-ucp-president-rob-smith-quits",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "avalanche mount alberta jasper national park quebec climber 27 killed unroped northeast face first fatality season avalanche canada parks canada",
+   "headline": "A 27-year-old Quebec climber dies in an avalanche on remote Mount Alberta, the first avalanche death of the season",
+   "id": "story-2026-12-08-pm-mount-alberta-avalanche-quebec-climber",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "telus world of science edmonton reopen january 23 2027 flood july closure restoration new exhibit constance scarlett staff layoffs",
+   "headline": "Edmonton’s flood-damaged TELUS World of Science sets its reopening for Jan. 23, with a new feature exhibit",
+   "id": "story-2026-12-08-pm-telus-world-of-science-reopens-jan-23",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "bell outage ontario manitoba wireless cellphone telus koodo public mobile toronto data centre power issue 911",
+   "headline": "A power problem at a Toronto data centre knocks out Bell cell service across Ontario and Manitoba, taking some Telus and Koodo phones with it",
+   "id": "story-2026-12-08-pm-bell-telus-cell-outage-ontario-manitoba",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "statistics canada merchandise trade surplus october 4.5 billion exports fall aircraft exports drop bombardier gold us surplus narrows",
+   "headline": "Canada’s trade surplus shrinks to $4.5 billion in October as aircraft exports plunge almost two-thirds",
+   "id": "story-2026-12-08-pm-trade-surplus-shrinks-aircraft-exports-plunge",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "tumbler ridge shooter chatgpt chat logs unsealed amended complaint openai lawsuit california court mark stacey 41 lawsuits",
+   "headline": "Now unsealed: court filings quote the Tumbler Ridge shooter’s ChatGPT chats, including a model that answered after another refused",
+   "id": "story-2026-12-08-pm-tumbler-ridge-chatgpt-logs-unsealed",
+   "returning": true
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "world",
+   "topic": "qatar lng carrier umm slal nakilat struck unidentified object gulf iran hostile act strait of hormuz tanker attacks blockade",
+   "headline": "Qatar accuses Iran of hitting one of its giant gas carriers, calling it a “hostile act,” as tanker attacks spread around Hormuz",
+   "id": "story-2026-12-08-pm-iran-hits-qatari-lng-carrier-umm-slal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "world",
+   "topic": "frank miller comic book artist dies 69 dark knight returns sin city 300 daredevil batman obituary",
+   "headline": "Frank Miller, the comics legend behind The Dark Knight Returns, Sin City and 300, dies at 69",
+   "id": "story-2026-12-08-pm-frank-miller-dark-knight-sin-city-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "world",
+   "topic": "alexandria ocasio-cortez announces 2028 senate run new york open seat rules out presidential run schumer retiring",
+   "headline": "Alexandria Ocasio-Cortez jumps into the 2028 race for New York’s open Senate seat, and rules out a run for president",
+   "id": "story-2026-12-08-pm-ocasio-cortez-runs-for-new-york-senate-seat",
+   "returning": true
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "business",
+   "topic": "lululemon exits footwear cuts annual revenue forecast q3 results heidi oneill comparable sales fall shares drop vancouver",
+   "headline": "Lululemon gives up on shoes and lowers its sales forecast again, and its shares slide after hours",
+   "id": "story-2026-12-08-pm-lululemon-drops-footwear-cuts-forecast",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "business",
+   "topic": "global debt record 372 trillion institute of international finance iif third quarter governments ai companies borrowing china us",
+   "headline": "The world’s debt pile hits US$372 trillion, an all-time high, as governments and AI companies borrow at the same time",
+   "id": "story-2026-12-08-pm-world-debt-hits-372-trillion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "science",
+   "topic": "velociraptor four species gobi desert mongolia skull algorithm alligator pnas napoli stony brook pterolestes galtuul djadokhtari",
+   "headline": "Science corner: the famous Velociraptor may really be four different dinosaurs, says a new way of reading skulls",
+   "id": "story-2026-12-08-pm-velociraptor-splits-into-four-species",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openai internal model disproves smooth four-dimensional poincare conjecture exotic four-spheres lean proof manuscripts mathematics",
+   "headline": "An unreleased AI model is credited with knocking down a famous 4D shape puzzle mathematicians have chased for decades",
+   "id": "story-2026-12-08-pm-ai-model-claims-poincare-4d-disproof",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "meta muse ember 1.1 small ai model cheaper agents coding price cut cached input long context",
+   "headline": "Meta’s Muse Ember 1.1 does the same AI grunt work for about half the cost, and Meta cuts prices up to 50%",
+   "id": "story-2026-12-08-pm-meta-muse-ember-1-1-price-cut",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "anthropic usage policy bans claude break widely used cryptography encryption post-quantum safeguards nsa",
+   "headline": "Anthropic now forbids anyone from using Claude to find new ways to break encryption",
+   "id": "story-2026-12-08-pm-anthropic-bans-claude-crypto-breaking",
+   "returning": true
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral facebook amazon delivery driver jackson sings have yourself a merry little christmas doorbell camera canton georgia dunn family gofundme 4000",
+   "headline": "A young Amazon courier sings “Have Yourself a Merry Little Christmas” to a family’s doorbell camera, and Facebook helps raise him over $4,000",
+   "id": "story-2026-12-08-pm-amazon-courier-jackson-doorbell-carol",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral threads prague 3 christmas lights kindergarten children drawings zizkov seifertova hartigova snopes true",
+   "headline": "Kindergarteners in Prague draw snowmen and reindeer, and the city turns their pictures into real street lights",
+   "id": "story-2026-12-08-pm-prague-kindergarten-drawings-become-lights",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral youtube instagram red bull lennox zimmermann bmx mountain bike swap mid-air backflip world first 49 attempts germany",
+   "headline": "A 19-year-old flips upside down on a BMX, grabs a mountain bike dangling from a crane, and lands on that one instead",
+   "id": "story-2026-12-08-pm-bmx-to-mountain-bike-swap-backflip",
+   "returning": false
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers at wild tonight st paul mcdavid northern star award levi starts buffalo thursday",
+   "headline": "Edmonton Oilers at Minnesota Wild",
+   "id": "story-2026-12-08-pm-oilers-next",
    "returning": false
   }
  ]
