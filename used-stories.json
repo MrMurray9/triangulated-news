@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-09T06:18-06:00",
+ "updated": "2026-12-09T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12206,6 +12206,168 @@
    "topic": "oilers at sabres thursday buffalo keybank center five game win streak beat wild 5-1 mcdavid nine game point streak ottawa montreal",
    "headline": "Edmonton Oilers at Buffalo Sabres",
    "id": "story-2026-12-09-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "former royal alberta museum glenora saved from demolition beljan development 99 year lease public market 10 million grant",
+   "headline": "Edmonton’s old Royal Alberta Museum in Glenora won’t be torn down. A developer will turn it into a market, restaurants and performance space",
+   "id": "story-2026-12-09-pm-old-royal-alberta-museum-beljan-lease",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton city council fireworks bylaw permit required to purchase convenience stores retail sales major 2000 fine march 9",
+   "headline": "Edmontonians will soon need a permit just to buy fireworks, and corner stores can’t sell them anymore",
+   "id": "story-2026-12-09-pm-edmonton-fireworks-permit-to-buy-bylaw",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "bank of canada raises policy rate 2.75 per cent second straight hike macklem neutral prime rate 4.95",
+   "headline": "The Bank of Canada raises its key rate again, to 2.75%, and big banks push their prime rate to 4.95%",
+   "id": "story-2026-12-09-pm-boc-hikes-to-2-75-second-straight",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "north star canada foreign policy anita anand strategic autonomy middle power reduce reliance united states national gallery",
+   "headline": "Ottawa unveils “North Star,” a new foreign policy meant to make Canada less dependent on the U.S.",
+   "id": "story-2026-12-09-pm-north-star-foreign-policy-anand",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "orb factory halifax squeeze toys funkee animalz stretchee asbestos environment canada ministerial direction refund april 2027",
+   "headline": "Five squishy animal toys sold in Canada since 2024 are recalled after federal testing found asbestos inside",
+   "id": "story-2026-12-09-pm-orb-factory-squeeze-toys-asbestos",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "world",
+   "topic": "who world malaria report 2026 287 million cases 634000 deaths 2025 children under five funding gaps conflict",
+   "headline": "Malaria cases and deaths went up again last year, the WHO says, with 634,000 people killed, most of them small children",
+   "id": "story-2026-12-09-pm-who-malaria-report-634000-deaths",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "world",
+   "topic": "amadeus reservation system outage japan airlines ana haneda hong kong cathay pacific 116 flights cancelled configuration change",
+   "headline": "A software glitch at airline booking giant Amadeus cancels or delays more than 100 flights in Japan and snarls check-in in Hong Kong",
+   "id": "story-2026-12-09-pm-amadeus-glitch-japan-hong-kong-flights",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "world",
+   "topic": "princess diana revenge dress christina stambolian sothebys new york auction 5.8 million record",
+   "headline": "Princess Diana’s famous black “revenge dress” sells for almost US$7.2 million, a record for any piece of clothing",
+   "id": "story-2026-12-09-pm-diana-revenge-dress-sothebys-record",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "business",
+   "topic": "us federal reserve raises interest rate quarter point warsh unanimous trump pressure 4 to 4.25 two more hikes 2027",
+   "headline": "The U.S. Federal Reserve raises rates and signals at least two more hikes next year, ignoring Trump’s calls for cuts",
+   "id": "story-2026-12-09-pm-fed-hikes-warsh-two-more-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "business",
+   "topic": "tiktok shop launching canada first half 2027 shoppable videos live shopping affiliate program creators 16 million users",
+   "headline": "TikTok Shop is coming to Canada in the first half of 2027, letting people buy straight from videos and livestreams",
+   "id": "story-2026-12-09-pm-tiktok-shop-canada-first-half-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "business",
+   "topic": "cibc investor day 2030 targets return on equity 17 per cent 1.5 billion savings simplii wealth trade harry culham",
+   "headline": "CIBC promises higher profits and $1.5 billion in savings by 2030, and plans a commission-free trading app",
+   "id": "story-2026-12-09-pm-cibc-investor-day-2030-targets-simplii",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner oldest elephant butchery 2.6 million years ethiopia afar ali toyta elephas shungurensis oldowan stone tools hominin teamwork",
+   "headline": "Science corner: 2.6 million years ago, early human relatives made hundreds of stone tools on the spot to carve up a giant elephant",
+   "id": "story-2026-12-09-pm-oldest-elephant-butchery-ethiopia",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner ancient dna dog breeds trace to middle ages dachshund short leg nunnery greyhound bulldog nature study crag barcelona",
+   "headline": "Science corner: ancient dog DNA shows today’s breeds started splitting off in the Middle Ages, and a 1500s dog was already part dachshund",
+   "id": "story-2026-12-09-pm-dog-breeds-medieval-dna-dachshund",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google gemini agent for business worldwide rollout minis virtual coworkers workspace gmail rival models pichai kurian",
+   "headline": "Google opens its Gemini work agent to businesses worldwide and adds “minis,” small AI helpers for repeat tasks",
+   "id": "story-2026-12-09-pm-google-gemini-agent-minis-worldwide",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "rivian autonomy ai day point to point hands free driving d2 uber robotaxi in car assistant claude gpt live starbucks",
+   "headline": "Rivian says hands-free, start-to-finish driving arrives next week, and its in-car assistant will be able to send work updates and order coffee",
+   "id": "story-2026-12-09-pm-rivian-ai-day-point-to-point-assistant",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral instagram calabasas girl eden strolls past hidden cougar puma doorbell camera pokemon cards santa hat",
+   "headline": "An 11-year-old in a Santa hat strolls past a cougar hiding in the bushes on her way to school. She was busy thinking about Pokémon cards",
+   "id": "story-2026-12-09-pm-calabasas-girl-cougar-pokemon-cards",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "viral instagram garth brooks hamilton td coliseum great state of canada slip booed let's try that again",
+   "headline": "Garth Brooks thanks Hamilton for welcoming him to “your great state of Canada,” hears the boos, and tries again",
+   "id": "story-2026-12-09-pm-garth-brooks-great-state-of-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "oilers at sabres thursday buffalo sixth straight win after 5-1 rout minnesota mcdavid nine game point streak",
+   "headline": "Edmonton Oilers at Buffalo Sabres",
+   "id": "story-2026-12-09-pm-oilers-next",
    "returning": false
   }
  ]
