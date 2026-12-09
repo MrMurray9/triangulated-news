@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-08T16:16-06:00",
+ "updated": "2026-12-09T06:18-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12026,6 +12026,186 @@
    "topic": "oilers at wild tonight st paul mcdavid northern star award levi starts buffalo thursday",
    "headline": "Edmonton Oilers at Minnesota Wild",
    "id": "story-2026-12-08-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta rcmp national impaired driving enforcement day dec 5 56 drivers removed sheriffs immediate roadside sanctions holiday",
+   "headline": "Alberta police pull 56 suspected impaired drivers off the road in a single day, and warn holiday drivers to plan a sober ride",
+   "id": "story-2026-12-09-am-rcmp-56-impaired-drivers-enforcement-day",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta 50 million three years seniors social prescribing non-medical home supports neudorf lethbridge aging in place",
+   "headline": "Alberta puts $50 million over three years into rides, meals and housekeeping help so more seniors can stay in their own homes",
+   "id": "story-2026-12-09-am-alberta-50m-seniors-home-supports",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "environment and climate change canada winter outlook super el nino warmer than normal milder drier prairies cold snaps merryfield jennifer smith",
+   "headline": "A “super El Niño” means a warmer-than-normal winter for most of Canada, and a milder, drier one on the Prairies, federal forecasters say",
+   "id": "story-2026-12-09-am-super-el-nino-milder-winter-outlook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "rcmp in our hands campaign online grooming sextortion violent extremism youth gaming platforms northwest region alberta saskatchewan manitoba",
+   "headline": "Mounties take their “In Our Hands” campaign across the Prairies and North, warning that predators reach kids through games and apps",
+   "id": "story-2026-12-09-am-rcmp-in-our-hands-online-extremism-campaign",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "royal lepage 2027 market survey forecast home prices rise 2 per cent turning point buyers return postponed purchases phil soper",
+   "headline": "Royal LePage expects Canadian home prices to rise 2% in 2027, calling it a “turning point” as buyers who waited start coming back",
+   "id": "story-2026-12-09-am-royal-lepage-2027-housing-turning-point",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "world",
+   "topic": "houthi projectile strike riyadh kingdom tower kingdom centre 13 injured olaya alwaleed bin talal saudi coalition intercepted",
+   "headline": "A Houthi strike damages Riyadh’s Kingdom Tower, the city’s famous “bottle-opener” skyscraper, and injures 13 people",
+   "id": "story-2026-12-09-am-houthis-hit-riyadh-kingdom-tower",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "world",
+   "topic": "north korea fires multiple short range ballistic missiles east sea pyongyang 800 km kn-23 first in 39 days after kim xi beijing summit",
+   "headline": "North Korea fires several ballistic missiles toward the sea, its first launch in about 40 days, right after Kim’s state visit to China",
+   "id": "story-2026-12-09-am-north-korea-missiles-after-kim-china-visit",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "world",
+   "topic": "hiroshima dental clinic shooting two men dead revolver japan rare gun violence kyodo nhk",
+   "headline": "Two men are found shot dead inside a dental clinic in Hiroshima, a rare shooting in a country with very strict gun laws",
+   "id": "story-2026-12-09-am-hiroshima-dental-clinic-shooting",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "world",
+   "topic": "nancy pelosi farewell speech house floor first woman speaker 40 years san francisco our children clarion call retiring",
+   "headline": "Nancy Pelosi, the first woman to be U.S. House speaker, says goodbye to Congress after nearly 40 years with a “clarion call” to Democrats",
+   "id": "story-2026-12-09-am-pelosi-farewell-speech-house",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "business",
+   "topic": "spotify cuts 5 per cent workforce 400 jobs 250 more 2027 close netherlands office six hubs co-ceos norstrom soderstrom ai shift",
+   "headline": "Spotify lays off about 400 people, roughly 5% of staff, and plans 250 more job losses next year as its new bosses reorganize for AI",
+   "id": "story-2026-12-09-am-spotify-layoffs-400-ai-overhaul",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "business",
+   "topic": "melrose industries gkn aerospace takeover proposal advent international bain capital 8.8 billion pounds 705.4p shares jump ftse 100",
+   "headline": "Private equity firms bid £8.8 billion for Melrose, the British maker of jet engine and airframe parts, and its shares jump more than 20%",
+   "id": "story-2026-12-09-am-melrose-gkn-8-8bn-takeover-bid",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "science",
+   "topic": "mit carbon mapper satellite nitrogen oxides colossus 2 memphis southaven gas turbines 19 times permit pnas data center pollution",
+   "headline": "Science corner: for the first time, a satellite measures the smog-making gas from one AI data centre’s power plant, about 19 times its permit level",
+   "id": "story-2026-12-09-am-satellite-measures-data-centre-smog-gas",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "microsoft president brad smith borrowed time ai safety mandatory testing laws fda-style agency recursive self improvement off limits",
+   "headline": "Microsoft’s president says the world is “living on borrowed time” on AI safety and asks for FDA-style testing of the most powerful models",
+   "id": "story-2026-12-09-am-microsoft-brad-smith-borrowed-time-ai-laws",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "cia sharing secret economic intelligence us ai companies china ai washington post report mao ning serious concern trade secrets policy break",
+   "headline": "The CIA is reportedly giving top U.S. AI companies secret intelligence on China’s AI work, and Beijing says it’s “seriously concerned”",
+   "id": "story-2026-12-09-am-cia-briefs-us-ai-firms-china-objects",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "new south wales bans smart glasses public schools 2027 covert recording prue car western australia victoria meta glasses",
+   "headline": "Australia’s biggest state will keep camera-equipped smart glasses out of public schools, calling them a “covert surveillance risk”",
+   "id": "story-2026-12-09-am-nsw-smart-glasses-school-prohibition",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook burlington wisconsin police inflatable snowman bitten deflated video man turned himself in remorseful",
+   "headline": "A Wisconsin police department asks Facebook to help find the man who bit an inflatable snowman, and he turns himself in",
+   "id": "story-2026-12-09-am-burlington-police-snowman-biter",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral facebook pinellas county seminole high teacher kathy debellis kidney plea caley forbes paired exchange tampa general four lives",
+   "headline": "A Florida teacher shares on Facebook that she needs a kidney, a co-worker answers, and their swap ends up helping four people",
+   "id": "story-2026-12-09-am-teacher-facebook-plea-kidney-match",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral instagram rajasthan class 1 boy prince gurjar class monitor election kurkure chips erasers 27 of 35 votes kekri ajmer",
+   "headline": "A six-year-old in India wins his class monitor election after handing out chips and erasers, and the internet calls it a campaign masterclass",
+   "id": "story-2026-12-09-am-class-1-monitor-wins-with-chips-and-erasers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "viral bangladesh prime minister tarique rahman adopts cat tied to shop narayanganj video animal welfare association gulshan residence",
+   "headline": "A video of a cat tied up outside a shop reaches Bangladesh’s prime minister, and now it lives at his house",
+   "id": "story-2026-12-09-am-bangladesh-pm-adopts-tied-up-cat",
+   "returning": false
+  },
+  {
+   "date": "2026-12-09",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "oilers at sabres thursday buffalo keybank center five game win streak beat wild 5-1 mcdavid nine game point streak ottawa montreal",
+   "headline": "Edmonton Oilers at Buffalo Sabres",
+   "id": "story-2026-12-09-am-oilers-next",
    "returning": false
   }
  ]
