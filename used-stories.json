@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-09T16:16-06:00",
+ "updated": "2026-12-10T06:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12368,6 +12368,177 @@
    "topic": "oilers at sabres thursday buffalo sixth straight win after 5-1 rout minnesota mcdavid nine game point streak",
    "headline": "Edmonton Oilers at Buffalo Sabres",
    "id": "story-2026-12-09-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "enjoy the mild thursday environment canada says a winter storm hits alberta friday with snow 70 to 90 km h gusts and",
+   "headline": "Enjoy the mild Thursday: Environment Canada says a winter storm hits Alberta Friday with snow, 70 to 90 km/h gusts and a drop to seasonal cold",
+   "id": "story-2026-12-10-am-mild-thursday-then-friday-storm",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary council trims next year s planned tax hike from 15 to about 12 6 so far and finds 180 million for",
+   "headline": "Calgary council trims next year’s planned tax hike from 15% to about 12.6% so far, and finds $180 million for rec centres, with a deadline tonight",
+   "id": "story-2026-12-10-am-calgary-budget-tax-hike-trimmed-rec-centres",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "94 of canadians now say too many places ask for tips and half say they go out less because of it an",
+   "headline": "94% of Canadians now say too many places ask for tips, and half say they go out less because of it, an Angus Reid poll finds",
+   "id": "story-2026-12-10-am-angus-reid-tipping-fatigue-poll",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "porter pilots open a strike centre while talks run late into the night a walkout is possible from dec 14 but all",
+   "headline": "Porter pilots open a strike centre while talks run late into the night. A walkout is possible from Dec. 14, but all flights are normal for now",
+   "id": "story-2026-12-10-am-porter-pilots-strike-centre-dec-14",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "a global fluoride shortage means ottawa and hamilton will stop adding fluoride to tap water this month and winnipeg has cut its",
+   "headline": "A global fluoride shortage means Ottawa and Hamilton will stop adding fluoride to tap water this month, and Winnipeg has cut its dose",
+   "id": "story-2026-12-10-am-fluoride-shortage-ottawa-hamilton-winnipeg",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "world",
+   "topic": "putin says russia will take the rest of donetsk and only then decide what to do next giving no end date for",
+   "headline": "Putin says Russia will take the rest of Donetsk and only then “decide what to do next,” giving no end date for the war at his year-end news conference",
+   "id": "story-2026-12-10-am-putin-year-end-news-conference-donetsk",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "world",
+   "topic": "israel s parliament votes today on gadi eisenkot s new government which would end benjamin netanyahu s time as prime minister the",
+   "headline": "Israel’s parliament votes today on Gadi Eisenkot’s new government, which would end Benjamin Netanyahu’s time as prime minister",
+   "id": "story-2026-12-10-am-knesset-confidence-vote-eisenkot-government",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "world",
+   "topic": "militant attacks in northern mozambique force more than 54 000 people from their homes in about 10 days and more than half",
+   "headline": "Militant attacks in northern Mozambique force more than 54,000 people from their homes in about 10 days, and more than half are children",
+   "id": "story-2026-12-10-am-mozambique-cabo-delgado-54000-displaced",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "world",
+   "topic": "an old injured tiger that slipped out of a zoo rescue centre near chennai has dodged 300 searchers thermal drones and two",
+   "headline": "An old, injured tiger that slipped out of a zoo rescue centre near Chennai has dodged 300 searchers, thermal drones and two elephants for six days",
+   "id": "story-2026-12-10-am-vandalur-tiger-escape-chennai-day-six",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "business",
+   "topic": "u s home sales sink to their slowest pace since 2010 as mortgage rates above 7 keep buyers on the sidelines sales",
+   "headline": "U.S. home sales sink to their slowest pace since 2010, as mortgage rates above 7% keep buyers on the sidelines",
+   "id": "story-2026-12-10-am-us-existing-home-sales-lowest-since-2010",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "business",
+   "topic": "broadcom s ai chip sales more than triple to us 22 3 billion and it sets aside us 20 billion to buy",
+   "headline": "Broadcom’s AI chip sales more than triple to US$22.3 billion, and it sets aside US$20 billion to buy back its own shares",
+   "id": "story-2026-12-10-am-broadcom-ai-chip-sales-245-percent-buyback",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "business",
+   "topic": "china exports a record 10 million plus vehicles in 11 months as car sales at home keep shrinking china shipped more than",
+   "headline": "China exports a record 10 million-plus vehicles in 11 months, as car sales at home keep shrinking",
+   "id": "story-2026-12-10-am-china-vehicle-exports-top-10-million",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a map of 3 7 million skin cells suggests why eczema and psoriasis flare up again in exactly the same",
+   "headline": "Science corner: a map of 3.7 million skin cells suggests why eczema and psoriasis flare up again in exactly the same spots",
+   "id": "story-2026-12-10-am-skin-atlas-eczema-psoriasis-hidden-niches",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner italy will design and build the first home for astronauts on the moon s surface under a new deal with",
+   "headline": "Science corner: Italy will design and build the first home for astronauts on the Moon’s surface, under a new deal with NASA",
+   "id": "story-2026-12-10-am-nasa-italy-lunar-habitation-module",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "a toronto phd student asks claude to find planet 9 in under five hours it turns up a new dwarf planet candidate",
+   "headline": "A Toronto PhD student asks Claude to “find Planet 9.” In under five hours it turns up a new dwarf planet candidate hiding in old telescope images",
+   "id": "story-2026-12-10-am-claude-dwarf-planet-candidate-toronto-student",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openai says a typical chatgpt question uses about as much power as 15 seconds of tv in its first report on ai",
+   "headline": "OpenAI says a typical ChatGPT question uses about as much power as 15 seconds of TV, in its first report on AI’s water and electricity use",
+   "id": "story-2026-12-10-am-openai-chatgpt-water-electricity-per-query",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "fyre festival famous for disaster relief tents and sad cheese sandwiches says it s coming back this time in fiji and without",
+   "headline": "Fyre Festival, famous for disaster-relief tents and sad cheese sandwiches, says it’s coming back, this time in Fiji and without its jailed founder",
+   "id": "story-2026-12-10-am-fyre-festival-returns-fiji-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "london knights fans set an ohl record with 21 239 teddy bears for the salvation army on a night their team lost",
+   "headline": "London Knights fans set an OHL record with 21,239 teddy bears for the Salvation Army, on a night their team lost 8-2",
+   "id": "story-2026-12-10-am-london-knights-teddy-bear-toss-ohl-record",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at buffalo sabres puck drop is 6 p m edmonton time on sportsnet west the 22 7 4 oilers are",
+   "headline": "Edmonton Oilers at Buffalo Sabres",
+   "id": "story-2026-12-10-am-oilers-next",
    "returning": false
   }
  ]
