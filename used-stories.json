@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-10T06:19-06:00",
+ "updated": "2026-12-10T16:17-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12539,6 +12539,177 @@
    "topic": "edmonton oilers at buffalo sabres puck drop is 6 p m edmonton time on sportsnet west the 22 7 4 oilers are",
    "headline": "Edmonton Oilers at Buffalo Sabres",
    "id": "story-2026-12-10-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "two young brothers 6 and 10 die after a school bus hits them in a dark crosswalk near their school in coalhurst",
+   "headline": "Two young brothers, 6 and 10, die after a school bus hits them in a dark crosswalk near their school in Coalhurst",
+   "id": "story-2026-12-10-pm-coalhurst-brothers-school-bus",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "amba the edmonton valley zoo s last amur tiger is put down at 18 after kidney and spine problems the zoo says",
+   "headline": "Amba, the Edmonton Valley Zoo’s last Amur tiger, is put down at 18 after kidney and spine problems",
+   "id": "story-2026-12-10-pm-valley-zoo-amba-tiger-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta will let police hold drunk or high people in a new calgary centre for up to a day and is sending",
+   "headline": "Alberta will let police hold drunk or high people in a new Calgary centre for up to a day, and is sending 20 sheriffs downtown",
+   "id": "story-2026-12-10-pm-calgary-intoxication-stabilization-centre",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canada now runs its own overseas spy service carney reveals ending its status as the only g7 country without one speaking at",
+   "headline": "Canada now runs its own overseas spy service, Carney reveals, ending its status as the only G7 country without one",
+   "id": "story-2026-12-10-pm-canada-overseas-spy-agency-g7",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "an suv smashes into the lobby of university hospital in london ont hurting five people and trapping some in an elevator the",
+   "headline": "An SUV smashes into the lobby of University Hospital in London, Ont., hurting five people and trapping some in an elevator",
+   "id": "story-2026-12-10-pm-london-ont-hospital-lobby-crash",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "a 16 year old girl is charged with murder in the home invasion shooting of toronto musician michael eckert and police say",
+   "headline": "A 16-year-old girl is charged with murder in the home-invasion shooting of Toronto musician Michael Eckert, and police say others were involved",
+   "id": "story-2026-12-10-pm-toronto-musician-eckert-teen-charged",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "world",
+   "topic": "don mclean who wrote american pie and vincent dies at 81 mclean died thursday of cardiac arrest from heart disease complications at",
+   "headline": "Don McLean, who wrote “American Pie” and “Vincent,” dies at 81",
+   "id": "story-2026-12-10-pm-don-mclean-dies-american-pie",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "world",
+   "topic": "the maldives declares a national disaster as cyclone kaani heads for the islands and people are told to stock up president mohamed",
+   "headline": "The Maldives declares a national disaster as Cyclone Kaani heads for the islands, and people are told to stock up",
+   "id": "story-2026-12-10-pm-maldives-cyclone-kaani-disaster",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "world",
+   "topic": "now official eisenkot wins the knesset vote 58 to 50 and is sworn in as prime minister sending netanyahu into opposition the",
+   "headline": "Now official: Eisenkot wins the Knesset vote 58 to 50 and is sworn in as prime minister, sending Netanyahu into opposition",
+   "id": "story-2026-12-10-pm-eisenkot-sworn-in-netanyahu-out",
+   "returning": true
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "business",
+   "topic": "the dow falls about 1 586 points and the s p 500 drops 2 9 as u s inflation stays at 3",
+   "headline": "The Dow falls about 1,586 points and the S&P 500 drops 2.9% as U.S. inflation stays at 3.7% and more rate hikes loom",
+   "id": "story-2026-12-10-pm-wall-street-wipeout-inflation-3-7",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "business",
+   "topic": "costco beats wall street forecasts as shoppers of every income stock up in bulk and its canadian warehouses grow 5 9 revenue",
+   "headline": "Costco beats Wall Street forecasts as shoppers of every income stock up in bulk, and its Canadian warehouses grow 5.9%",
+   "id": "story-2026-12-10-pm-costco-q1-beats-warehouse-club",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner an ai study of 7 807 pets sorts them into five personality types from clingy to calm whatever they look",
+   "headline": "Science corner: an AI study of 7,807 pets sorts them into five personality types, from clingy to calm, whatever they look like",
+   "id": "story-2026-12-10-pm-dogs-five-personality-types-ai-study",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner at a dutch music festival mosquitoes landed more on people who drank beer or shared a bed the night before",
+   "headline": "Science corner: at a Dutch music festival, mosquitoes landed more on people who drank beer or shared a bed the night before",
+   "id": "story-2026-12-10-pm-mosquitoes-beer-festival-study",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "virginia s governor wants safety tests for powerful ai models crime penalties for stripping safeguards and the power to cut computing during",
+   "headline": "Virginia’s governor wants safety tests for powerful AI models, crime penalties for stripping safeguards, and the power to cut computing during an emergency",
+   "id": "story-2026-12-10-pm-virginia-spanberger-ai-rules",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "wisdom the world s oldest known wild bird is back on midway at about 75 with a new partner and maybe another",
+   "headline": "Wisdom, the world’s oldest known wild bird, is back on Midway at about 75, with a new partner and maybe another egg on the way",
+   "id": "story-2026-12-10-pm-wisdom-albatross-new-partner-75",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "an 82 year old widow in france picks up a controller for the first time and grand theft auto vi turns her",
+   "headline": "An 82-year-old widow in France picks up a controller for the first time, and Grand Theft Auto VI turns her retirement home into a gaming club",
+   "id": "story-2026-12-10-pm-gta-vi-french-retirement-home",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "aloka the peace dog goes wild with joy when his monk comes home to texas after a month away aloka became famous",
+   "headline": "Aloka the “Peace Dog” goes wild with joy when his monk comes home to Texas after a month away",
+   "id": "story-2026-12-10-pm-aloka-peace-dog-monk-reunion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a lioness who went blind at 12 lived five more years in the wild because her two daughters never left her side",
+   "headline": "A lioness who went blind at 12 lived five more years in the wild, because her two daughters never left her side",
+   "id": "story-2026-12-10-pm-blind-lioness-josie-daughters",
+   "returning": false
+  },
+  {
+   "date": "2026-12-10",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at buffalo sabres game time is 6 p m edmonton time on sportsnet west with edmonton on a five game",
+   "headline": "Edmonton Oilers at Buffalo Sabres",
+   "id": "story-2026-12-10-pm-oilers-next",
    "returning": false
   }
  ]
