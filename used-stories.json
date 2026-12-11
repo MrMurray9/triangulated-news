@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-10T16:17-06:00",
+ "updated": "2026-12-11T06:30-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12710,6 +12710,168 @@
    "topic": "edmonton oilers at buffalo sabres game time is 6 p m edmonton time on sportsnet west with edmonton on a five game",
    "headline": "Edmonton Oilers at Buffalo Sabres",
    "id": "story-2026-12-10-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "an independent review says alberta s decisions on police misconduct are too slow and too secret and warns public trust is at",
+   "headline": "An independent review says Alberta’s decisions on police misconduct are too slow and too secret, and warns public trust is at risk",
+   "id": "story-2026-12-11-am-police-oversight-review-secrecy",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "approved 8 to 7 calgary council passes its budget with a 12 86 municipal tax hike for 2027 the vote came late",
+   "headline": "Approved 8 to 7: Calgary council passes its budget with a 12.86% municipal tax hike for 2027",
+   "id": "story-2026-12-11-am-calgary-budget-approved-12-86-tax-hike",
+   "returning": true
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "stellantis drops plans to sell its idled brampton assembly plant in a three year deal with ottawa ontario and unifor the deal",
+   "headline": "Stellantis drops plans to sell its idled Brampton assembly plant, in a three-year deal with Ottawa, Ontario and Unifor",
+   "id": "story-2026-12-11-am-stellantis-brampton-sale-reversed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "world",
+   "topic": "south korea s parliament impeaches chief justice jo hee de the first time in modern history thursday s vote centred on jo",
+   "headline": "South Korea’s parliament impeaches Chief Justice Jo Hee-de, the first time in modern history",
+   "id": "story-2026-12-11-am-south-korea-impeaches-chief-justice",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "world",
+   "topic": "france s lecornu survives two no confidence votes after the far right agrees to abstain but more votes are coming on tuesday",
+   "headline": "France’s Lecornu survives two no-confidence votes after the far right agrees to abstain, but more votes are coming",
+   "id": "story-2026-12-11-am-france-lecornu-survives-censure-motions",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "world",
+   "topic": "at 21 uzbekistan s javokhir sindarov becomes world chess champion after a draw with gukesh in geneva sindarov went into game 13",
+   "headline": "At 21, Uzbekistan’s Javokhir Sindarov becomes world chess champion after a draw with Gukesh in Geneva",
+   "id": "story-2026-12-11-am-sindarov-world-chess-champion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "world",
+   "topic": "passport details of harry meghan bill gates and world leaders appear online after a researcher says he broke into six countries immigration",
+   "headline": "Passport details of Harry, Meghan, Bill Gates and world leaders appear online after a researcher says he broke into six countries’ immigration systems",
+   "id": "story-2026-12-11-am-passport-data-breach-immigration-systems",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "business",
+   "topic": "dollarama raises its canadian sales forecast again after shoppers made more trips with quarterly sales topping 2 billion the discount chain now",
+   "headline": "Dollarama raises its Canadian sales forecast again after shoppers made more trips, with quarterly sales topping $2 billion",
+   "id": "story-2026-12-11-am-dollarama-raises-forecast",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "business",
+   "topic": "china s geely names the electric e5 suv as its first model for canada and the first shipment is already in vancouver",
+   "headline": "China’s Geely names the electric E5 SUV as its first model for Canada, and the first shipment is already in Vancouver",
+   "id": "story-2026-12-11-am-geely-e5-first-model-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner after eight years together bepicolombo s two orbiters have split apart at mercury the european space agency s mercury planetary",
+   "headline": "Science corner: after eight years together, BepiColombo’s two orbiters have split apart at Mercury",
+   "id": "story-2026-12-11-am-bepicolombo-orbiters-separate-mercury",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner hard physical work high body weight and smoking account for more than a third of the disability from lower back",
+   "headline": "Science corner: hard physical work, high body weight and smoking account for more than a third of the disability from lower back pain",
+   "id": "story-2026-12-11-am-lower-back-pain-three-risk-factors",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "carney says ai poses an existential risk to humanity but it is a risk that s manageable but it has to be",
+   "headline": "Carney says AI poses an existential risk to humanity, but “it is a risk that’s manageable, but it has to be managed”",
+   "id": "story-2026-12-11-am-carney-ai-existential-risk-manageable",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic now rates the catastrophic risk from ai that helps build its successors as uncertain up from low in an update to",
+   "headline": "Anthropic now rates the catastrophic risk from AI that helps build its successors as “uncertain,” up from “low”",
+   "id": "story-2026-12-11-am-anthropic-raises-ai-risk-rating",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "children in a remote bihar village asked for a school in a short video and the state is now setting one up",
+   "headline": "Children in a remote Bihar village asked for a school in a short video, and the state is now setting one up",
+   "id": "story-2026-12-11-am-bihar-children-viral-school-appeal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "drivers on england s m4 formed a rolling roadblock to save a dog loose on the motorway and she came out unhurt",
+   "headline": "Drivers on England’s M4 formed a rolling roadblock to save a dog loose on the motorway, and she came out unhurt",
+   "id": "story-2026-12-11-am-m4-drivers-rolling-roadblock-rescue",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a broadway actress jumped into malaysia s melaka river to save a struggling dog when she realized nobody nearby could swim the",
+   "headline": "A Broadway actress jumped into Malaysia’s Melaka River to save a struggling dog when she realized nobody nearby could swim",
+   "id": "story-2026-12-11-am-broadway-actress-melaka-river-rescue",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "an iowa ups driver heard a cat crying found her hanging upside down by her tail in a thorn bush and cut",
+   "headline": "An Iowa UPS driver heard a cat crying, found her hanging upside down by her tail in a thorn bush, and cut her free",
+   "id": "story-2026-12-11-am-ups-driver-frees-cat-thorn-bush",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at ottawa senators last night in buffalo the oilers won 3 1 for their sixth straight victory connor mcdavid scored",
+   "headline": "Edmonton Oilers at Ottawa Senators",
+   "id": "story-2026-12-11-am-oilers-next",
    "returning": false
   }
  ]
