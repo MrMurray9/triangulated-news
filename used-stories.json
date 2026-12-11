@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-11T06:30-06:00",
+ "updated": "2026-12-11T16:20-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -12872,6 +12872,168 @@
    "topic": "edmonton oilers at ottawa senators last night in buffalo the oilers won 3 1 for their sixth straight victory connor mcdavid scored",
    "headline": "Edmonton Oilers at Ottawa Senators",
    "id": "story-2026-12-11-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta fast tracks 15 new and upgraded schools including four in edmonton and two high schools in beaumont the province says the",
+   "headline": "Alberta fast-tracks 15 new and upgraded schools, including four in Edmonton and two high schools in Beaumont",
+   "id": "story-2026-12-11-pm-classroom-projects-fast-tracked-beaumont",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "the man who sold the rifle used to kill two edmonton police officers in 2023 is sentenced to nine years dennis okeymow",
+   "headline": "The man who sold the rifle used to kill two Edmonton police officers in 2023 is sentenced to nine years",
+   "id": "story-2026-12-11-pm-okeymow-sentenced-nine-years-police-deaths",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "the n w t launches a formal dispute with alberta over plans to release treated oilsands tailings water into the athabasca river",
+   "headline": "The N.W.T. launches a formal dispute with Alberta over plans to release treated oilsands tailings water into the Athabasca River",
+   "id": "story-2026-12-11-pm-nwt-formal-dispute-tailings-release",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "modi lands in toronto for his first visit to canada since 2015 as thousands rally for him and sikh protesters gather across",
+   "headline": "Modi lands in Toronto for his first visit to Canada since 2015, as thousands rally for him and Sikh protesters gather across the street",
+   "id": "story-2026-12-11-pm-modi-arrives-first-visit-since-2015",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "regina conservative mp michael kram won t run federally again and plans to seek a saskatchewan party seat instead kram who has",
+   "headline": "Regina Conservative MP Michael Kram won’t run federally again and plans to seek a Saskatchewan Party seat instead",
+   "id": "story-2026-12-11-pm-kram-leaving-federal-politics-sask-party",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "world",
+   "topic": "trump says putin agreed to two holiday ceasefires in ukraine and a swap of 3 404 prisoners and zelenskyy says ukraine supports",
+   "headline": "Trump says Putin agreed to two holiday ceasefires in Ukraine and a swap of 3,404 prisoners, and Zelenskyy says Ukraine supports it",
+   "id": "story-2026-12-11-pm-holiday-ceasefires-prisoner-swap-3404",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "world",
+   "topic": "a car bomb in central kyiv kills a decorated ukrainian general and russian strikes on two buses in zaporizhzhia kill at least",
+   "headline": "A car bomb in central Kyiv kills a decorated Ukrainian general, and Russian strikes on two buses in Zaporizhzhia kill at least 25",
+   "id": "story-2026-12-11-pm-kyiv-car-bomb-general-zaporizhzhia-buses",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "world",
+   "topic": "punch the baby monkey who won hearts worldwide by hugging a stuffed orangutan has died at 16 months punch was abandoned by",
+   "headline": "Punch, the baby monkey who won hearts worldwide by hugging a stuffed orangutan, has died at 16 months",
+   "id": "story-2026-12-11-pm-punch-macaque-orangutan-plush-death",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "business",
+   "topic": "canadians now owe about 1 77 for every dollar they take home and household wealth slipped to 19 5 trillion statistics canada",
+   "headline": "Canadians now owe about $1.77 for every dollar they take home, and household wealth slipped to $19.5 trillion, Statistics Canada says",
+   "id": "story-2026-12-11-pm-household-debt-177-net-worth-dips",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "business",
+   "topic": "oil falls below us 85 for the first time in four months on iran peace hopes and canadian energy stocks drop 5",
+   "headline": "Oil falls below US$85 for the first time in four months on Iran peace hopes, and Canadian energy stocks drop 5.5%",
+   "id": "story-2026-12-11-pm-oil-below-85-energy-stocks-slide",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner nasa s imap maps our solar system s protective bubble and finds a long comet like tail with mysterious bright",
+   "headline": "Science corner: NASA’s IMAP maps our solar system’s protective bubble and finds a long, comet-like tail with mysterious bright spots",
+   "id": "story-2026-12-11-pm-imap-heliosphere-filament-long-tail",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner baby squid grow their brains 200 fold using neural fountains behind their eyes not inside their heads hummingbird bobtail squid",
+   "headline": "Science corner: baby squid grow their brains 200-fold using “neural fountains” behind their eyes, not inside their heads",
+   "id": "story-2026-12-11-pm-squid-neural-fountains-behind-eyes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openai releases gpt 6 3 astra which can watch video hear tone of voice and work on its own for more than",
+   "headline": "OpenAI releases GPT-6.3 Astra, which can watch video, hear tone of voice and work on its own for more than a day",
+   "id": "story-2026-12-11-pm-openai-gpt-6-3-astra-persistent-mode",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google and samsung s gemini ai glasses go on sale in the u s but there s no canadian launch date yet",
+   "headline": "Google and Samsung’s Gemini AI glasses go on sale in the U.S., but there’s no Canadian launch date yet",
+   "id": "story-2026-12-11-pm-google-samsung-ai-glasses-not-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a part timer s 15 minute video of making toast hits 19 million views and so many orders pour in that korea",
+   "headline": "A part-timer’s 15-minute video of making toast hits 19 million views, and so many orders pour in that Korea’s Isaac Toast pauses delivery",
+   "id": "story-2026-12-11-pm-isaac-toast-part-timer-video-orders-flood",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a scottish dad with advanced cancer belts out la bamba with subway buskers in new york and the clip passes 120 million",
+   "headline": "A Scottish dad with advanced cancer belts out “La Bamba” with subway buskers in New York, and the clip passes 120 million views",
+   "id": "story-2026-12-11-pm-scottish-dad-la-bamba-nyc-subway",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "u s house speaker mike johnson read his cellphone number aloud on a hot mic and says the flood of calls and",
+   "headline": "U.S. House Speaker Mike Johnson read his cellphone number aloud on a hot mic, and says the flood of calls and texts “almost melted” the phone",
+   "id": "story-2026-12-11-pm-mike-johnson-hot-mic-phone-melted",
+   "returning": false
+  },
+  {
+   "date": "2026-12-11",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at ottawa senators the oilers go for a seventh straight win in ottawa on saturday before leaving buffalo the team",
+   "headline": "Edmonton Oilers at Ottawa Senators",
+   "id": "story-2026-12-11-pm-oilers-next",
    "returning": false
   }
  ]
