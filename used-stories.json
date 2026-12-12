@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-11T16:20-06:00",
+ "updated": "2026-12-12T06:23-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13034,6 +13034,186 @@
    "topic": "edmonton oilers at ottawa senators the oilers go for a seventh straight win in ottawa on saturday before leaving buffalo the team",
    "headline": "Edmonton Oilers at Ottawa Senators",
    "id": "story-2026-12-11-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "borrowing 200 million to renew edmonton s aging bus fleet is the most popular addition councillors want in the city s capital",
+   "headline": "Borrowing $200 million to renew Edmonton’s aging bus fleet is the most popular addition councillors want in the city’s capital budget",
+   "id": "story-2026-12-12-am-edmonton-council-200m-bus-borrowing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "five months after a car hit a gas line and set off a deadly north edmonton fire the 62 year old driver",
+   "headline": "Five months after a car hit a gas line and set off a deadly north Edmonton fire, the 62-year-old driver is charged with careless driving",
+   "id": "story-2026-12-12-am-killarney-fire-driver-careless-driving",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "airdrie students talk to alberta born astronaut joshua kutryk on the space station by amateur radio and ask how astronauts shower sleep",
+   "headline": "Airdrie students talk to Alberta-born astronaut Joshua Kutryk on the space station by amateur radio, and ask how astronauts shower, sleep and cope with missing family",
+   "id": "story-2026-12-12-am-airdrie-students-radio-kutryk-iss",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "ontario awards 185 5 million in contracts to nine southwestern ontario companies to build the g7 s first small modular reactor even",
+   "headline": "Ontario awards $185.5 million in contracts to nine southwestern Ontario companies to build the G7’s first small modular reactor, even though the project is running late",
+   "id": "story-2026-12-12-am-ontario-smr-contracts-185m",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "quebec becomes the first province to ban selling energy drinks to anyone under 16 a law named for a teen who died",
+   "headline": "Quebec becomes the first province to ban selling energy drinks to anyone under 16, a law named for a teen who died on a school ski trip",
+   "id": "story-2026-12-12-am-quebec-energy-drink-ban-under-16",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "world",
+   "topic": "blasts at an explosives factory near belgrade kill several people including a firefighter injure about 700 and force a whole town to",
+   "headline": "Blasts at an explosives factory near Belgrade kill several people, including a firefighter, injure about 700 and force a whole town to evacuate",
+   "id": "story-2026-12-12-am-serbia-baric-explosives-factory-blast",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "world",
+   "topic": "the death toll from a saudi airstrike on a houthi run prison in northern yemen rises to at least 41 and the",
+   "headline": "The death toll from a Saudi airstrike on a Houthi-run prison in northern Yemen rises to at least 41, and the Houthis now say 55",
+   "id": "story-2026-12-12-am-yemen-saada-prison-strike-toll",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "world",
+   "topic": "ethel caterham the world s oldest person dies at 117 and the title passes to naomi whitehead 116 of pennsylvania caterham died",
+   "headline": "Ethel Caterham, the world’s oldest person, dies at 117, and the title passes to Naomi Whitehead, 116, of Pennsylvania",
+   "id": "story-2026-12-12-am-ethel-caterham-oldest-person-dies-117",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "world",
+   "topic": "eu countries agree to a 22nd package of sanctions on russia that would bar its flag at sporting events in the eu",
+   "headline": "EU countries agree to a 22nd package of sanctions on Russia that would bar its flag at sporting events in the EU and ban visas for Russian ex-soldiers",
+   "id": "story-2026-12-12-am-eu-22nd-sanctions-russia-athletes-flag",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "business",
+   "topic": "netflix beats fox for the u s rights to the 2030 and 2034 men s world cups in a deal reported at",
+   "headline": "Netflix beats Fox for the U.S. rights to the 2030 and 2034 men’s World Cups, in a deal reported at close to US$4 billion",
+   "id": "story-2026-12-12-am-netflix-world-cup-2030-2034-us-rights",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "business",
+   "topic": "france s edf gives the final go ahead to six new nuclear reactors at an estimated 72 8 billion with the first",
+   "headline": "France’s EDF gives the final go-ahead to six new nuclear reactors, at an estimated €72.8 billion, with the first due in 2038",
+   "id": "story-2026-12-12-am-edf-epr2-six-reactors-investment",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner voyager 1 is talking again after nearly a month of silence after engineers rebooted a computer more than a light",
+   "headline": "Science corner: Voyager 1 is talking again after nearly a month of silence, after engineers rebooted a computer more than a light-day from Earth",
+   "id": "story-2026-12-12-am-voyager-1-data-returns-reset",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner nasa ends mars odyssey the longest running mission at any planet besides earth after 25 years in orbit nasa said",
+   "headline": "Science corner: NASA ends Mars Odyssey, the longest-running mission at any planet besides Earth, after 25 years in orbit",
+   "id": "story-2026-12-12-am-mars-odyssey-mission-ends-25-years",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "maryland declares the first u s state emergency over cyberattacks that officials suspect used ai after hits on unemployment systems in at",
+   "headline": "Maryland declares the first U.S. state emergency over cyberattacks that officials suspect used AI, after hits on unemployment systems in at least 17 states",
+   "id": "story-2026-12-12-am-maryland-emergency-ai-cyberattacks-unemployment",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "before the holidays amazon and ebay pull ai chatbot toys for kids after a watchdog found they don t always behave as",
+   "headline": "Before the holidays, Amazon and eBay pull AI chatbot toys for kids after a watchdog found they don’t always behave as promised",
+   "id": "story-2026-12-12-am-ai-chatbot-toys-pulled-amazon-ebay",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a possum wanders into a texas christmas parade hides behind a float s wheel and scatters the crowd and the clip passes",
+   "headline": "A possum wanders into a Texas Christmas parade, hides behind a float’s wheel and scatters the crowd, and the clip passes a million Facebook views",
+   "id": "story-2026-12-12-am-possum-crashes-harlingen-christmas-parade",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a real house lifted by 609 helium balloons floats about 130 km across southern california like the movie up before landing safely",
+   "headline": "A real house lifted by 609 helium balloons floats about 130 km across Southern California, like the movie Up, before landing safely in the desert",
+   "id": "story-2026-12-12-am-real-life-up-house-609-balloons",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a toronto raccoon goes record shopping on ossington avenue until staff gently sweep it out the door and the video nears a",
+   "headline": "A Toronto raccoon goes record shopping on Ossington Avenue until staff gently sweep it out the door, and the video nears a million views",
+   "id": "story-2026-12-12-am-toronto-raccoon-rotate-this-record-store",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a texas grade 4 teacher dresses as buddy the elf and dances across her classroom desks and her students reaction passes 1",
+   "headline": "A Texas Grade 4 teacher dresses as Buddy the Elf and dances across her classroom desks, and her students’ reaction passes 1.4 million views",
+   "id": "story-2026-12-12-am-katy-teacher-buddy-elf-desk-dance",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at ottawa senators two hot teams meet the oilers 23 7 4 go for a seventh straight win and connor",
+   "headline": "Edmonton Oilers at Ottawa Senators",
+   "id": "story-2026-12-12-am-oilers-next",
    "returning": false
   }
  ]
