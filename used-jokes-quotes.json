@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-12T06:23-06:00",
+ "updated": "2026-12-12T16:16-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1018,6 +1018,14 @@
    "first_used": "2026-12-12",
    "editions": [
     "2026-12-12-morning"
+   ]
+  },
+  {
+   "text": "Why did the cookie cry? Because its mother had been a wafer so long!",
+   "normalized": "why did the cookie cry because its mother had been a wafer so long",
+   "first_used": "2026-12-12",
+   "editions": [
+    "2026-12-12-evening"
    ]
   }
  ],
@@ -2197,6 +2205,15 @@
    "first_used": "2026-12-12",
    "editions": [
     "2026-12-12-morning"
+   ]
+  },
+  {
+   "text": "It seems to me that our three basic needs, for food and security and love, are so mixed and mingled and entwined that we cannot straightly think of one without the others.",
+   "attribution": "M.F.K. Fisher, The Gastronomical Me (1943), foreword",
+   "normalized": "it seems to me that our three basic needs for food and security and love are so mixed and mingled and entwined that we cannot straightly think of one without the others",
+   "first_used": "2026-12-12",
+   "editions": [
+    "2026-12-12-evening"
    ]
   }
  ]

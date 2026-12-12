@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-12T06:23-06:00",
+ "updated": "2026-12-12T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13214,6 +13214,132 @@
    "topic": "edmonton oilers at ottawa senators two hot teams meet the oilers 23 7 4 go for a seventh straight win and connor",
    "headline": "Edmonton Oilers at Ottawa Senators",
    "id": "story-2026-12-12-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "two young women are killed when a pickup hits their car in an okotoks mcdonald s parking lot and a 21 year",
+   "headline": "Two young women are killed when a pickup hits their car in an Okotoks McDonald’s parking lot, and a 21-year-old is charged with impaired driving",
+   "id": "story-2026-12-12-pm-okotoks-mcdonalds-lot-crash-two-women-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "former supreme court justice sheilah martin will lead a public inquiry into the cfb wainwright training disaster that killed five soldiers",
+   "headline": "Former Supreme Court justice Sheilah Martin will lead a public inquiry into the CFB Wainwright training disaster that killed five soldiers",
+   "id": "story-2026-12-12-pm-wainwright-inquiry-sheilah-martin",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "a torch used to seal a window likely started a five alarm fire that left about 80 people in laval que without",
+   "headline": "A torch used to seal a window likely started a five-alarm fire that left about 80 people in Laval, Que., without homes two weeks before Christmas",
+   "id": "story-2026-12-12-pm-laval-chomedey-torch-fire-80-displaced",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "carney welcomes modi to parliament hill for the first india canada bilateral talks in 11 years and both say their trade pact",
+   "headline": "Carney welcomes Modi to Parliament Hill for the first India–Canada bilateral talks in 11 years, and both say their trade pact is almost done",
+   "id": "story-2026-12-12-pm-carney-modi-parliament-hill-talks-cepa",
+   "returning": true
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "world",
+   "topic": "belgian prime minister bart de wever resigns after his five party coalition fails to agree on a cost cutting budget",
+   "headline": "Belgian Prime Minister Bart De Wever resigns after his five-party coalition fails to agree on a cost-cutting budget",
+   "id": "story-2026-12-12-pm-belgium-de-wever-resigns-budget",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "world",
+   "topic": "catalan separatist carles puigdemont flies home to barcelona after nine years in exile and promises a new independence push",
+   "headline": "Catalan separatist Carles Puigdemont flies home to Barcelona after nine years in exile and promises a new independence push",
+   "id": "story-2026-12-12-pm-puigdemont-returns-barcelona-exile",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "world",
+   "topic": "a gunman wearing white supremacist symbols kills a volunteer at a milwaukee islamic centre before an armed bystander stops him police say",
+   "headline": "A gunman wearing white supremacist symbols kills a volunteer at a Milwaukee Islamic centre before an armed bystander stops him, police say",
+   "id": "story-2026-12-12-pm-milwaukee-islamic-center-targeted-shooting",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "world",
+   "topic": "serbia s explosives factory disaster now has at least 11 dead and more than 1 700 hurt and the country declares three",
+   "headline": "Serbia’s explosives factory disaster now has at least 11 dead and more than 1,700 hurt, and the country declares three days of mourning",
+   "id": "story-2026-12-12-pm-serbia-baric-blast-toll-mourning",
+   "returning": true
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "business",
+   "topic": "the eu names a rare earth project near prince george b c a strategic priority as it tries to cut its reliance",
+   "headline": "The EU names a rare earth project near Prince George, B.C., a strategic priority as it tries to cut its reliance on China for magnet metals",
+   "id": "story-2026-12-12-pm-eu-picks-bc-wicheeda-rare-earth-project",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner scientists build a christmas tree out of one molecule 50 000 times thinner than a human hair and light it",
+   "headline": "Science corner: scientists build a Christmas tree out of one molecule, 50,000 times thinner than a human hair, and light it up",
+   "id": "story-2026-12-12-pm-christmascene-molecule-tiniest-tree",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "in his last weeks as governor newsom orders california agencies to prepare an emergency shut off plan for rogue ai and limits",
+   "headline": "In his last weeks as governor, Newsom orders California agencies to prepare an emergency shut-off plan for rogue AI and limits on AI that builds its own successors",
+   "id": "story-2026-12-12-pm-newsom-order-ai-shutoff-self-improvement",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google deepmind s new alphafold kinome predicts which enzymes flip the on off switches inside cells and releases more than 150 million",
+   "headline": "Google DeepMind’s new AlphaFold Kinome predicts which enzymes flip the on-off switches inside cells, and releases more than 150 million predictions",
+   "id": "story-2026-12-12-pm-alphafold-kinome-cell-signals",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "an amazon driver belts out have yourself a merry little christmas for a georgia family s doorbell camera and strangers chip in",
+   "headline": "An Amazon driver belts out “Have Yourself a Merry Little Christmas” for a Georgia family’s doorbell camera, and strangers chip in more than $5,000 for him",
+   "id": "story-2026-12-12-pm-amazon-driver-ring-camera-carol-5k",
+   "returning": false
+  },
+  {
+   "date": "2026-12-12",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at ottawa senators the oilers chase a seventh straight win in ottawa saturday night",
+   "headline": "Edmonton Oilers at Ottawa Senators",
+   "id": "story-2026-12-12-pm-oilers-next",
    "returning": false
   }
  ]
