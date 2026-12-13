@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-13T06:21-06:00",
+ "updated": "2026-12-13T16:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13494,6 +13494,150 @@
    "headline": "Edmonton Oilers at Montreal Canadiens",
    "id": "story-2026-12-13-am-oilers-next",
    "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "homicide detectives take over after a man dies following a noon hour assault call at a queen mary park apartment",
+   "headline": "Homicide detectives take over after a man dies following a noon-hour assault call at a Queen Mary Park apartment building",
+   "id": "story-2026-12-13-pm-queen-mary-park-suspicious-death",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "a calgary roofer and cancer survivor 23 is missing at a bali beach and his family is raising money for",
+   "headline": "A Calgary roofer and cancer survivor, 23, is missing at a Bali beach, and his family is raising money for a helicopter and boats to widen the search",
+   "id": "story-2026-12-13-pm-calgary-man-missing-bali",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "paul martin the finance minister who slew the deficit and the prime minister who championed the g20 has died at",
+   "headline": "Paul Martin, the finance minister who slew the deficit and the prime minister who championed the G20, has died at 88",
+   "id": "story-2026-12-13-pm-paul-martin-dies-88",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ottawas next equalization cheques ontarios nearly triples to 1 16 billion newfoundland and labradors drops to zero and alberta again",
+   "headline": "Ottawa’s next equalization cheques: Ontario’s nearly triples to $1.16 billion, Newfoundland and Labrador’s drops to zero, and Alberta again gets nothing",
+   "id": "story-2026-12-13-pm-equalization-2027-28-ontario-nl",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "world",
+   "topic": "iran says five tankers hit mines and caught fire in the strait of hormuz since saturday night u s central",
+   "headline": "Iran says five tankers hit mines and caught fire in the Strait of Hormuz since Saturday night; U.S. Central Command says no ship has ever hit a mine in the main lanes",
+   "id": "story-2026-12-13-pm-hormuz-five-tankers-mine-claim",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "world",
+   "topic": "pope leo names his first seven cardinals including new yorks ronald hicks and the archbishops of paris and westminster leo",
+   "headline": "Pope Leo names his first seven cardinals, including New York’s Ronald Hicks and the archbishops of Paris and Westminster",
+   "id": "story-2026-12-13-pm-pope-leo-first-seven-cardinals",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "world",
+   "topic": "israels new cabinet will vote monday to create a state commission on the oct 7 failures prime minister eisenkot says",
+   "headline": "Israel’s new cabinet will vote Monday to create a state commission on the Oct. 7 failures, Prime Minister Eisenkot says",
+   "id": "story-2026-12-13-pm-eisenkot-state-inquiry-october-7",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "world",
+   "topic": "lee majors tvs six million dollar man and the fall guy dies at 87 majors died saturday his wife faith",
+   "headline": "Lee Majors, TV’s Six Million Dollar Man and The Fall Guy, dies at 87",
+   "id": "story-2026-12-13-pm-lee-majors-dies-87",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "business",
+   "topic": "55 of canadians say theyve overspent to make the holidays special and one in five are skipping holiday travel because",
+   "headline": "55% of Canadians say they’ve overspent to make the holidays special, and one in five are skipping holiday travel because of the cost, a TD survey finds",
+   "id": "story-2026-12-13-pm-td-survey-holiday-overspending",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "business",
+   "topic": "openais business product ran 42 behind its year end sales goal in november the wall street journal reports as monthly",
+   "headline": "OpenAI’s business product ran 42% behind its year-end sales goal in November, the Wall Street Journal reports, as monthly revenue growth slowed to 3%",
+   "id": "story-2026-12-13-pm-openai-november-revenue-miss",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner cameras riding on whale sharks catch the worlds biggest fish snacking as deep as 70 metres researchers clipped",
+   "headline": "Science corner: cameras riding on whale sharks catch the world’s biggest fish snacking as deep as 70 metres",
+   "id": "story-2026-12-13-pm-whale-shark-camera-tags",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner kids whose mothers had high blood pressure diagnosed before 37 weeks of pregnancy were more likely to lag",
+   "headline": "Science corner: kids whose mothers had high blood pressure diagnosed before 37 weeks of pregnancy were more likely to lag in motor skills at five, a study of 58,314 Japanese pairs finds",
+   "id": "story-2026-12-13-pm-pregnancy-blood-pressure-child-motor-skills",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "britains andy burnham brings draft safety checks for the most powerful ai systems to world leaders and wants them to",
+   "headline": "Britain’s Andy Burnham brings draft safety checks for the most powerful AI systems to world leaders and wants them to back human control",
+   "id": "story-2026-12-13-pm-burnham-frontier-ai-checks-g20",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "getty loses its uk appeal against stability ai as judges rule a downloaded ai model isnt an infringing copy of",
+   "headline": "Getty loses its UK appeal against Stability AI, as judges rule a downloaded AI model isn’t an “infringing copy” of the photos it learned from",
+   "id": "story-2026-12-13-pm-getty-loses-stability-appeal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a florida teachers facebook post about needing a kidney led a coworker she barely knew to get tested and it",
+   "headline": "A Florida teacher’s Facebook post about needing a kidney led a coworker she barely knew to get tested, and it has set up two transplants for Monday",
+   "id": "story-2026-12-13-pm-facebook-kidney-post-two-transplants",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at montreal canadiens edmonton goes for an eighth straight win after saturdays 1 0 overtime win in ottawa",
+   "headline": "Edmonton Oilers at Montreal Canadiens",
+   "id": "story-2026-12-13-pm-oilers-next",
+   "returning": true
   }
  ]
 }
