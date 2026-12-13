@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-12T16:16-06:00",
+ "updated": "2026-12-13T06:21-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1026,6 +1026,14 @@
    "first_used": "2026-12-12",
    "editions": [
     "2026-12-12-evening"
+   ]
+  },
+  {
+   "text": "How does the moon cut its hair? Eclipse it.",
+   "normalized": "how does the moon cut its hair eclipse it",
+   "first_used": "2026-12-13",
+   "editions": [
+    "2026-12-13-morning"
    ]
   }
  ],
@@ -2214,6 +2222,15 @@
    "first_used": "2026-12-12",
    "editions": [
     "2026-12-12-evening"
+   ]
+  },
+  {
+   "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+   "attribution": "Virginia Woolf, A Room of One’s Own (1929), ch. 1",
+   "normalized": "one cannot think well love well sleep well if one has not dined well",
+   "first_used": "2026-12-13",
+   "editions": [
+    "2026-12-13-morning"
    ]
   }
  ]

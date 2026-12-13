@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-12T16:16-06:00",
+ "updated": "2026-12-13T06:21-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13340,6 +13340,159 @@
    "topic": "edmonton oilers at ottawa senators the oilers chase a seventh straight win in ottawa saturday night",
    "headline": "Edmonton Oilers at Ottawa Senators",
    "id": "story-2026-12-12-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "its official albertas new care first auto insurance system starts jan 1 after cabinet signs the orders and 11 sets",
+   "headline": "It’s official: Alberta’s new care-first auto insurance system starts Jan. 1, after cabinet signs the orders and 11 sets of rules behind it",
+   "id": "story-2026-12-13-am-care-first-auto-insurance-in-force-jan-1",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "hundreds rally at calgary city hall for jacky liang the chef killed after a new york subway beating as more",
+   "headline": "Hundreds rally at Calgary City Hall for Jacky Liang, the chef killed after a New York subway beating, as more than 100 cities hold similar events",
+   "id": "story-2026-12-13-am-calgary-rally-jacky-liang",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "ottawa formally says no to expelling u s ambassador pete hoekstra after a petition with nearly 286 000 signatures and",
+   "headline": "Ottawa formally says no to expelling U.S. Ambassador Pete Hoekstra, after a petition with nearly 286,000 signatures, and he says he delivers “the Donald Trump message”",
+   "id": "story-2026-12-13-am-ottawa-rejects-hoekstra-petition",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "potash tariff scrapped 70 billion target set carney and modi wrap up a pact cutting or ending duties on more",
+   "headline": "Potash tariff scrapped, $70-billion target set: Carney and Modi wrap up a pact cutting or ending duties on more than 95% of goods",
+   "id": "story-2026-12-13-am-canada-india-cepa-talks-concluded",
+   "returning": true
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "world",
+   "topic": "leaders fly into miami for trumps g20 at his doral resort with putin joining by video zelenskyy not invited and",
+   "headline": "Leaders fly into Miami for Trump’s G20 at his Doral resort, with Putin joining by video, Zelenskyy not invited and few deals expected",
+   "id": "story-2026-12-13-am-g20-miami-doral-opens-monday",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "world",
+   "topic": "no u s shutdown trump signs a stopgap that funds most of the government to march 19 when democrats will",
+   "headline": "No U.S. shutdown: Trump signs a stopgap that funds most of the government to March 19, when Democrats will control Congress",
+   "id": "story-2026-12-13-am-trump-signs-stopgap-march-19",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "world",
+   "topic": "gaza doctors save a baby by emergency c section after an israeli strike kills his pregnant mother and his father",
+   "headline": "Gaza doctors save a baby by emergency C-section after an Israeli strike kills his pregnant mother and his father",
+   "id": "story-2026-12-13-am-gaza-newborn-saved-after-parents-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "world",
+   "topic": "two more bodies are found in barič raising serbias explosives plant toll to 13 and officials say the evacuated town",
+   "headline": "Two more bodies are found in Barič, raising Serbia’s explosives-plant toll to 13, and officials say the evacuated town may never be livable again",
+   "id": "story-2026-12-13-am-serbia-baric-toll-13-town-destroyed",
+   "returning": true
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "world",
+   "topic": "yemen prison strike toll climbs to 57 and the houthis say they hit jeddahs port and a saudi oil pipeline",
+   "headline": "Yemen prison strike toll climbs to 57, and the Houthis say they hit Jeddah’s port and a Saudi oil pipeline in reply",
+   "id": "story-2026-12-13-am-yemen-saada-prison-toll-57-houthi-retaliation",
+   "returning": true
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "business",
+   "topic": "astrazeneca is close to buying rare obesity drugmaker rhythm pharmaceuticals for about us 10 billion the financial times reports the",
+   "headline": "AstraZeneca is close to buying rare-obesity drugmaker Rhythm Pharmaceuticals for about US$10 billion, the Financial Times reports",
+   "id": "story-2026-12-13-am-astrazeneca-nears-rhythm-deal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "business",
+   "topic": "bts edges bruno mars for 2026s top grossing tour at about us 771 million and all of the top five",
+   "headline": "BTS edges Bruno Mars for 2026’s top-grossing tour at about US$771 million, and all of the top five beat last year’s No. 1",
+   "id": "story-2026-12-13-am-pollstar-2026-top-tours-bts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "science",
+   "topic": "two giant black holes only 570 light years apart seen from when the universe was young are the closest such",
+   "headline": "Two giant black holes only 570 light-years apart, seen from when the universe was young, are the closest such pair ever confirmed that far away",
+   "id": "story-2026-12-13-am-chandra-tightest-black-hole-pair",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "science",
+   "topic": "tonight is geminids peak night and edmontons best chance to see them may be a short clear spell around 11",
+   "headline": "Tonight is Geminids peak night, and Edmonton’s best chance to see them may be a short clear spell around 11 p.m.",
+   "id": "story-2026-12-13-am-geminids-peak-tonight-edmonton-window",
+   "returning": true
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "an anthropic co founder is giving about us 2 4 billion in his own shares to nearly 20 million american",
+   "headline": "An Anthropic co-founder is giving about US$2.4 billion in his own shares to nearly 20 million American children through Trump Accounts",
+   "id": "story-2026-12-13-am-tom-brown-anthropic-shares-trump-accounts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openai wont show off its jony ive designed ai device this year after all the first look slips to 2027",
+   "headline": "OpenAI won’t show off its Jony Ive-designed AI device this year after all; the first look slips to 2027",
+   "id": "story-2026-12-13-am-openai-device-reveal-slips-to-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a stranger takes a day off work to hunt for a dog trapped five days in a van after his",
+   "headline": "A stranger takes a day off work to hunt for a dog trapped five days in a van after his owner’s stroke, and finds him healthy at a Michigan hotel",
+   "id": "story-2026-12-13-am-stranger-finds-dog-trapped-in-van",
+   "returning": false
+  },
+  {
+   "date": "2026-12-13",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at montreal canadiens the oilers bring a seven game win streak to montreal monday",
+   "headline": "Edmonton Oilers at Montreal Canadiens",
+   "id": "story-2026-12-13-am-oilers-next",
    "returning": false
   }
  ]
