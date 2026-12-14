@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-14T06:17-06:00",
+ "updated": "2026-12-14T16:19-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1050,6 +1050,14 @@
    "first_used": "2026-12-14",
    "editions": [
     "2026-12-14-morning"
+   ]
+  },
+  {
+   "text": "What does a skeleton order at a restaurant? Spare ribs.",
+   "normalized": "what does a skeleton order at a restaurant spare ribs",
+   "first_used": "2026-12-14",
+   "editions": [
+    "2026-12-14-evening"
    ]
   }
  ],
@@ -2265,6 +2273,15 @@
    "first_used": "2026-12-14",
    "editions": [
     "2026-12-14-morning"
+   ]
+  },
+  {
+   "text": "You must reflect carefully beforehand with whom you are to eat and drink, rather than what you are to eat and drink.",
+   "attribution": "Epicurus, quoted by Seneca, Moral Letters to Lucilius, Letter 19 (trans. Richard M. Gummere)",
+   "normalized": "you must reflect carefully beforehand with whom you are to eat and drink rather than what you are to eat and drink",
+   "first_used": "2026-12-14",
+   "editions": [
+    "2026-12-14-evening"
    ]
   }
  ]

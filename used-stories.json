@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-14T06:17-06:00",
+ "updated": "2026-12-14T16:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13781,6 +13781,141 @@
    "topic": "edmonton oilers at montreal canadiens edmonton takes a seven game winning streak into montreal tonight",
    "headline": "Edmonton Oilers at Montreal Canadiens",
    "id": "story-2026-12-14-am-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta gives full construction money to 15 school projects early including four in edmonton and two high schools in beaumont",
+   "headline": "Alberta gives full construction money to 15 school projects early, including four in Edmonton and two high schools in Beaumont",
+   "id": "story-2026-12-14-pm-schools-now-15-fast-tracked",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton based flair airlines says hackers got into passenger booking records and warns customers about scam emails asking for card",
+   "headline": "Edmonton-based Flair Airlines says hackers got into passenger booking records, and warns customers about scam emails asking for card details",
+   "id": "story-2026-12-14-pm-flair-booking-breach-scam-emails",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canadas inflation rate drops to 2 4 in november down from 3 1 as gas prices post their biggest one",
+   "headline": "Canada’s inflation rate drops to 2.4% in November, down from 3.1%, as gas prices post their biggest one-month fall since 2020",
+   "id": "story-2026-12-14-pm-cpi-november-2-4",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ontario says it could use the notwithstanding clause to save its ban on supervised drug use sites near schools after",
+   "headline": "Ontario says it could use the notwithstanding clause to save its ban on supervised drug-use sites near schools, after a judge struck it down",
+   "id": "story-2026-12-14-pm-ontario-consumption-site-buffer-ruling",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "world",
+   "topic": "eu foreign ministers agree a 22nd sanctions package against russia with 74 more shadow fleet tankers bank cuts and a",
+   "headline": "EU foreign ministers agree a 22nd sanctions package against Russia, with 74 more shadow-fleet tankers, bank cuts and a ban on Russian athletes",
+   "id": "story-2026-12-14-pm-eu-22nd-sanctions-package",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "world",
+   "topic": "bondi beach falls silent at 6 42 p m the minute the shooting began a year ago as australia remembers",
+   "headline": "Bondi Beach falls silent at 6:42 p.m., the minute the shooting began a year ago, as Australia remembers the 16 people killed at a Hanukkah celebration",
+   "id": "story-2026-12-14-pm-bondi-attack-one-year",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "world",
+   "topic": "japan passes its first ever cut to the consumption tax lowering the levy on food and soft drinks to 1",
+   "headline": "Japan passes its first-ever cut to the consumption tax, lowering the levy on food and soft drinks to 1% from 8% for two years starting in April",
+   "id": "story-2026-12-14-pm-japan-food-tax-cut-law",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "world",
+   "topic": "moscow makes it official russia orders three 48 hour ceasefires across ukraine starting dec 24 and warns it will answer",
+   "headline": "Moscow makes it official: Russia orders three 48-hour ceasefires across Ukraine, starting Dec. 24, and warns it will answer any Ukrainian attacks",
+   "id": "story-2026-12-14-pm-russia-orders-three-holiday-ceasefires",
+   "returning": true
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "business",
+   "topic": "stellantis will idle its windsor ont minivan plant for eight weeks early next year as it cuts output at all",
+   "headline": "Stellantis will idle its Windsor, Ont., minivan plant for eight weeks early next year, as it cuts output at all nine North American factories",
+   "id": "story-2026-12-14-pm-stellantis-windsor-eight-weeks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "business",
+   "topic": "rio tinto raises more than us 6 billion including us 2 5 billion from blackrocks infrastructure arm tied to its",
+   "headline": "Rio Tinto raises more than US$6 billion, including US$2.5 billion from BlackRock’s infrastructure arm tied to its B.C. hydro power, to fund a copper push",
+   "id": "story-2026-12-14-pm-rio-tinto-6-billion-deals",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "business",
+   "topic": "vietnam agrees to drop tariffs on almost all u s goods and buy boeing jets and us 1 billion in",
+   "headline": "Vietnam agrees to drop tariffs on almost all U.S. goods and buy Boeing jets and US$1 billion in U.S. military gear, in a deal signed at the G20",
+   "id": "story-2026-12-14-pm-us-vietnam-trade-deal-boeing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner a turtle skull that dropped into a scientists hand from between two lava flows in india turns out",
+   "headline": "Science corner: a turtle skull that dropped into a scientist’s hand from between two lava flows in India turns out to be a new 66-million-year-old species",
+   "id": "story-2026-12-14-pm-gokakelys-turtle-deccan",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "g20 opens split on ai rules and carney pitches a global ai watchdog modelled on the bank regulator after meeting",
+   "headline": "G20 opens split on AI rules, and Carney pitches a global AI watchdog modelled on the bank regulator after meeting the heads of Anthropic and OpenAI",
+   "id": "story-2026-12-14-pm-carney-g20-global-ai-watchdog",
+   "returning": true
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a kentucky mom opens the advent calendar her late mother secretly filled with 25 handwritten family memories and her video",
+   "headline": "A Kentucky mom opens the advent calendar her late mother secretly filled with 25 handwritten family memories, and her video strikes a chord far beyond her family",
+   "id": "story-2026-12-14-pm-advent-calendar-late-mom-memories",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at montreal canadiens edmonton goes for an eighth straight win in montreal tonight then hosts dallas thursday",
+   "headline": "Edmonton Oilers at Montreal Canadiens",
+   "id": "story-2026-12-14-pm-oilers-next",
    "returning": true
   }
  ]
