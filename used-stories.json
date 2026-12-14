@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-13T16:19-06:00",
+ "updated": "2026-12-14T06:17-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13637,6 +13637,150 @@
    "topic": "edmonton oilers at montreal canadiens edmonton goes for an eighth straight win after saturdays 1 0 overtime win in ottawa",
    "headline": "Edmonton Oilers at Montreal Canadiens",
    "id": "story-2026-12-13-pm-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "albertas tourism minister asks ottawa to break up what he calls an extreme monopoly on paid sightseeing in banff and",
+   "headline": "Alberta’s tourism minister asks Ottawa to break up what he calls an “extreme monopoly” on paid sightseeing in Banff and Jasper",
+   "id": "story-2026-12-14-am-banff-jasper-monopoly-letter",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgarians will be asked to call 211 about people who are intoxicated in public as a new detention centre that",
+   "headline": "Calgarians will be asked to call 211 about people who are intoxicated in public, as a new detention centre that can hold them for 24 hours opens this month",
+   "id": "story-2026-12-14-am-calgary-stabilization-centre-211",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "gov gen louise arbour faces calls to quit after saying allegations of israeli war crimes are very credible while ministers",
+   "headline": "Gov. Gen. Louise Arbour faces calls to quit after saying allegations of Israeli war crimes are “very credible,” while ministers defend her",
+   "id": "story-2026-12-14-am-arbour-israel-comments-row",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "a fight at matsqui institution in abbotsford b c leaves two inmates seriously hurt and a correctional officer with minor",
+   "headline": "A fight at Matsqui Institution in Abbotsford, B.C., leaves two inmates seriously hurt and a correctional officer with minor injuries",
+   "id": "story-2026-12-14-am-matsqui-prison-stabbing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "world",
+   "topic": "a shallow earthquake in northwest chinas gansu province kills at least 61 people and rescuers dig through snow for dozens",
+   "headline": "A shallow earthquake in northwest China’s Gansu province kills at least 61 people, and rescuers dig through snow for dozens more",
+   "id": "story-2026-12-14-am-gansu-earthquake-61-dead",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "world",
+   "topic": "britain says russias fsb was almost certainly behind a june cyberattack on its energy sector the first of its kind",
+   "headline": "Britain says Russia’s FSB was “almost certainly” behind a June cyberattack on its energy sector, the first of its kind, and promises sanctions",
+   "id": "story-2026-12-14-am-uk-blames-fsb-energy-cyberattack",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "world",
+   "topic": "an explosion at an indian colliery near asansol kills at least two workers and toxic gas slows rescuers trying to",
+   "headline": "An explosion at an Indian colliery near Asansol kills at least two workers, and toxic gas slows rescuers trying to reach about 50 trapped below",
+   "id": "story-2026-12-14-am-bengal-chinakuri-colliery-blast",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "world",
+   "topic": "iran says it hit a u s drone control centre at kuwaits ali al salem air base and kuwait condemns",
+   "headline": "Iran says it hit a U.S. drone control centre at Kuwait’s Ali Al Salem air base, and Kuwait condemns the attack as a dangerous escalation",
+   "id": "story-2026-12-14-am-iran-strikes-kuwait-ali-al-salem",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "world",
+   "topic": "approved unanimously israels new cabinet sets up a state commission of inquiry into oct 7 1 164 days after the",
+   "headline": "Approved unanimously: Israel’s new cabinet sets up a state commission of inquiry into Oct. 7, 1,164 days after the attack",
+   "id": "story-2026-12-14-am-israel-oct7-inquiry-approved",
+   "returning": true
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "business",
+   "topic": "bp sells its last north sea business to serica energy for up to us 3 6 billion ending more than",
+   "headline": "BP sells its last North Sea business to Serica Energy for up to US$3.6 billion, ending more than 60 years in British waters",
+   "id": "story-2026-12-14-am-bp-exits-north-sea-serica",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "business",
+   "topic": "expro agrees to buy baker hughes subsea and flexible pipe businesses for us 3 5 billion in cash and shares",
+   "headline": "Expro agrees to buy Baker Hughes’ subsea and flexible-pipe businesses for US$3.5 billion in cash and shares",
+   "id": "story-2026-12-14-am-expro-buys-baker-hughes-subsea",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "business",
+   "topic": "facebook instagram and whatsapp go down for tens of thousands of users worldwide overnight as a separate microsoft azure fault",
+   "headline": "Facebook, Instagram and WhatsApp go down for tens of thousands of users worldwide overnight, as a separate Microsoft Azure fault grounds flights in India",
+   "id": "story-2026-12-14-am-meta-azure-outages",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a strawberry sized skull that sat in a smithsonian drawer for decades holds the earliest sign of land",
+   "headline": "Science corner: a strawberry-sized skull that sat in a Smithsonian drawer for decades holds the earliest sign of land animals hearing sound through the air",
+   "id": "story-2026-12-14-am-araeoscelis-earliest-airborne-hearing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "a un commissioned science panel lists 10 ways ai can harm children from sexual exploitation to emotional dependence on chatbots",
+   "headline": "A UN-commissioned science panel lists 10 ways AI can harm children, from sexual exploitation to emotional dependence on chatbots",
+   "id": "story-2026-12-14-am-un-panel-ai-child-harms",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "no the internet isnt shutting down in 42 hours a meme accounts x post went viral because it landed just",
+   "headline": "No, the internet isn’t shutting down in 42 hours: a meme account’s X post went viral because it landed just before the Meta and Azure outages",
+   "id": "story-2026-12-14-am-42-hour-internet-shutdown-claim",
+   "returning": false
+  },
+  {
+   "date": "2026-12-14",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at montreal canadiens edmonton takes a seven game winning streak into montreal tonight",
+   "headline": "Edmonton Oilers at Montreal Canadiens",
+   "id": "story-2026-12-14-am-oilers-next",
    "returning": true
   }
  ]
