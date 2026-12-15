@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-15T06:14-06:00",
+ "updated": "2026-12-15T16:17-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -14051,6 +14051,159 @@
    "topic": "dallas stars at edmonton oilers montreal ends the oilers seven game win streak 4 1 and edmonton hosts dallas thursday",
    "headline": "Dallas Stars at Edmonton Oilers",
    "id": "story-2026-12-15-am-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "drivers can now do 120 km h on 74 kilometres of the qeii south of edmonton more than triple the",
+   "headline": "Drivers can now do 120 km/h on 74 kilometres of the QEII south of Edmonton, more than triple the stretch the pilot started with in April",
+   "id": "story-2026-12-15-pm-qeii-120-zone-74-km",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "court of kings bench will hear both charter challenges to albertas new riding map on feb 22 eight months before",
+   "headline": "Court of King’s Bench will hear both Charter challenges to Alberta’s new riding map on Feb. 22, eight months before the next election",
+   "id": "story-2026-12-15-pm-riding-map-court-feb-22",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "keep some cash and paper copies of your passwords ottawas new cyber plan lands as the spy agency warns attacks",
+   "headline": "Keep some cash and paper copies of your passwords: Ottawa’s new cyber plan lands as the spy agency warns attacks will very likely hurt Canada",
+   "id": "story-2026-12-15-pm-cyber-plan-cash-on-hand",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canada brazil and mexico form a three country group on trade critical minerals and organized crime with a first summit",
+   "headline": "Canada, Brazil and Mexico form a three-country group on trade, critical minerals and organized crime, with a first summit planned for 2027",
+   "id": "story-2026-12-15-pm-carney-lula-sheinbaum-trio",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "world",
+   "topic": "un investigators say forcing military patriotic schooling on children in occupied ukraine is a war crime and a crime against",
+   "headline": "UN investigators say forcing military-patriotic schooling on children in occupied Ukraine is a war crime and a crime against humanity",
+   "id": "story-2026-12-15-pm-un-inquiry-occupied-schools-children",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "world",
+   "topic": "ugandas army arrests gen mugisha muntu a former army chief turned opposition leader and the military chief says he will",
+   "headline": "Uganda’s army arrests Gen. Mugisha Muntu, a former army chief turned opposition leader, and the military chief says he will seek the death penalty",
+   "id": "story-2026-12-15-pm-uganda-muntu-court-martial",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "world",
+   "topic": "500 soldiers some held since 2022 are home in ukraine after day one of the wars largest swap and russia",
+   "headline": "500 soldiers, some held since 2022, are home in Ukraine after day one of the war’s largest swap, and Russia gets 500 back",
+   "id": "story-2026-12-15-pm-pow-swap-day-one-500-home",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "business",
+   "topic": "oracle jumps about 10 after signing 42 billion in new cloud contracts with google and meta though its backlog slips",
+   "headline": "Oracle jumps about 10% after signing $42 billion in new cloud contracts with Google and Meta, though its backlog slips to $638 billion",
+   "id": "story-2026-12-15-pm-oracle-42b-cloud-contracts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "business",
+   "topic": "cloudflare signs a seven year deal worth more than us 8 6 billion to supply computing power to an unnamed",
+   "headline": "Cloudflare signs a seven-year deal worth more than US$8.6 billion to supply computing power to an unnamed U.S. AI lab, and its stock rises about 9%",
+   "id": "story-2026-12-15-pm-cloudflare-86b-cpu-contract",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "business",
+   "topic": "european lawmakers vote to drop the eus 2035 end of new gas and diesel car sales backing an 87 5",
+   "headline": "European lawmakers vote to drop the EU’s 2035 end of new gas and diesel car sales, backing an 87.5% CO2 cut instead of 100%",
+   "id": "story-2026-12-15-pm-eu-parliament-87-5-co2-2035",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "business",
+   "topic": "carney says the 477 million stellantis pact protects more than 7 000 jobs in brampton and windsor but wont promise",
+   "headline": "Carney says the $477-million Stellantis pact protects more than 7,000 jobs in Brampton and Windsor, but won’t promise new cars for Brampton",
+   "id": "story-2026-12-15-pm-carney-defends-brampton-pact",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner a single blood draw that its maker says can flag more than 50 kinds of cancer wins the",
+   "headline": "Science corner: a single blood draw that its maker says can flag more than 50 kinds of cancer wins the first U.S. approval of its kind",
+   "id": "story-2026-12-15-pm-galleri-fda-blood-test",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "anthropic openai and meta jointly expose a moscow firm that used ai tools to trick young men abroad into fighting",
+   "headline": "Anthropic, OpenAI and Meta jointly expose a Moscow firm that used AI tools to trick young men abroad into fighting for Russia",
+   "id": "story-2026-12-15-pm-skala-recruitment-scam-exposed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "edmontons richard sutton will lead a new 9 million cisco and university of alberta lab on making ai agents safe",
+   "headline": "Edmonton’s Richard Sutton will lead a new $9-million Cisco and University of Alberta lab on making AI agents safe to trust",
+   "id": "story-2026-12-15-pm-sutton-cisco-consortium-uofa",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a louisville girls stolen chihuahua a gift from her late dad comes home after a strangers niece spots her in",
+   "headline": "A Louisville girl’s stolen Chihuahua, a gift from her late dad, comes home after a stranger’s niece spots her in the rain from a viral post",
+   "id": "story-2026-12-15-pm-millie-chihuahua-porch-home",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a tiktok peek behind a 20 cheese wheel pasta stand in boston finds jars of store bought sauce and the",
+   "headline": "A TikTok peek behind a $20 cheese-wheel pasta stand in Boston finds jars of store-bought sauce, and the internet can’t stop arguing about it",
+   "id": "story-2026-12-15-pm-snowport-cheese-wheel-jar-sauce",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "dallas stars at edmonton oilers two days off before the homestand edmonton 24 8 4 is back at rogers place",
+   "headline": "Dallas Stars at Edmonton Oilers",
+   "id": "story-2026-12-15-pm-oilers-next",
    "returning": true
   }
  ]
