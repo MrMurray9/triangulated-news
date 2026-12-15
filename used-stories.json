@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-14T16:19-06:00",
+ "updated": "2026-12-15T06:14-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -13916,6 +13916,141 @@
    "topic": "edmonton oilers at montreal canadiens edmonton goes for an eighth straight win in montreal tonight then hosts dallas thursday",
    "headline": "Edmonton Oilers at Montreal Canadiens",
    "id": "story-2026-12-14-pm-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "albertas grid operator stops handing out power to new data centres that dont bring their own and cuts the large",
+   "headline": "Alberta’s grid operator stops handing out power to new data centres that don’t bring their own, and cuts the “large” threshold to 20 megawatts",
+   "id": "story-2026-12-15-am-aeso-bring-your-own-power-20-mw",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "we want out organizers will review sundays holiday train stop on gateway boulevard after a packed crowd left families stuck",
+   "headline": "“We want out”: organizers will review Sunday’s Holiday Train stop on Gateway Boulevard after a packed crowd left families stuck in a bottleneck",
+   "id": "story-2026-12-15-am-holiday-train-gateway-bottleneck",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "hundreds hold candles in the wind at coalhurst elementary for luka and hayden pico and a benefit concert wednesday will",
+   "headline": "Hundreds hold candles in the wind at Coalhurst Elementary for Luka and Hayden Pico, and a benefit concert Wednesday will start a safety fund in their names",
+   "id": "story-2026-12-15-am-coalhurst-vigil-pico-brothers",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "home sales fall 8 3 from a year earlier in november and the average price slips to 662 124 as",
+   "headline": "Home sales fall 8.3% from a year earlier in November and the average price slips to $662,124, as rate hikes cool buyers, the realtors’ group says",
+   "id": "story-2026-12-15-am-crea-november-sales-slide",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "porter pilots file 72 hour strike notice so a walkout could start thursday evening at the start of the holiday",
+   "headline": "Porter pilots file 72-hour strike notice, so a walkout could start Thursday evening at the start of the holiday rush unless a first contract is reached",
+   "id": "story-2026-12-15-am-porter-72-hour-notice",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "world",
+   "topic": "kim jong uns regime says it will rework its nuclear buildup plans and calls the island where japan just placed",
+   "headline": "Kim Jong Un’s regime says it will rework its nuclear buildup plans and calls the island where Japan just placed new long-range missiles a target",
+   "id": "story-2026-12-15-am-pyongyang-nuclear-plan-revision",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "world",
+   "topic": "u s supreme court lets texas and louisiana keep laws requiring the ten commandments on every public school classroom wall",
+   "headline": "U.S. Supreme Court lets Texas and Louisiana keep laws requiring the Ten Commandments on every public school classroom wall",
+   "id": "story-2026-12-15-am-scotus-ten-commandments-classrooms",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "world",
+   "topic": "the wars biggest prisoner exchange is set to start today in belarus with more than 3 000 captives expected to",
+   "headline": "The war’s biggest prisoner exchange is set to start today in Belarus, with more than 3,000 captives expected to go home over two days",
+   "id": "story-2026-12-15-am-pow-exchange-belarus-begins",
+   "returning": true
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "business",
+   "topic": "india gets a 17 u s tariff lower than its asian rivals and pledges us 500 billion in purchases under",
+   "headline": "India gets a 17% U.S. tariff, lower than its Asian rivals, and pledges US$500 billion in purchases under an interim pact signed in Doral",
+   "id": "story-2026-12-15-am-india-17-percent-tariff-pact",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "business",
+   "topic": "warren buffetts will gives us 100 000 to everyone who worked at least six months at berkshires omaha head office",
+   "headline": "Warren Buffett’s will gives US$100,000 to everyone who worked at least six months at Berkshire’s Omaha head office, and sets up a safety-net fund for 28 people",
+   "id": "story-2026-12-15-am-buffett-will-hq-staff-100k",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner the eskimo curlew a shorebird once counted in the hundreds of thousands is declared extinct the first canadian",
+   "headline": "Science corner: the Eskimo curlew, a shorebird once counted in the hundreds of thousands, is declared extinct, the first Canadian bird in more than a century",
+   "id": "story-2026-12-15-am-eskimo-curlew-extinct",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "googles free gemini agent starts rolling out in canada and with permission it can read and send your email manage",
+   "headline": "Google’s free Gemini Agent starts rolling out in Canada, and with permission it can read and send your email, manage your calendar and shop for you",
+   "id": "story-2026-12-15-am-gemini-agent-free-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openais new skydive lets chatgpt run a mac by voice in near real time clicking up to 300 times a",
+   "headline": "OpenAI’s new Skydive lets ChatGPT run a Mac by voice in near real time, clicking up to 300 times a minute",
+   "id": "story-2026-12-15-am-openai-skydive-voice-control",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a us 13 blue bucket with built in tool slots becomes the internets unlikely darling overnight and sells out on",
+   "headline": "A US$13 blue bucket with built-in tool slots becomes the internet’s unlikely darling overnight, and sells out on Amazon",
+   "id": "story-2026-12-15-am-multipail-blue-bucket-bluesky",
+   "returning": false
+  },
+  {
+   "date": "2026-12-15",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "dallas stars at edmonton oilers montreal ends the oilers seven game win streak 4 1 and edmonton hosts dallas thursday",
+   "headline": "Dallas Stars at Edmonton Oilers",
+   "id": "story-2026-12-15-am-oilers-next",
    "returning": true
   }
  ]
