@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-15T16:17-06:00",
+ "updated": "2026-12-16T06:16-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1074,6 +1074,14 @@
    "first_used": "2026-12-15",
    "editions": [
     "2026-12-15-evening"
+   ]
+  },
+  {
+   "text": "Why are skeletons always so calm? Nothing gets under their skin.",
+   "normalized": "why are skeletons always so calm nothing gets under their skin",
+   "first_used": "2026-12-16",
+   "editions": [
+    "2026-12-16-morning"
    ]
   }
  ],
@@ -2316,6 +2324,15 @@
    "first_used": "2026-12-15",
    "editions": [
     "2026-12-15-evening"
+   ]
+  },
+  {
+   "text": "Happiness is not a matter of intensity but of balance and order and rhythm and harmony.",
+   "attribution": "Thomas Merton, No Man Is an Island (1955), chapter 7, “Being and Doing”",
+   "normalized": "happiness is not a matter of intensity but of balance and order and rhythm and harmony",
+   "first_used": "2026-12-16",
+   "editions": [
+    "2026-12-16-morning"
    ]
   }
  ]

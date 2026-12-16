@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-15T16:17-06:00",
+ "updated": "2026-12-16T06:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -14204,6 +14204,141 @@
    "topic": "dallas stars at edmonton oilers two days off before the homestand edmonton 24 8 4 is back at rogers place",
    "headline": "Dallas Stars at Edmonton Oilers",
    "id": "story-2026-12-15-pm-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton council votes 9 4 for a 101 5 million road safety plan well short of the full 161 million",
+   "headline": "Edmonton council votes 9-4 for a $101.5-million road safety plan, well short of the full $161 million, and asks again for photo radar back",
+   "id": "story-2026-12-16-am-yeg-safe-mobility-101m",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "that giant hole in the coliseum is a search for hidden hazardous materials the city says and a partial implosion",
+   "headline": "That giant hole in the Coliseum is a search for hidden hazardous materials, the city says, and a partial implosion of the old barn is planned for summer 2027",
+   "id": "story-2026-12-16-am-coliseum-panels-implosion-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "ottawas lawful access bill clears parliament which means phone and internet companies may have to keep customer metadata for up",
+   "headline": "Ottawa’s lawful access bill clears Parliament, which means phone and internet companies may have to keep customer metadata for up to six months",
+   "id": "story-2026-12-16-am-c22-lawful-access-clears-senate",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "canada u s trade talks have neither moved forward nor moved back since november the prime minister says in doral",
+   "headline": "Canada-U.S. trade talks have “neither moved forward nor moved back” since November, the prime minister says in Doral, while Washington’s trade chief puts a deal on the five-yard line",
+   "id": "story-2026-12-16-am-us-trade-talks-stalled-doral",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "world",
+   "topic": "a border patrol agent is charged with murder in the shooting of minneapolis nurse alex pretti and a nationwide warrant",
+   "headline": "A Border Patrol agent is charged with murder in the shooting of Minneapolis nurse Alex Pretti, and a nationwide warrant is out because no one knows where he is",
+   "id": "story-2026-12-16-am-pretti-ochoa-murder-charge",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "world",
+   "topic": "the g20 ends without a consensus for the first time brazil refuses to sign the doral declaration which leaves out",
+   "headline": "The G20 ends without a consensus for the first time: Brazil refuses to sign the Doral Declaration, which leaves out climate change and Ukraine",
+   "id": "story-2026-12-16-am-g20-doral-declaration-no-brazil",
+   "returning": true
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "business",
+   "topic": "astrazeneca agrees to buy rare obesity drugmaker rhythm for up to us 11 2 billion its biggest deal since alexion",
+   "headline": "AstraZeneca agrees to buy rare-obesity drugmaker Rhythm for up to US$11.2 billion, its biggest deal since Alexion in 2021",
+   "id": "story-2026-12-16-am-astrazeneca-rhythm-11b",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "business",
+   "topic": "trimble sells its whole trucking and logistics software arm for us 2 2 billion to focus on construction tech and",
+   "headline": "Trimble sells its whole trucking and logistics software arm for US$2.2 billion to focus on construction tech, and plans a US$1.7-billion buyback",
+   "id": "story-2026-12-16-am-trimble-sells-transport-unit",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner naked mole rats turn out to breathe partly through their skin like frogs and newborns rely on it",
+   "headline": "Science corner: naked mole rats turn out to breathe partly through their skin, like frogs, and newborns rely on it most",
+   "id": "story-2026-12-16-am-naked-mole-rats-skin-breathing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a bmj christmas study of 614 000 heavy metal musicians finds no spinal tap drummer curse and singers",
+   "headline": "Science corner: a BMJ Christmas study of 614,000 heavy metal musicians finds no Spinal Tap “drummer curse,” and singers die at the highest rate",
+   "id": "story-2026-12-16-am-spinal-tap-drummer-curse-bmj",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "britains competition watchdog orders meta to reopen whatsapp to rival ai assistants while it probes whether meta is favouring its",
+   "headline": "Britain’s competition watchdog orders Meta to reopen WhatsApp to rival AI assistants while it probes whether Meta is favouring its own Muse",
+   "id": "story-2026-12-16-am-cma-meta-whatsapp-rival-assistants",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "hackers using an automated ai tool hit about 80 u s government systems including nasa and the energy department through",
+   "headline": "Hackers using an automated AI tool hit about 80 U.S. government systems, including NASA and the Energy Department, through a newly disclosed Microsoft server flaw",
+   "id": "story-2026-12-16-am-nemesiis-ai-hacks-us-agencies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "an amazon driver sings have yourself a merry little christmas into a georgia familys doorbell camera and strangers chip in",
+   "headline": "An Amazon driver sings “Have Yourself a Merry Little Christmas” into a Georgia family’s doorbell camera, and strangers chip in $5,170 to thank him",
+   "id": "story-2026-12-16-am-singing-amazon-driver-5k",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a missed turn on the way home from brunch leads a california woman to her brother missing for almost a",
+   "headline": "A missed turn on the way home from brunch leads a California woman to her brother, missing for almost a year, and the video of their reunion takes off",
+   "id": "story-2026-12-16-am-long-beach-wrong-turn-brother",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "dallas stars at edmonton oilers one more day off the oilers 24 8 4 havent played since mondays 4 1",
+   "headline": "Dallas Stars at Edmonton Oilers",
+   "id": "story-2026-12-16-am-oilers-next",
    "returning": true
   }
  ]
