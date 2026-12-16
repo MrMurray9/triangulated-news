@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-16T06:16-06:00",
+ "updated": "2026-12-16T16:09-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -14339,6 +14339,123 @@
    "topic": "dallas stars at edmonton oilers one more day off the oilers 24 8 4 havent played since mondays 4 1",
    "headline": "Dallas Stars at Edmonton Oilers",
    "id": "story-2026-12-16-am-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta now admits hackers got into albertans personal information days after saying it had no evidence of a breach technology",
+   "headline": "Alberta now admits hackers got into Albertans’ personal information, days after saying it had no evidence of a breach",
+   "id": "story-2026-12-16-pm-gov-cyberattack-data-accessed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "macewans new 190 million business building will be the duff family centre for entrepreneurship after the biggest gift yet to",
+   "headline": "MacEwan’s new $190-million business building will be the Duff Family Centre for Entrepreneurship, after the biggest gift yet to its fundraising campaign",
+   "id": "story-2026-12-16-pm-macewan-duff-family-centre",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "carneys major projects bill is now law the senate passes c 39 without changes 58 21 setting a one year",
+   "headline": "Carney’s major projects bill is now law: the Senate passes C-39 without changes, 58-21, setting a one-year deadline for federal project reviews",
+   "id": "story-2026-12-16-pm-c39-building-canada-strong-law",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canada joins freyja a ukrainian european anti ballistic missile project meant to be a cheaper alternative to u s patriots",
+   "headline": "Canada joins Freyja, a Ukrainian-European anti-ballistic missile project meant to be a cheaper alternative to U.S. Patriots",
+   "id": "story-2026-12-16-pm-canada-joins-freyja-missile-shield",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "world",
+   "topic": "an israeli artillery shell hits a un post near mount hermon in syria killing four nepalese peacekeepers and israel says",
+   "headline": "An Israeli artillery shell hits a UN post near Mount Hermon in Syria, killing four Nepalese peacekeepers, and Israel says it was a mistake",
+   "id": "story-2026-12-16-pm-israeli-shell-kills-un-peacekeepers-syria",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "world",
+   "topic": "the wars biggest prisoner swap ends with 1 002 people going home on each side and kyiv says another 700",
+   "headline": "The war’s biggest prisoner swap ends with 1,002 people going home on each side, and Kyiv says another 700 could follow before New Year’s",
+   "id": "story-2026-12-16-pm-swap-ends-1002-each-700-more-planned",
+   "returning": true
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "business",
+   "topic": "first majestic agrees to buy fellow canadian miner endeavour silver for us 2 6 billion and its own shares drop",
+   "headline": "First Majestic agrees to buy fellow Canadian miner Endeavour Silver for US$2.6 billion, and its own shares drop about 13%",
+   "id": "story-2026-12-16-pm-first-majestic-buys-endeavour-silver",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "business",
+   "topic": "marlboro maker altria and japan tobacco go public with a third 28 5 billion bid for imperial brands after two",
+   "headline": "Marlboro maker Altria and Japan Tobacco go public with a third, £28.5-billion bid for Imperial Brands after two quiet rejections",
+   "id": "story-2026-12-16-pm-altria-jt-imperial-third-bid",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "business",
+   "topic": "applovin makes a binding us 1 5 billion cash offer for paris ad tech firm criteo to break into european",
+   "headline": "AppLovin makes a binding US$1.5-billion cash offer for Paris ad-tech firm Criteo, to break into European online advertising",
+   "id": "story-2026-12-16-pm-applovin-bids-criteo",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner dirt scooped from a saskatchewan farmers field 20 years ago gives mcmaster scientists a new kind of antibiotic",
+   "headline": "Science corner: dirt scooped from a Saskatchewan farmer’s field 20 years ago gives McMaster scientists a new kind of antibiotic that wipes out TB bacteria",
+   "id": "story-2026-12-16-pm-saskemycin-tb-antibiotic-sask-soil",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google will pay a record us 1 billion and let schools and parents switch off ai in search after the",
+   "headline": "Google will pay a record US$1 billion and let schools and parents switch off AI in Search, after the FTC says it turned on Gemini for kids without consent",
+   "id": "story-2026-12-16-pm-google-1b-ftc-gemini-kids",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "her boyfriend wouldnt stop playing gta 6 so a developer built a free app that sends him on real life",
+   "headline": "Her boyfriend wouldn’t stop playing GTA 6, so a developer built a free app that sends him on real-life errand “missions,” and X loves it",
+   "id": "story-2026-12-16-pm-gta-missions-boyfriend-errands-app",
+   "returning": false
+  },
+  {
+   "date": "2026-12-16",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "dallas stars at edmonton oilers puck drops tomorrow night edmonton 24 8 4 starts a homestand against dallas three days",
+   "headline": "Dallas Stars at Edmonton Oilers",
+   "id": "story-2026-12-16-pm-oilers-next",
    "returning": true
   }
  ]
