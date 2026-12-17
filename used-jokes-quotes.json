@@ -1,2373 +1,2390 @@
 {
- "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-17T06:11-06:00",
- "jokes": [
-  {
-   "text": "What happened when the lion ate the comedian? He felt funny.",
-   "normalized": "what happened when the lion ate the comedian he felt funny",
-   "first_used": "2026-10-06",
-   "editions": [
-    "2026-10-06-evening"
-   ]
-  },
-  {
-   "text": "What goes after USA? USB.",
-   "normalized": "what goes after usa usb",
-   "first_used": "2026-10-06",
-   "editions": [
-    "2026-10-06-evening"
-   ]
-  },
-  {
-   "text": "Why don’t scientists trust atoms? Because they make up everything.",
-   "normalized": "why dont scientists trust atoms because they make up everything",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-morning"
-   ]
-  },
-  {
-   "text": "I told my wife she was drawing her eyebrows too high. She looked surprised.",
-   "normalized": "i told my wife she was drawing her eyebrows too high she looked surprised",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-noon"
-   ]
-  },
-  {
-   "text": "I’m reading a book about anti-gravity. It’s impossible to put down.",
-   "normalized": "im reading a book about anti gravity its impossible to put down",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-evening"
-   ]
-  },
-  {
-   "text": "Why did the scarecrow win an award? Because he was outstanding in his field.",
-   "normalized": "why did the scarecrow win an award because he was outstanding in his field",
-   "first_used": "2026-10-08",
-   "editions": [
-    "2026-10-08-morning",
-    "2026-10-10-morning"
-   ]
-  },
-  {
-   "text": "Why did the turkey join the band? Because it had the drumsticks.",
-   "normalized": "why did the turkey join the band because it had the drumsticks",
-   "first_used": "2026-10-09",
-   "editions": [
-    "2026-10-09-morning",
-    "2026-10-10-evening"
-   ]
-  },
-  {
-   "text": "What do snowmen eat for breakfast? Frosted Flakes.",
-   "normalized": "what do snowmen eat for breakfast frosted flakes",
-   "first_used": "2026-10-09",
-   "editions": [
-    "2026-10-09-evening"
-   ]
-  },
-  {
-   "text": "Why did the pumpkin pie go to the doctor? It was feeling a little crummy.",
-   "normalized": "why did the pumpkin pie go to the doctor it was feeling a little crummy",
-   "first_used": "2026-10-11",
-   "editions": [
-    "2026-10-11-morning"
-   ]
-  },
-  {
-   "text": "Why did the cranberries turn red? Because they saw the turkey dressing.",
-   "normalized": "why did the cranberries turn red because they saw the turkey dressing",
-   "first_used": "2026-10-11",
-   "editions": [
-    "2026-10-11-evening"
-   ]
-  },
-  {
-   "text": "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
-   "normalized": "why did the golfer bring two pairs of pants in case he got a hole in one",
-   "first_used": "2026-10-12",
-   "editions": [
-    "2026-10-12-morning"
-   ]
-  },
-  {
-   "text": "What do you call a fake noodle? An impasta.",
-   "normalized": "what do you call a fake noodle an impasta",
-   "first_used": "2026-10-12",
-   "editions": [
-    "2026-10-12-evening"
-   ]
-  },
-  {
-   "text": "Why did the bicycle fall over? Because it was two-tired.",
-   "normalized": "why did the bicycle fall over because it was two tired",
-   "first_used": "2026-10-13",
-   "editions": [
-    "2026-10-13-morning"
-   ]
-  },
-  {
-   "text": "What do you call a bear with no teeth? A gummy bear.",
-   "normalized": "what do you call a bear with no teeth a gummy bear",
-   "first_used": "2026-10-13",
-   "editions": [
-    "2026-10-13-evening"
-   ]
-  },
-  {
-   "text": "What do you call cheese that isn't yours? Nacho cheese.",
-   "normalized": "what do you call cheese that isnt yours nacho cheese",
-   "first_used": "2026-10-14",
-   "editions": [
-    "2026-10-14-morning"
-   ]
-  },
-  {
-   "text": "Why did the math book look so sad? Because it had too many problems.",
-   "normalized": "why did the math book look so sad because it had too many problems",
-   "first_used": "2026-10-14",
-   "editions": [
-    "2026-10-14-evening"
-   ]
-  },
-  {
-   "text": "What do you call a fish wearing a bowtie? Sofishticated.",
-   "normalized": "what do you call a fish wearing a bowtie sofishticated",
-   "first_used": "2026-10-15",
-   "editions": [
-    "2026-10-15-morning"
-   ]
-  },
-  {
-   "text": "Why don’t eggs tell jokes? They’d crack each other up.",
-   "normalized": "why dont eggs tell jokes theyd crack each other up",
-   "first_used": "2026-10-15",
-   "editions": [
-    "2026-10-15-evening"
-   ]
-  },
-  {
-   "text": "Why didn’t the skeleton go to the dance? He had no body to go with.",
-   "normalized": "why didnt the skeleton go to the dance he had no body to go with",
-   "first_used": "2026-10-16",
-   "editions": [
-    "2026-10-16-morning"
-   ]
-  },
-  {
-   "text": "What did the ocean say to the beach? Nothing — it just waved.",
-   "normalized": "what did the ocean say to the beach nothing it just waved",
-   "first_used": "2026-10-16",
-   "editions": [
-    "2026-10-16-evening"
-   ]
-  },
-  {
-   "text": "What do you call a sleeping dinosaur? A dino-snore.",
-   "normalized": "what do you call a sleeping dinosaur a dino snore",
-   "first_used": "2026-10-17",
-   "editions": [
-    "2026-10-17-morning"
-   ]
-  },
-  {
-   "text": "What do you call a pile of cats? A meow-ntain.",
-   "normalized": "what do you call a pile of cats a meow ntain",
-   "first_used": "2026-10-17",
-   "editions": [
-    "2026-10-17-evening"
-   ]
-  },
-  {
-   "text": "Why can’t you give Elsa a balloon? Because she will let it go.",
-   "normalized": "why cant you give elsa a balloon because she will let it go",
-   "first_used": "2026-10-18",
-   "editions": [
-    "2026-10-18-morning"
-   ]
-  },
-  {
-   "text": "Why are ghosts bad liars? Because you can see right through them.",
-   "normalized": "why are ghosts bad liars because you can see right through them",
-   "first_used": "2026-10-18",
-   "editions": [
-    "2026-10-18-evening"
-   ]
-  },
-  {
-   "text": "Why did the vampire read the newspaper? He heard it had great circulation.",
-   "normalized": "why did the vampire read the newspaper he heard it had great circulation",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-morning"
-   ]
-  },
-  {
-   "text": "Why do bees have sticky hair? Because they use honeycombs.",
-   "normalized": "why do bees have sticky hair because they use honeycombs",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-evening"
-   ]
-  },
-  {
-   "text": "What did one wall say to the other wall? I’ll meet you at the corner.",
-   "normalized": "what did one wall say to the other wall i ll meet you at the corner",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-late"
-   ]
-  },
-  {
-   "text": "What do you call a factory that makes products that are just OK? A satisfactory.",
-   "normalized": "what do you call a factory that makes products that are just ok a satisfactory",
-   "first_used": "2026-10-20",
-   "editions": [
-    "2026-10-20-morning"
-   ]
-  },
-  {
-   "text": "What do you call an alligator in a vest? An investigator.",
-   "normalized": "what do you call an alligator in a vest an investigator",
-   "first_used": "2026-10-20",
-   "editions": [
-    "2026-10-20-evening"
-   ]
-  },
-  {
-   "text": "How do you organize a party in outer space? You planet.",
-   "normalized": "how do you organize a party in outer space you planet",
-   "first_used": "2026-10-21",
-   "editions": [
-    "2026-10-21-morning"
-   ]
-  },
-  {
-   "text": "How does a penguin build its house? Igloos it together.",
-   "normalized": "how does a penguin build its house igloos it together",
-   "first_used": "2026-10-21",
-   "editions": [
-    "2026-10-21-evening"
-   ]
-  },
-  {
-   "text": "What do you call a belt made out of watches? A waist of time.",
-   "normalized": "what do you call a belt made out of watches a waist of time",
-   "first_used": "2026-10-22",
-   "editions": [
-    "2026-10-22-morning"
-   ]
-  },
-  {
-   "text": "Why don’t skeletons fight each other? They don’t have the guts.",
-   "normalized": "why dont skeletons fight each other they dont have the guts",
-   "first_used": "2026-10-22",
-   "editions": [
-    "2026-10-22-evening"
-   ]
-  },
-  {
-   "text": "Why did the coffee file a police report? It got mugged.",
-   "normalized": "why did the coffee file a police report it got mugged",
-   "first_used": "2026-10-23",
-   "editions": [
-    "2026-10-23-morning"
-   ]
-  },
-  {
-   "text": "What do you call a can opener that doesn’t work? A can’t opener.",
-   "normalized": "what do you call a can opener that doesnt work a cant opener",
-   "first_used": "2026-10-23",
-   "editions": [
-    "2026-10-23-evening"
-   ]
-  },
-  {
-   "text": "What do you call a dog that does magic tricks? A labracadabrador.",
-   "normalized": "what do you call a dog that does magic tricks a labracadabrador",
-   "first_used": "2026-10-24",
-   "editions": [
-    "2026-10-24-morning"
-   ]
-  },
-  {
-   "text": "What kind of music do mummies like? Wrap music.",
-   "normalized": "what kind of music do mummies like wrap music",
-   "first_used": "2026-10-24",
-   "editions": [
-    "2026-10-24-evening"
-   ]
-  },
-  {
-   "text": "Why did the cookie go to the doctor? Because it was feeling crummy.",
-   "normalized": "why did the cookie go to the doctor because it was feeling crummy",
-   "first_used": "2026-10-25",
-   "editions": [
-    "2026-10-25-morning"
-   ]
-  },
-  {
-   "text": "Why do witches wear name tags? So they know which witch is which.",
-   "normalized": "why do witches wear name tags so they know which witch is which",
-   "first_used": "2026-10-25",
-   "editions": [
-    "2026-10-25-evening"
-   ]
-  },
-  {
-   "text": "Why did the pumpkin take the elevator? It wanted to get to the gourd floor.",
-   "normalized": "why did the pumpkin take the elevator it wanted to get to the gourd floor",
-   "first_used": "2026-10-26",
-   "editions": [
-    "2026-10-26-morning"
-   ]
-  },
-  {
-   "text": "Why don’t mummies take vacations? They’re afraid they’ll relax and unwind.",
-   "normalized": "why dont mummies take vacations theyre afraid theyll relax and unwind",
-   "first_used": "2026-10-26",
-   "editions": [
-    "2026-10-26-evening"
-   ]
-  },
-  {
-   "text": "What room does a ghost not need? A living room.",
-   "normalized": "what room does a ghost not need a living room",
-   "first_used": "2026-10-27",
-   "editions": [
-    "2026-10-27-morning"
-   ]
-  },
-  {
-   "text": "Why did the snowman call his dog Frost? Because Frost bites.",
-   "normalized": "why did the snowman call his dog frost because frost bites",
-   "first_used": "2026-10-27",
-   "editions": [
-    "2026-10-27-evening"
-   ]
-  },
-  {
-   "text": "What do you call a snowman with a six-pack? An abdominal snowman.",
-   "normalized": "what do you call a snowman with a sixpack an abdominal snowman",
-   "first_used": "2026-10-28",
-   "editions": [
-    "2026-10-28-morning"
-   ]
-  },
-  {
-   "text": "What kind of tree fits in your hand? A palm tree.",
-   "normalized": "what kind of tree fits in your hand a palm tree",
-   "first_used": "2026-10-28",
-   "editions": [
-    "2026-10-28-evening"
-   ]
-  },
-  {
-   "text": "What is a ghost’s favourite dessert? I scream.",
-   "normalized": "what is a ghosts favourite dessert i scream",
-   "first_used": "2026-10-29",
-   "editions": [
-    "2026-10-29-morning"
-   ]
-  },
-  {
-   "text": "How do you fix a cracked pumpkin? With a pumpkin patch.",
-   "normalized": "how do you fix a cracked pumpkin with a pumpkin patch",
-   "first_used": "2026-10-29",
-   "editions": [
-    "2026-10-29-evening"
-   ]
-  },
-  {
-   "text": "What do you call a skeleton who won’t get up in the morning? Lazy bones.",
-   "normalized": "what do you call a skeleton who wont get up in the morning lazy bones",
-   "first_used": "2026-10-30",
-   "editions": [
-    "2026-10-30-morning"
-   ]
-  },
-  {
-   "text": "What do you call a witch at the beach? A sand-witch.",
-   "normalized": "what do you call a witch at the beach a sand witch",
-   "first_used": "2026-10-30",
-   "editions": [
-    "2026-10-30-evening"
-   ]
-  },
-  {
-   "text": "What do you call a ghost’s true love? His ghoul-friend.",
-   "normalized": "what do you call a ghosts true love his ghoul friend",
-   "first_used": "2026-10-31",
-   "editions": [
-    "2026-10-31-morning"
-   ]
-  },
-  {
-   "text": "What do you call a skeleton who cleans the house? The grim sweeper.",
-   "normalized": "what do you call a skeleton who cleans the house the grim sweeper",
-   "first_used": "2026-10-31",
-   "editions": [
-    "2026-10-31-evening"
-   ]
-  },
-  {
-   "text": "Why are clocks never hungry? They always go back four seconds.",
-   "normalized": "why are clocks never hungry they always go back four seconds",
-   "first_used": "2026-11-01",
-   "editions": [
-    "2026-11-01-morning"
-   ]
-  },
-  {
-   "text": "Why did the arena get so chilly after the game? All the fans left.",
-   "normalized": "why did the arena get so chilly after the game all the fans left",
-   "first_used": "2026-11-01",
-   "editions": [
-    "2026-11-01-evening"
-   ]
-  },
-  {
-   "text": "What do you call a sleeping bull? A bulldozer.",
-   "normalized": "what do you call a sleeping bull a bulldozer",
-   "first_used": "2026-11-02",
-   "editions": [
-    "2026-11-02-morning"
-   ]
-  },
-  {
-   "text": "Why are elevator jokes so good? They work on many levels.",
-   "normalized": "why are elevator jokes so good they work on many levels",
-   "first_used": "2026-11-02",
-   "editions": [
-    "2026-11-02-evening"
-   ]
-  },
-  {
-   "text": "Why do cows wear bells? Because their horns don’t work.",
-   "normalized": "why do cows wear bells because their horns dont work",
-   "first_used": "2026-11-03",
-   "editions": [
-    "2026-11-03-morning"
-   ]
-  },
-  {
-   "text": "Why are fish so smart? Because they live in schools.",
-   "normalized": "why are fish so smart because they live in schools",
-   "first_used": "2026-11-03",
-   "editions": [
-    "2026-11-03-evening"
-   ]
-  },
-  {
-   "text": "What did the left eye say to the right eye? Between you and me, something smells.",
-   "normalized": "what did the left eye say to the right eye between you and me something smells",
-   "first_used": "2026-11-04",
-   "editions": [
-    "2026-11-04-morning"
-   ]
-  },
-  {
-   "text": "What do clouds wear under their shorts? Thunderwear.",
-   "normalized": "what do clouds wear under their shorts thunderwear",
-   "first_used": "2026-11-04",
-   "editions": [
-    "2026-11-04-evening"
-   ]
-  },
-  {
-   "text": "How do you make a tissue dance? Put a little boogie in it.",
-   "normalized": "how do you make a tissue dance put a little boogie in it",
-   "first_used": "2026-11-05",
-   "editions": [
-    "2026-11-05-morning"
-   ]
-  },
-  {
-   "text": "What did one plate say to the other? Dinner’s on me.",
-   "normalized": "what did one plate say to the other dinners on me",
-   "first_used": "2026-11-05",
-   "editions": [
-    "2026-11-05-evening"
-   ]
-  },
-  {
-   "text": "What's brown and sticky? A stick.",
-   "normalized": "whats brown and sticky a stick",
-   "first_used": "2026-11-06",
-   "editions": [
-    "2026-11-06-morning"
-   ]
-  },
-  {
-   "text": "I told my computer I needed a break, and now it won’t stop sending me KitKat ads.",
-   "normalized": "i told my computer i needed a break and now it won t stop sending me kitkat ads",
-   "first_used": "2026-11-06",
-   "editions": [
-    "2026-11-06-evening"
-   ]
-  },
-  {
-   "text": "What’s a vampire’s favorite fruit? A neck-tarine.",
-   "normalized": "whats a vampires favorite fruit a neck tarine",
-   "first_used": "2026-11-07",
-   "editions": [
-    "2026-11-07-morning"
-   ]
-  },
-  {
-   "text": "I asked the librarian if the library had any books on paranoia. She whispered, “They’re right behind you.”",
-   "normalized": "i asked the librarian if the library had any books on paranoia she whispered theyre right behind you",
-   "first_used": "2026-11-07",
-   "editions": [
-    "2026-11-07-evening"
-   ]
-  },
-  {
-   "text": "What’s orange and sounds like a parrot? A carrot.",
-   "normalized": "whats orange and sounds like a parrot a carrot",
-   "first_used": "2026-11-09",
-   "editions": [
-    "2026-11-09-morning"
-   ]
-  },
-  {
-   "text": "What do you call a deer with no eyes? No idea.",
-   "normalized": "what do you call a deer with no eyes no idea",
-   "first_used": "2026-11-09",
-   "editions": [
-    "2026-11-09-evening"
-   ]
-  },
-  {
-   "text": "What do you call a pony with a sore throat? A little hoarse.",
-   "normalized": "what do you call a pony with a sore throat a little hoarse",
-   "first_used": "2026-11-10",
-   "editions": [
-    "2026-11-10-morning"
-   ]
-  },
-  {
-   "text": "Why can’t a leopard ever hide? Because he’s always spotted.",
-   "normalized": "why cant a leopard ever hide because hes always spotted",
-   "first_used": "2026-11-10",
-   "editions": [
-    "2026-11-10-evening"
-   ]
-  },
-  {
-   "text": "What did the big flower say to the little flower? Hi, bud!",
-   "normalized": "what did the big flower say to the little flower hi bud",
-   "first_used": "2026-11-11",
-   "editions": [
-    "2026-11-11-morning"
-   ]
-  },
-  {
-   "text": "Why did the hockey player bring string to the game? So he could tie the score.",
-   "normalized": "why did the hockey player bring string to the game so he could tie the score",
-   "first_used": "2026-11-11",
-   "editions": [
-    "2026-11-11-evening"
-   ]
-  },
-  {
-   "text": "Why was the calendar so nervous? Its days were numbered.",
-   "normalized": "why was the calendar so nervous its days were numbered",
-   "first_used": "2026-11-12",
-   "editions": [
-    "2026-11-12-morning"
-   ]
-  },
-  {
-   "text": "What do you call a parade of rabbits hopping backwards? A receding hare-line.",
-   "normalized": "what do you call a parade of rabbits hopping backwards a receding hare line",
-   "first_used": "2026-11-12",
-   "editions": [
-    "2026-11-12-evening"
-   ]
-  },
-  {
-   "text": "Why did the moose bring a pencil to the hockey game? It wanted to draw a penalty.",
-   "normalized": "why did the moose bring a pencil to the hockey game it wanted to draw a penalty",
-   "first_used": "2026-11-13",
-   "editions": [
-    "2026-11-13-morning"
-   ]
-  },
-  {
-   "text": "What do you call a lazy kangaroo? A pouch potato.",
-   "normalized": "what do you call a lazy kangaroo a pouch potato",
-   "first_used": "2026-11-13",
-   "editions": [
-    "2026-11-13-evening"
-   ]
-  },
-  {
-   "text": "Why don't skeletons go trick-or-treating? They have no body to go with.",
-   "normalized": "why dont skeletons go trick or treating they have no body to go with",
-   "first_used": "2026-11-14",
-   "editions": [
-    "2026-11-14-morning"
-   ]
-  },
-  {
-   "text": "What did one snowman say to the other snowman? Do you smell carrots?",
-   "normalized": "what did one snowman say to the other snowman do you smell carrots",
-   "first_used": "2026-11-14",
-   "editions": [
-    "2026-11-14-evening"
-   ]
-  },
-  {
-   "text": "Why did the football coach go to the bank? To get his quarterback.",
-   "normalized": "why did the football coach go to the bank to get his quarterback",
-   "first_used": "2026-11-15",
-   "editions": [
-    "2026-11-15-morning"
-   ]
-  },
-  {
-   "text": "Why are frogs always so happy? They eat whatever bugs them.",
-   "normalized": "why are frogs always so happy they eat whatever bugs them",
-   "first_used": "2026-11-15",
-   "editions": [
-    "2026-11-15-evening"
-   ]
-  },
-  {
-   "text": "Why can’t a nose be 12 inches long? Because then it would be a foot.",
-   "normalized": "why can t a nose be 12 inches long because then it would be a foot",
-   "first_used": "2026-11-16",
-   "editions": [
-    "2026-11-16-morning"
-   ]
-  },
-  {
-   "text": "Why was the broom late for work? It overswept.",
-   "normalized": "why was the broom late for work it overswept",
-   "first_used": "2026-11-16",
-   "editions": [
-    "2026-11-16-evening"
-   ]
-  },
-  {
-   "text": "Why did the bagel go to the dentist? It needed a filling.",
-   "normalized": "why did the bagel go to the dentist it needed a filling",
-   "first_used": "2026-11-17",
-   "editions": [
-    "2026-11-17-morning"
-   ]
-  },
-  {
-   "text": "Why did the student eat his homework? The teacher told him it was a piece of cake.",
-   "normalized": "why did the student eat his homework the teacher told him it was a piece of cake",
-   "first_used": "2026-11-17",
-   "editions": [
-    "2026-11-17-evening"
-   ]
-  },
-  {
-   "text": "Why did the pencil get promoted? It always got straight to the point.",
-   "normalized": "why did the pencil get promoted it always got straight to the point",
-   "first_used": "2026-11-18",
-   "editions": [
-    "2026-11-18-morning"
-   ]
-  },
-  {
-   "text": "What do you call a reindeer with bad manners? Rude-olph.",
-   "normalized": "what do you call a reindeer with bad manners rude olph",
-   "first_used": "2026-11-18",
-   "editions": [
-    "2026-11-18-evening"
-   ]
-  },
-  {
-   "text": "What do you call a moose with no name? Anonymoose.",
-   "normalized": "what do you call a moose with no name anonymoose",
-   "first_used": "2026-11-19",
-   "editions": [
-    "2026-11-19-morning"
-   ]
-  },
-  {
-   "text": "What do you call a bear caught in the rain? A drizzly bear.",
-   "normalized": "what do you call a bear caught in the rain a drizzly bear",
-   "first_used": "2026-11-19",
-   "editions": [
-    "2026-11-19-evening"
-   ]
-  },
-  {
-   "text": "What do you call a snowman in July? A puddle.",
-   "normalized": "what do you call a snowman in july a puddle",
-   "first_used": "2026-11-20",
-   "editions": [
-    "2026-11-20-morning"
-   ]
-  },
-  {
-   "text": "What did the stamp say to the envelope? Stick with me and we’ll go places.",
-   "normalized": "what did the stamp say to the envelope stick with me and well go places",
-   "first_used": "2026-11-20",
-   "editions": [
-    "2026-11-20-evening"
-   ]
-  },
-  {
-   "text": "Why did the teddy bear say no to dessert? It was already stuffed.",
-   "normalized": "why did the teddy bear say no to dessert it was already stuffed",
-   "first_used": "2026-11-21",
-   "editions": [
-    "2026-11-21-morning"
-   ]
-  },
-  {
-   "text": "Why did the scarf break up with the hat? It felt too wrapped up in the relationship.",
-   "normalized": "why did the scarf break up with the hat it felt too wrapped up in the relationship",
-   "first_used": "2026-11-21",
-   "editions": [
-    "2026-11-21-evening"
-   ]
-  },
-  {
-   "text": "Why don’t mountains ever get cold? They wear snowcaps.",
-   "normalized": "why dont mountains ever get cold they wear snowcaps",
-   "first_used": "2026-11-22",
-   "editions": [
-    "2026-11-22-morning"
-   ]
-  },
-  {
-   "text": "What do you call a snowman’s temper tantrum? A meltdown.",
-   "normalized": "what do you call a snowmans temper tantrum a meltdown",
-   "first_used": "2026-11-22",
-   "editions": [
-    "2026-11-22-evening"
-   ]
-  },
-  {
-   "text": "What do you call an owl that does magic tricks? Hoo-dini.",
-   "normalized": "what do you call an owl that does magic tricks hoo dini",
-   "first_used": "2026-11-23",
-   "editions": [
-    "2026-11-23-morning"
-   ]
-  },
-  {
-   "text": "Why don’t oysters donate to charity? Because they’re shellfish.",
-   "normalized": "why dont oysters donate to charity because theyre shellfish",
-   "first_used": "2026-11-23",
-   "editions": [
-    "2026-11-23-evening"
-   ]
-  },
-  {
-   "text": "What do you call a sheep covered in chocolate? A candy baa.",
-   "normalized": "what do you call a sheep covered in chocolate a candy baa",
-   "first_used": "2026-11-24",
-   "editions": [
-    "2026-11-24-morning"
-   ]
-  },
-  {
-   "text": "What do you call a turkey the day after Thanksgiving? Lucky.",
-   "normalized": "what do you call a turkey the day after thanksgiving lucky",
-   "first_used": "2026-11-24",
-   "editions": [
-    "2026-11-24-evening"
-   ]
-  },
-  {
-   "text": "Why do potatoes make good detectives? Because they keep their eyes peeled.",
-   "normalized": "why do potatoes make good detectives because they keep their eyes peeled",
-   "first_used": "2026-11-25",
-   "editions": [
-    "2026-11-25-morning"
-   ]
-  },
-  {
-   "text": "Why did the Christmas tree go to the barber? It needed a trim.",
-   "normalized": "why did the christmas tree go to the barber it needed a trim",
-   "first_used": "2026-11-25",
-   "editions": [
-    "2026-11-25-evening"
-   ]
-  },
-  {
-   "text": "What did the turkey say to the computer? Google, google, google!",
-   "normalized": "what did the turkey say to the computer google google google",
-   "first_used": "2026-11-26",
-   "editions": [
-    "2026-11-26-morning"
-   ]
-  },
-  {
-   "text": "What kind of music did the Pilgrims like? Plymouth Rock!",
-   "normalized": "what kind of music did the pilgrims like plymouth rock",
-   "first_used": "2026-11-26",
-   "editions": [
-    "2026-11-26-evening"
-   ]
-  },
-  {
-   "text": "What kind of key opens a banana? A monkey!",
-   "normalized": "what kind of key opens a banana a monkey",
-   "first_used": "2026-11-27",
-   "editions": [
-    "2026-11-27-morning"
-   ]
-  },
-  {
-   "text": "Why did the gingerbread man go to school? He wanted to be a smart cookie!",
-   "normalized": "why did the gingerbread man go to school he wanted to be a smart cookie",
-   "first_used": "2026-11-27",
-   "editions": [
-    "2026-11-27-evening"
-   ]
-  },
-  {
-   "text": "Why did the toque get a promotion? It was always on top of things!",
-   "normalized": "why did the toque get a promotion it was always on top of things",
-   "first_used": "2026-11-28",
-   "editions": [
-    "2026-11-28-morning"
-   ]
-  },
-  {
-   "text": "Why do bananas wear sunscreen? Because they peel!",
-   "normalized": "why do bananas wear sunscreen because they peel",
-   "first_used": "2026-11-28",
-   "editions": [
-    "2026-11-28-evening"
-   ]
-  },
-  {
-   "text": "How do you know when the moon has had enough to eat? When it's full!",
-   "normalized": "how do you know when the moon has had enough to eat when its full",
-   "first_used": "2026-11-29",
-   "editions": [
-    "2026-11-29-morning"
-   ]
-  },
-  {
-   "text": "Why did the snowflake break up with the raindrop? It needed some space to chill.",
-   "normalized": "why did the snowflake break up with the raindrop it needed some space to chill",
-   "first_used": "2026-11-29",
-   "editions": [
-    "2026-11-29-evening"
-   ]
-  },
-  {
-   "text": "Why did the mitten go to the party alone? It couldn't find its match.",
-   "normalized": "why did the mitten go to the party alone it couldnt find its match",
-   "first_used": "2026-11-30",
-   "editions": [
-    "2026-11-30-morning"
-   ]
-  },
-  {
-   "text": "Where do snowmen keep their money? In a snow bank.",
-   "normalized": "where do snowmen keep their money in a snow bank",
-   "first_used": "2026-11-30",
-   "editions": [
-    "2026-11-30-evening"
-   ]
-  },
-  {
-   "text": "Why did Santa’s helper go to the doctor? He had low elf-esteem.",
-   "normalized": "why did santas helper go to the doctor he had low elf esteem",
-   "first_used": "2026-12-01",
-   "editions": [
-    "2026-12-01-morning"
-   ]
-  },
-  {
-   "text": "What do you call a polar bear wearing earmuffs? Anything you want. He can’t hear you.",
-   "normalized": "what do you call a polar bear wearing earmuffs anything you want he cant hear you",
-   "first_used": "2026-12-02",
-   "editions": [
-    "2026-12-02-morning"
-   ]
-  },
-  {
-   "text": "Why are Santa’s elves such good listeners? Because they’re all ears.",
-   "normalized": "why are santas elves such good listeners because theyre all ears",
-   "first_used": "2026-12-02",
-   "editions": [
-    "2026-12-02-evening"
-   ]
-  },
-  {
-   "text": "Why was the Christmas tree so bad at knitting? It kept dropping its needles.",
-   "normalized": "why was the christmas tree so bad at knitting it kept dropping its needles",
-   "first_used": "2026-12-03",
-   "editions": [
-    "2026-12-03-morning"
-   ]
-  },
-  {
-   "text": "What do elves learn in school? The elf-abet.",
-   "normalized": "what do elves learn in school the elf abet",
-   "first_used": "2026-12-05",
-   "editions": [
-    "2026-12-05-evening"
-   ]
-  },
-  {
-   "text": "What did the hat say to the scarf? You hang around. I'll go on ahead.",
-   "normalized": "what did the hat say to the scarf you hang around ill go on ahead",
-   "first_used": "2026-12-06",
-   "editions": [
-    "2026-12-06-morning"
-   ]
-  },
-  {
-   "text": "How do snowmen get around? By riding an icicle.",
-   "normalized": "how do snowmen get around by riding an icicle",
-   "first_used": "2026-12-06",
-   "editions": [
-    "2026-12-06-evening"
-   ]
-  },
-  {
-   "text": "What do you call an old snowman? Water.",
-   "normalized": "what do you call an old snowman water",
-   "first_used": "2026-12-07",
-   "editions": [
-    "2026-12-07-morning"
-   ]
-  },
-  {
-   "text": "What kind of motorcycle does Santa ride? A Holly Davidson.",
-   "normalized": "what kind of motorcycle does santa ride a holly davidson",
-   "first_used": "2026-12-07",
-   "editions": [
-    "2026-12-07-evening"
-   ]
-  },
-  {
-   "text": "Why did the baker go to therapy? He really kneaded it.",
-   "normalized": "why did the baker go to therapy he really kneaded it",
-   "first_used": "2026-12-08",
-   "editions": [
-    "2026-12-08-morning"
-   ]
-  },
-  {
-   "text": "Why did the chef stop making omelettes? He couldn't take any more yolks.",
-   "normalized": "why did the chef stop making omelettes he couldnt take any more yolks",
-   "first_used": "2026-12-08",
-   "editions": [
-    "2026-12-08-evening"
-   ]
-  },
-  {
-   "text": "What kind of nuts always seem to have a cold? Cashews!",
-   "normalized": "what kind of nuts always seem to have a cold cashews",
-   "first_used": "2026-12-09",
-   "editions": [
-    "2026-12-09-morning"
-   ]
-  },
-  {
-   "text": "Why did the music teacher bring a ladder to class? To reach the high notes!",
-   "normalized": "why did the music teacher bring a ladder to class to reach the high notes",
-   "first_used": "2026-12-09",
-   "editions": [
-    "2026-12-09-evening"
-   ]
-  },
-  {
-   "text": "What do you call a pig that does karate? A pork chop!",
-   "normalized": "what do you call a pig that does karate a pork chop",
-   "first_used": "2026-12-10",
-   "editions": [
-    "2026-12-10-morning"
-   ]
-  },
-  {
-   "text": "What do you call a cow with no legs? Ground beef!",
-   "normalized": "what do you call a cow with no legs ground beef",
-   "first_used": "2026-12-10",
-   "editions": [
-    "2026-12-10-evening"
-   ]
-  },
-  {
-   "text": "What do you call a cow during an earthquake? A milkshake!",
-   "normalized": "what do you call a cow during an earthquake a milkshake",
-   "first_used": "2026-12-11",
-   "editions": [
-    "2026-12-11-morning"
-   ]
-  },
-  {
-   "text": "What do you call an elf who sings? A wrapper!",
-   "normalized": "what do you call an elf who sings a wrapper",
-   "first_used": "2026-12-11",
-   "editions": [
-    "2026-12-11-evening"
-   ]
-  },
-  {
-   "text": "What do you call a cat on the beach at Christmas? Sandy Claws!",
-   "normalized": "what do you call a cat on the beach at christmas sandy claws",
-   "first_used": "2026-12-12",
-   "editions": [
-    "2026-12-12-morning"
-   ]
-  },
-  {
-   "text": "Why did the cookie cry? Because its mother had been a wafer so long!",
-   "normalized": "why did the cookie cry because its mother had been a wafer so long",
-   "first_used": "2026-12-12",
-   "editions": [
-    "2026-12-12-evening"
-   ]
-  },
-  {
-   "text": "How does the moon cut its hair? Eclipse it.",
-   "normalized": "how does the moon cut its hair eclipse it",
-   "first_used": "2026-12-13",
-   "editions": [
-    "2026-12-13-morning"
-   ]
-  },
-  {
-   "text": "Why did the mushroom get invited to every party? Because he was a fungi.",
-   "normalized": "why did the mushroom get invited to every party because he was a fungi",
-   "first_used": "2026-12-13",
-   "editions": [
-    "2026-12-13-evening"
-   ]
-  },
-  {
-   "text": "Why did the lettuce win the race? Because it was a head.",
-   "normalized": "why did the lettuce win the race because it was a head",
-   "first_used": "2026-12-14",
-   "editions": [
-    "2026-12-14-morning"
-   ]
-  },
-  {
-   "text": "What does a skeleton order at a restaurant? Spare ribs.",
-   "normalized": "what does a skeleton order at a restaurant spare ribs",
-   "first_used": "2026-12-14",
-   "editions": [
-    "2026-12-14-evening"
-   ]
-  },
-  {
-   "text": "What kind of nut has no shell? A doughnut.",
-   "normalized": "what kind of nut has no shell a doughnut",
-   "first_used": "2026-12-15",
-   "editions": [
-    "2026-12-15-morning"
-   ]
-  },
-  {
-   "text": "Why did the tomato blush? It saw the salad dressing.",
-   "normalized": "why did the tomato blush it saw the salad dressing",
-   "first_used": "2026-12-15",
-   "editions": [
-    "2026-12-15-evening"
-   ]
-  },
-  {
-   "text": "Why are skeletons always so calm? Nothing gets under their skin.",
-   "normalized": "why are skeletons always so calm nothing gets under their skin",
-   "first_used": "2026-12-16",
-   "editions": [
-    "2026-12-16-morning"
-   ]
-  },
-  {
-   "text": "What’s a polar bear’s favourite cereal? Ice Krispies.",
-   "normalized": "whats a polar bears favourite cereal ice krispies",
-   "first_used": "2026-12-16",
-   "editions": [
-    "2026-12-16-evening"
-   ]
-  },
-  {
-   "text": "What do you call Santa when he runs out of money? Saint Nickel-less.",
-   "normalized": "what do you call santa when he runs out of money saint nickel less",
-   "first_used": "2026-12-17",
-   "editions": [
-    "2026-12-17-morning"
-   ]
-  }
- ],
- "quotes": [
-  {
-   "text": "And you can always, always give something, even if it is only kindness!",
-   "attribution": "Anne Frank, essay “Give!” (26 March 1944)",
-   "normalized": "you can always always give something even if it is only kindness",
-   "first_used": "2026-10-06",
-   "editions": [
-    "2026-10-06-evening"
-   ],
-   "variants": [
-    "You can always, always give something, even if it is only kindness!"
-   ]
-  },
-  {
-   "text": "Be happy now, without reason — or you never will be at all.",
-   "attribution": "Dan Millman",
-   "normalized": "be happy now without reason or you never will be at all",
-   "first_used": "2026-10-06",
-   "editions": [
-    "2026-10-06-evening"
-   ]
-  },
-  {
-   "text": "The only way to do great work is to love what you do.",
-   "attribution": "Steve Jobs, Stanford commencement address (12 June 2005)",
-   "normalized": "the only way to do great work is to love what you do",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-morning"
-   ]
-  },
-  {
-   "text": "Well done is better than well said.",
-   "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1737)",
-   "normalized": "well done is better than well said",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-noon"
-   ]
-  },
-  {
-   "text": "Let us never negotiate out of fear. But let us never fear to negotiate.",
-   "attribution": "John F. Kennedy, Inaugural address (Jan. 20, 1961)",
-   "normalized": "let us never negotiate out of fear but let us never fear to negotiate",
-   "first_used": "2026-10-07",
-   "editions": [
-    "2026-10-07-evening"
-   ]
-  },
-  {
-   "text": "There was no second chance. We knew that.",
-   "attribution": "Margaret Hamilton, on writing Apollo’s flight software, MIT News (2009)",
-   "normalized": "there was no second chance we knew that",
-   "first_used": "2026-10-08",
-   "editions": [
-    "2026-10-08-morning"
-   ]
-  },
-  {
-   "text": "Injustice anywhere is a threat to justice everywhere.",
-   "attribution": "Martin Luther King Jr., Letter from Birmingham Jail (1963)",
-   "normalized": "injustice anywhere is a threat to justice everywhere",
-   "first_used": "2026-10-09",
-   "editions": [
-    "2026-10-09-morning"
-   ]
-  },
-  {
-   "text": "Gratitude is not only the greatest of virtues, but the parent of all the others.",
-   "attribution": "Cicero, Pro Plancio (54 BC)",
-   "normalized": "gratitude is not only the greatest of virtues but the parent of all the others",
-   "first_used": "2026-10-09",
-   "editions": [
-    "2026-10-09-evening"
-   ]
-  },
-  {
-   "text": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
-   "attribution": "James Baldwin, “As Much Truth As One Can Bear,” The New York Times Book Review (1962)",
-   "normalized": "not everything that is faced can be changed but nothing can be changed until it is faced",
-   "first_used": "2026-10-10",
-   "editions": [
-    "2026-10-10-morning"
-   ]
-  },
-  {
-   "text": "As we express our gratitude, we must never forget that the highest appreciation is not to utter words, but to live by them.",
-   "attribution": "John F. Kennedy, Thanksgiving Day Proclamation (1963)",
-   "normalized": "as we express our gratitude we must never forget that the highest appreciation is not to utter words but to live by them",
-   "first_used": "2026-10-10",
-   "editions": [
-    "2026-10-10-evening"
-   ]
-  },
-  {
-   "text": "Waste no more time arguing what a good man should be. Be one.",
-   "attribution": "Marcus Aurelius, Meditations, Book 10, §16 (tr. Maxwell Staniforth, 1964)",
-   "normalized": "waste no more time arguing what a good man should be be one",
-   "first_used": "2026-10-11",
-   "editions": [
-    "2026-10-11-morning"
-   ]
-  },
-  {
-   "text": "The world will little note, nor long remember what we say here, but it can never forget what they did here.",
-   "attribution": "Abraham Lincoln, Gettysburg Address (Nov. 19, 1863; Bliss copy)",
-   "normalized": "the world will little note nor long remember what we say here but it can never forget what they did here",
-   "first_used": "2026-10-11",
-   "editions": [
-    "2026-10-11-evening"
-   ]
-  },
-  {
-   "text": "I would maintain that thanks are the highest form of thought; and that gratitude is happiness doubled by wonder.",
-   "attribution": "G. K. Chesterton, A Short History of England (1917), ch. VI",
-   "normalized": "i would maintain that thanks are the highest form of thought and that gratitude is happiness doubled by wonder",
-   "first_used": "2026-10-12",
-   "editions": [
-    "2026-10-12-morning"
-   ]
-  },
-  {
-   "text": "He says the best way out is always through.",
-   "attribution": "Robert Frost, “A Servant to Servants,” North of Boston (1914)",
-   "normalized": "he says the best way out is always through",
-   "first_used": "2026-10-12",
-   "editions": [
-    "2026-10-12-evening"
-   ]
-  },
-  {
-   "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
-   "attribution": "Mark Twain, “Pudd’nhead Wilson’s New Calendar,” Following the Equator (1897)",
-   "normalized": "courage is resistance to fear mastery of fear not absence of fear",
-   "first_used": "2026-10-13",
-   "editions": [
-    "2026-10-13-morning"
-   ]
-  },
-  {
-   "text": "Without courage, we cannot practice any other virtue with consistency.",
-   "attribution": "Maya Angelou, interview with USA Today (March 5, 1988)",
-   "normalized": "without courage we cannot practice any other virtue with consistency",
-   "first_used": "2026-10-13",
-   "editions": [
-    "2026-10-13-evening"
-   ]
-  },
-  {
-   "text": "You must do the thing you think you cannot do.",
-   "attribution": "Eleanor Roosevelt, You Learn by Living (1960), ch. 2",
-   "normalized": "you must do the thing you think you cannot do",
-   "first_used": "2026-10-14",
-   "editions": [
-    "2026-10-14-morning"
-   ]
-  },
-  {
-   "text": "…if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
-   "attribution": "Henry David Thoreau, Walden (1854), “Conclusion”",
-   "normalized": "if one advances confidently in the direction of his dreams and endeavors to live the life which he has imagined he will meet with a success unexpected in common hours",
-   "first_used": "2026-10-14",
-   "editions": [
-    "2026-10-14-evening"
-   ]
-  },
-  {
-   "text": "I am not afraid of storms, for I am learning how to sail my ship.",
-   "attribution": "Louisa May Alcott, Little Women (1868)",
-   "normalized": "i am not afraid of storms for i am learning how to sail my ship",
-   "first_used": "2026-10-15",
-   "editions": [
-    "2026-10-15-morning"
-   ]
-  },
-  {
-   "text": "This above all: to thine own self be true, / And it must follow, as the night the day, / Thou canst not then be false to any man.",
-   "attribution": "William Shakespeare, Hamlet, Act 1, Scene 3 (Polonius); text per Folger Shakespeare Library",
-   "normalized": "this above all to thine own self be true and it must follow as the night the day thou canst not then be false to any man",
-   "variants": [
-    "to thine own self be true"
-   ],
-   "first_used": "2026-10-15",
-   "editions": [
-    "2026-10-15-evening"
-   ]
-  },
-  {
-   "text": "I’m so glad I live in a world where there are Octobers.",
-   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), ch. 16 (Anne Shirley); text per Project Gutenberg",
-   "normalized": "im so glad i live in a world where there are octobers",
-   "first_used": "2026-10-16",
-   "editions": [
-    "2026-10-16-morning"
-   ]
-  },
-  {
-   "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness…",
-   "attribution": "Charles Dickens, A Tale of Two Cities (1859), Book 1, Chapter 1; text per Project Gutenberg",
-   "normalized": "it was the best of times it was the worst of times it was the age of wisdom it was the age of foolishness",
-   "variants": [
-    "It was the best of times, it was the worst of times"
-   ],
-   "first_used": "2026-10-16",
-   "editions": [
-    "2026-10-16-evening"
-   ]
-  },
-  {
-   "text": "All that is gold does not glitter, / Not all those who wander are lost.",
-   "attribution": "J. R. R. Tolkien, The Fellowship of the Ring (1954), Book I, Chapter 10, “Strider” (Gandalf’s letter); verified via Tolkien Gateway and SparkNotes",
-   "normalized": "all that is gold does not glitter not all those who wander are lost",
-   "variants": [
-    "not all those who wander are lost",
-    "all that is gold does not glitter"
-   ],
-   "first_used": "2026-10-17",
-   "editions": [
-    "2026-10-17-morning"
-   ]
-  },
-  {
-   "text": "“Hope” is the thing with feathers - / That perches in the soul -",
-   "attribution": "Emily Dickinson, poem 314 (Franklin, The Poems of Emily Dickinson: Reading Edition, 1999); text per Poetry Foundation",
-   "normalized": "hope is the thing with feathers that perches in the soul",
-   "first_used": "2026-10-17",
-   "editions": [
-    "2026-10-17-evening"
-   ]
-  },
-  {
-   "text": "“Marilla, isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?”",
-   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter 21, “A New Departure in Flavorings” (Anne Shirley); text verified against the Project Gutenberg edition",
-   "normalized": "marilla isnt it nice to think that tomorrow is a new day with no mistakes in it yet",
-   "first_used": "2026-10-18",
-   "editions": [
-    "2026-10-18-morning"
-   ]
-  },
-  {
-   "text": "“All we have to decide is what to do with the time that is given us.”",
-   "attribution": "J. R. R. Tolkien, The Fellowship of the Ring (1954), Book One, Chapter 2, “The Shadow of the Past” (Gandalf to Frodo)",
-   "normalized": "all we have to decide is what to do with the time that is given us",
-   "first_used": "2026-10-18",
-   "editions": [
-    "2026-10-18-evening"
-   ]
-  },
-  {
-   "text": "“Do what you can, with what you’ve got, where you are.”",
-   "attribution": "Squire Bill Widener of Widener’s Valley, Virginia, as quoted by Theodore Roosevelt in An Autobiography (1913), Chapter IX, “Outdoors and Indoors”",
-   "normalized": "do what you can with what youve got where you are",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-morning"
-   ]
-  },
-  {
-   "text": "“No man is an island, entire of itself; every man is a piece of the continent, a part of the main.”",
-   "attribution": "John Donne, Devotions upon Emergent Occasions (1624), Meditation XVII",
-   "normalized": "no man is an island entire of itself every man is a piece of the continent a part of the main",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-evening"
-   ]
-  },
-  {
-   "text": "“Hold fast to dreams / For if dreams die / Life is a broken-winged bird / That cannot fly.”",
-   "attribution": "Langston Hughes, “Dreams” (1923)",
-   "normalized": "hold fast to dreams for if dreams die life is a broken winged bird that cannot fly",
-   "first_used": "2026-10-19",
-   "editions": [
-    "2026-10-19-late"
-   ]
-  },
-  {
-   "text": "“All the world’s a stage, / And all the men and women merely players.”",
-   "attribution": "William Shakespeare, As You Like It, Act 2, Scene 7 (Jaques); text per Folger Shakespeare Library",
-   "normalized": "all the world s a stage and all the men and women merely players",
-   "first_used": "2026-10-20",
-   "editions": [
-    "2026-10-20-morning"
-   ]
-  },
-  {
-   "text": "“It does not do to dwell on dreams and forget to live.”",
-   "attribution": "J.K. Rowling, Harry Potter and the Philosopher’s Stone (Bloomsbury, 1997), chapter 12 “The Mirror of Erised” (Albus Dumbledore)",
-   "normalized": "it does not do to dwell on dreams and forget to live",
-   "first_used": "2026-10-20",
-   "editions": [
-    "2026-10-20-evening"
-   ]
-  },
-  {
-   "text": "“The only thing we have to fear is fear itself.”",
-   "attribution": "Franklin D. Roosevelt, First Inaugural Address (Washington, D.C., March 4, 1933)",
-   "normalized": "the only thing we have to fear is fear itself",
-   "first_used": "2026-10-21",
-   "editions": [
-    "2026-10-21-morning"
-   ]
-  },
-  {
-   "text": "“The woods are lovely, dark and deep, But I have promises to keep, And miles to go before I sleep.”",
-   "attribution": "Robert Frost, “Stopping by Woods on a Snowy Evening,” New Hampshire (1923)",
-   "normalized": "the woods are lovely dark and deep but i have promises to keep and miles to go before i sleep",
-   "first_used": "2026-10-21",
-   "editions": [
-    "2026-10-21-evening"
-   ]
-  },
-  {
-   "text": "“There is no charm equal to tenderness of heart.”",
-   "attribution": "Jane Austen, Emma (1815)",
-   "normalized": "there is no charm equal to tenderness of heart",
-   "first_used": "2026-10-22",
-   "editions": [
-    "2026-10-22-morning"
-   ]
-  },
-  {
-   "text": "“I am no bird; and no net ensnares me: I am a free human being with an independent will.”",
-   "attribution": "Charlotte Brontë, Jane Eyre (1847), Chapter 23",
-   "normalized": "i am no bird and no net ensnares me i am a free human being with an independent will",
-   "first_used": "2026-10-22",
-   "editions": [
-    "2026-10-22-evening"
-   ]
-  },
-  {
-   "text": "“Our life is frittered away by detail.… Simplicity, simplicity, simplicity!”",
-   "attribution": "Henry David Thoreau, Walden (1854), ch. 2, “Where I Lived, and What I Lived For”; text verified against the Project Gutenberg edition",
-   "normalized": "our life is frittered away by detail simplicity simplicity simplicity",
-   "first_used": "2026-10-23",
-   "editions": [
-    "2026-10-23-morning"
-   ]
-  },
-  {
-   "text": "It is only with the heart that one can see rightly; what is essential is invisible to the eye.",
-   "attribution": "Antoine de Saint-Exupéry, The Little Prince (1943), ch. XXI, tr. Katherine Woods",
-   "normalized": "it is only with the heart that one can see rightly what is essential is invisible to the eye",
-   "first_used": "2026-10-23",
-   "editions": [
-    "2026-10-23-evening"
-   ]
-  },
-  {
-   "text": "We shall not cease from exploration / And the end of all our exploring / Will be to arrive where we started / And know the place for the first time.",
-   "attribution": "T. S. Eliot, “Little Gidding,” Four Quartets (1942)",
-   "normalized": "we shall not cease from exploration  and the end of all our exploring  will be to arrive where we started  and know the place for the first time",
-   "first_used": "2026-10-24",
-   "editions": [
-    "2026-10-24-morning"
-   ]
-  },
-  {
-   "text": "“Trust thyself: every heart vibrates to that iron string.”",
-   "attribution": "Ralph Waldo Emerson, “Self-Reliance,” Essays: First Series (1841); text verified against the Project Gutenberg edition",
-   "normalized": "trust thyself every heart vibrates to that iron string",
-   "first_used": "2026-10-24",
-   "editions": [
-    "2026-10-24-evening"
-   ]
-  },
-  {
-   "text": "“The only way to make sense out of change is to plunge into it, move with it, and join the dance.”",
-   "attribution": "Alan Watts, The Wisdom of Insecurity (1951), ch. 3 “The Great Stream”; verified via WIST Quotations",
-   "normalized": "the only way to make sense out of change is to plunge into it move with it and join the dance",
-   "first_used": "2026-10-25",
-   "editions": [
-    "2026-10-25-morning"
-   ]
-  },
-  {
-   "text": "Delicious autumn! My very soul is wedded to it, and if I were a bird I would fly about the earth seeking the successive autumns.",
-   "attribution": "George Eliot, letter to Maria Lewis, Oct. 1, 1841",
-   "normalized": "delicious autumn my very soul is wedded to it and if i were a bird i would fly about the earth seeking the successive autumns",
-   "first_used": "2026-10-25",
-   "editions": [
-    "2026-10-25-evening"
-   ]
-  },
-  {
-   "text": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
-   "attribution": "Samuel Beckett, Worstward Ho (1983)",
-   "normalized": "ever tried ever failed no matter try again fail again fail better",
-   "first_used": "2026-10-26",
-   "editions": [
-    "2026-10-26-morning"
-   ]
-  },
-  {
-   "text": "“Nothing in life is to be feared, it is only to be understood.”",
-   "attribution": "Marie Curie",
-   "normalized": "nothing in life is to be feared it is only to be understood",
-   "first_used": "2026-10-26",
-   "editions": [
-    "2026-10-26-evening"
-   ]
-  },
-  {
-   "text": "“Tell me, what is it you plan to do with your one wild and precious life?”",
-   "attribution": "Mary Oliver, “The Summer Day”",
-   "normalized": "tell me what is it you plan to do with your one wild and precious life",
-   "first_used": "2026-10-27",
-   "editions": [
-    "2026-10-27-morning"
-   ]
-  },
-  {
-   "text": "“I took a deep breath and listened to the old brag of my heart. I am, I am, I am.”",
-   "attribution": "Sylvia Plath, The Bell Jar (1963), Chapter 20",
-   "normalized": "i took a deep breath and listened to the old brag of my heart i am i am i am",
-   "first_used": "2026-10-27",
-   "editions": [
-    "2026-10-27-evening"
-   ]
-  },
-  {
-   "text": "“Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.”",
-   "attribution": "Rachel Carson, The Sense of Wonder (1965); first published as “Help Your Child to Wonder,” Woman’s Home Companion (1956)",
-   "normalized": "those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts",
-   "first_used": "2026-10-28",
-   "editions": [
-    "2026-10-28-morning"
-   ]
-  },
-  {
-   "text": "“We know what we are, but know not what we may be.”",
-   "attribution": "William Shakespeare, Hamlet, Act 4, Scene 5 (Ophelia)",
-   "normalized": "we know what we are but know not what we may be",
-   "first_used": "2026-10-28",
-   "editions": [
-    "2026-10-28-evening"
-   ]
-  },
-  {
-   "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
-   "attribution": "Helen Keller, Optimism: An Essay (1903); text verified via Wikisource and the American Foundation for the Blind",
-   "normalized": "optimism is the faith that leads to achievement nothing can be done without hope",
-   "first_used": "2026-10-29",
-   "editions": [
-    "2026-10-29-morning"
-   ]
-  },
-  {
-   "text": "Lost time is never found again.",
-   "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1748)",
-   "normalized": "lost time is never found again",
-   "first_used": "2026-10-29",
-   "editions": [
-    "2026-10-29-evening"
-   ]
-  },
-  {
-   "text": "“It is not length of life, but depth of life.”",
-   "attribution": "Ralph Waldo Emerson, “Immortality,” Letters and Social Aims",
-   "normalized": "it is not length of life but depth of life",
-   "first_used": "2026-10-30",
-   "editions": [
-    "2026-10-30-morning"
-   ]
-  },
-  {
-   "text": "“Things do not change; we change.”",
-   "attribution": "Henry David Thoreau, Walden, “Conclusion”",
-   "normalized": "things do not change we change",
-   "first_used": "2026-10-30",
-   "editions": [
-    "2026-10-30-evening"
-   ]
-  },
-  {
-   "text": "“Double, double toil and trouble; / Fire burn and cauldron bubble.”",
-   "attribution": "William Shakespeare, Macbeth, Act 4, Scene 1",
-   "normalized": "double double toil and trouble fire burn and cauldron bubble",
-   "first_used": "2026-10-31",
-   "editions": [
-    "2026-10-31-morning"
-   ]
-  },
-  {
-   "text": "“There is nothing in the world so irresistibly contagious as laughter and good-humour.”",
-   "attribution": "Charles Dickens, A Christmas Carol, Stave Three",
-   "normalized": "there is nothing in the world so irresistibly contagious as laughter and good humour",
-   "first_used": "2026-10-31",
-   "editions": [
-    "2026-10-31-evening"
-   ]
-  },
-  {
-   "text": "“As if you could kill time without injuring eternity.”",
-   "attribution": "Henry David Thoreau, Walden (1854), “Economy”",
-   "normalized": "as if you could kill time without injuring eternity",
-   "first_used": "2026-11-01",
-   "editions": [
-    "2026-11-01-morning"
-   ]
-  },
-  {
-   "text": "“A thing of beauty is a joy for ever.”",
-   "attribution": "John Keats, Endymion (1818), Book I, line 1",
-   "normalized": "a thing of beauty is a joy for ever",
-   "first_used": "2026-11-01",
-   "editions": [
-    "2026-11-01-evening"
-   ]
-  },
-  {
-   "text": "“Why, sometimes I’ve believed as many as six impossible things before breakfast.”",
-   "attribution": "Lewis Carroll, Through the Looking-Glass (1871), Chapter 5 (the White Queen); text verified against the Project Gutenberg edition",
-   "normalized": "why sometimes ive believed as many as six impossible things before breakfast",
-   "first_used": "2026-11-02",
-   "editions": [
-    "2026-11-02-morning"
-   ]
-  },
-  {
-   "text": "One half of the world cannot understand the pleasures of the other.",
-   "attribution": "Jane Austen, Emma (1815), Vol. I, Ch. 9",
-   "normalized": "one half of the world cannot understand the pleasures of the other",
-   "first_used": "2026-11-02",
-   "editions": [
-    "2026-11-02-evening"
-   ]
-  },
-  {
-   "text": "I dwell in Possibility – / A fairer House than Prose –",
-   "attribution": "Emily Dickinson, “I dwell in Possibility” (c. 1862)",
-   "normalized": "i dwell in possibility a fairer house than prose",
-   "first_used": "2026-11-03",
-   "editions": [
-    "2026-11-03-morning"
-   ]
-  },
-  {
-   "text": "To you from failing hands we throw / The torch; be yours to hold it high.",
-   "attribution": "John McCrae, “In Flanders Fields” (1915)",
-   "normalized": "to you from failing hands we throw the torch be yours to hold it high",
-   "first_used": "2026-11-03",
-   "editions": [
-    "2026-11-03-evening"
-   ]
-  },
-  {
-   "text": "Whatever our souls are made of, his and mine are the same.",
-   "attribution": "Emily Brontë, Wuthering Heights (1847), Chapter 9",
-   "normalized": "whatever our souls are made of his and mine are the same",
-   "first_used": "2026-11-04",
-   "editions": [
-    "2026-11-04-morning"
-   ]
-  },
-  {
-   "text": "There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises with every attempt to intimidate me.",
-   "attribution": "Jane Austen, Pride and Prejudice (1813), Elizabeth Bennet, Chapter 31",
-   "normalized": "there is a stubbornness about me that never can bear to be frightened at the will of others my courage always rises with every attempt to intimidate me",
-   "first_used": "2026-11-04",
-   "editions": [
-    "2026-11-04-evening"
-   ]
-  },
-  {
-   "text": "Do I dare disturb the universe?",
-   "attribution": "T. S. Eliot, The Love Song of J. Alfred Prufrock (1915)",
-   "normalized": "do i dare disturb the universe",
-   "first_used": "2026-11-05",
-   "editions": [
-    "2026-11-05-morning"
-   ]
-  },
-  {
-   "text": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
-   "attribution": "Stephen King, Rita Hayworth and Shawshank Redemption, in Different Seasons (1982)",
-   "normalized": "hope is a good thing maybe the best of things and no good thing ever dies",
-   "first_used": "2026-11-05",
-   "editions": [
-    "2026-11-05-evening"
-   ]
-  },
-  {
-   "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
-   "attribution": "Will Durant, The Story of Philosophy (1926), summarizing Aristotle",
-   "normalized": "we are what we repeatedly do excellence then is not an act but a habit",
-   "first_used": "2026-11-06",
-   "editions": [
-    "2026-11-06-morning"
-   ]
-  },
-  {
-   "text": "“Try to be a rainbow in someone else’s cloud.”",
-   "attribution": "Maya Angelou, Letter to My Daughter (2008)",
-   "normalized": "try to be a rainbow in someone else s cloud",
-   "first_used": "2026-11-06",
-   "editions": [
-    "2026-11-06-evening"
-   ]
-  },
-  {
-   "text": "Act as if what you do makes a difference. It does.",
-   "attribution": "William James",
-   "normalized": "act as if what you do makes a difference it does",
-   "first_used": "2026-11-07",
-   "editions": [
-    "2026-11-07-morning"
-   ]
-  },
-  {
-   "text": "“Ask not what your country can do for you — ask what you can do for your country.”",
-   "attribution": "John F. Kennedy, Inaugural address (Jan. 20, 1961); text per JFK Presidential Library",
-   "normalized": "ask not what your country can do for you ask what you can do for your country",
-   "first_used": "2026-11-07",
-   "editions": [
-    "2026-11-07-evening"
-   ]
-  },
-  {
-   "text": "“Two roads diverged in a wood, and I— / I took the one less traveled by, / And that has made all the difference.”",
-   "attribution": "Robert Frost, “The Road Not Taken,” Mountain Interval (1916); text per Poetry Foundation",
-   "normalized": "two roads diverged in a wood and i i took the one less traveled by and that has made all the difference",
-   "first_used": "2026-11-09",
-   "editions": [
-    "2026-11-09-morning"
-   ]
-  },
-  {
-   "text": "“They shall grow not old, as we that are left grow old: / Age shall not weary them, nor the years condemn.”",
-   "attribution": "Laurence Binyon, “For the Fallen” (first published in The Times, Sept. 21, 1914)",
-   "normalized": "they shall grow not old as we that are left grow old age shall not weary them nor the years condemn",
-   "first_used": "2026-11-09",
-   "editions": [
-    "2026-11-09-evening"
-   ]
-  },
-  {
-   "text": "“To strive, to seek, to find, and not to yield.”",
-   "attribution": "Alfred, Lord Tennyson, “Ulysses” (1842), final line",
-   "normalized": "to strive to seek to find and not to yield",
-   "first_used": "2026-11-10",
-   "editions": [
-    "2026-11-10-morning"
-   ]
-  },
-  {
-   "text": "My subject is War, and the pity of War. The Poetry is in the pity.",
-   "attribution": "Wilfred Owen, draft preface to Poems (written 1918, published 1920)",
-   "normalized": "my subject is war and the pity of war the poetry is in the pity",
-   "first_used": "2026-11-10",
-   "editions": [
-    "2026-11-10-evening"
-   ]
-  },
-  {
-   "text": "May we never see another War! for in my Opinion there never was a good War, or a bad Peace.",
-   "attribution": "Benjamin Franklin, letter to Josiah Quincy Sr., Passy, France, Sept. 11, 1783",
-   "normalized": "may we never see another war for in my opinion there never was a good war or a bad peace",
-   "first_used": "2026-11-11",
-   "editions": [
-    "2026-11-11-morning"
-   ]
-  },
-  {
-   "text": "I hate war as only a soldier who has lived it can, only as one who has seen its brutality, its futility, its stupidity.",
-   "attribution": "Dwight D. Eisenhower, speech to the Canadian Club, Ottawa, Jan. 10, 1946",
-   "normalized": "i hate war as only a soldier who has lived it can only as one who has seen its brutality its futility its stupidity",
-   "first_used": "2026-11-11",
-   "editions": [
-    "2026-11-11-evening"
-   ]
-  },
-  {
-   "text": "The best way to predict the future is to invent it.",
-   "attribution": "Alan Kay, Xerox PARC planning meeting, 1971",
-   "normalized": "the best way to predict the future is to invent it",
-   "first_used": "2026-11-12",
-   "editions": [
-    "2026-11-12-morning"
-   ]
-  },
-  {
-   "text": "Simplicity is prerequisite for reliability.",
-   "attribution": "Edsger W. Dijkstra, How do we tell truths that might hurt? (EWD 498), 1975",
-   "normalized": "simplicity is prerequisite for reliability",
-   "first_used": "2026-11-12",
-   "editions": [
-    "2026-11-12-evening"
-   ]
-  },
-  {
-   "text": "How far that little candle throws his beams! So shines a good deed in a naughty world.",
-   "attribution": "William Shakespeare, The Merchant of Venice, Act 5, Scene 1 (Portia)",
-   "normalized": "how far that little candle throws his beams so shines a good deed in a naughty world",
-   "first_used": "2026-11-13",
-   "editions": [
-    "2026-11-13-morning"
-   ]
-  },
-  {
-   "text": "The mountains are calling & I must go.",
-   "attribution": "John Muir, letter to his sister Sarah Muir Galloway, Sept. 3, 1873",
-   "normalized": "the mountains are calling i must go",
-   "first_used": "2026-11-13",
-   "editions": [
-    "2026-11-13-evening"
-   ]
-  },
-  {
-   "text": "The only way to have a friend is to be one.",
-   "attribution": "Ralph Waldo Emerson, \"Friendship,\" Essays: First Series (1841)",
-   "normalized": "the only way to have a friend is to be one",
-   "first_used": "2026-11-14",
-   "editions": [
-    "2026-11-14-morning"
-   ]
-  },
-  {
-   "text": "The universe is full of magical things patiently waiting for our wits to grow sharper.",
-   "attribution": "Eden Phillpotts, A Shadow Passes (1918)",
-   "normalized": "the universe is full of magical things patiently waiting for our wits to grow sharper",
-   "variants": [
-    "The world is full of magic things, patiently waiting for our senses to grow sharper."
-   ],
-   "first_used": "2026-11-14",
-   "editions": [
-    "2026-11-14-evening"
-   ]
-  },
-  {
-   "text": "Some are born great, some achieve greatness, and some have greatness thrust upon ’em.",
-   "attribution": "William Shakespeare, Twelfth Night, Act 2, Scene 5 (Malvolio, reading Maria’s letter); text verified against the Project Gutenberg edition",
-   "normalized": "some are born great some achieve greatness and some have greatness thrust upon em",
-   "first_used": "2026-11-15",
-   "editions": [
-    "2026-11-15-morning"
-   ]
-  },
-  {
-   "text": "Hitch your wagon to a star.",
-   "attribution": "Ralph Waldo Emerson, “Civilization,” Society and Solitude (1870)",
-   "normalized": "hitch your wagon to a star",
-   "first_used": "2026-11-15",
-   "editions": [
-    "2026-11-15-evening"
-   ]
-  },
-  {
-   "text": "I wandered lonely as a cloud / That floats on high o’er vales and hills",
-   "attribution": "William Wordsworth, “I Wandered Lonely as a Cloud,” Poems, in Two Volumes (1807)",
-   "normalized": "i wandered lonely as a cloud that floats on high o er vales and hills",
-   "first_used": "2026-11-16",
-   "editions": [
-    "2026-11-16-morning"
-   ]
-  },
-  {
-   "text": "What’s past is prologue.",
-   "attribution": "William Shakespeare, The Tempest, Act 2, Scene 1 (Antonio)",
-   "normalized": "what s past is prologue",
-   "first_used": "2026-11-16",
-   "editions": [
-    "2026-11-16-evening"
-   ]
-  },
-  {
-   "text": "The robbed that smiles steals something from the thief.",
-   "attribution": "William Shakespeare, Othello, Act 1, Scene 3 (the Duke of Venice); text per the Folger Shakespeare Library",
-   "normalized": "the robbed that smiles steals something from the thief",
-   "first_used": "2026-11-17",
-   "editions": [
-    "2026-11-17-morning"
-   ]
-  },
-  {
-   "text": "Our doubts are traitors / And makes us lose the good we oft might win / By fearing to attempt.",
-   "attribution": "William Shakespeare, Measure for Measure, Act 1, Scene 4 (Lucio); text per the Folger Shakespeare Library",
-   "normalized": "our doubts are traitors and makes us lose the good we oft might win by fearing to attempt",
-   "first_used": "2026-11-17",
-   "editions": [
-    "2026-11-17-evening"
-   ]
-  },
-  {
-   "text": "“It’s no use going back to yesterday, because I was a different person then.”",
-   "attribution": "Lewis Carroll, Alice’s Adventures in Wonderland (1865), Chapter 10, “The Lobster Quadrille” (Alice); text per Project Gutenberg",
-   "normalized": "its no use going back to yesterday because i was a different person then",
-   "first_used": "2026-11-18",
-   "editions": [
-    "2026-11-18-morning"
-   ]
-  },
-  {
-   "text": "Heaven is under our feet as well as over our heads.",
-   "attribution": "Henry David Thoreau, Walden (1854), “The Pond in Winter”; text verified against Digital Thoreau’s Walden: A Fluid Text (SUNY Geneseo)",
-   "normalized": "heaven is under our feet as well as over our heads",
-   "first_used": "2026-11-18",
-   "editions": [
-    "2026-11-18-evening"
-   ]
-  },
-  {
-   "text": "I declare after all there is no enjoyment like reading! How much sooner one tires of anything than of a book!",
-   "attribution": "Jane Austen, Pride and Prejudice (1813), Chapter 11 (Caroline Bingley); text verified against Standard Ebooks",
-   "normalized": "i declare after all there is no enjoyment like reading how much sooner one tires of anything than of a book",
-   "first_used": "2026-11-19",
-   "editions": [
-    "2026-11-19-morning"
-   ]
-  },
-  {
-   "text": "The miserable have no other medicine / But only hope.",
-   "attribution": "William Shakespeare, Measure for Measure, Act 3, Scene 1 (Claudio); text verified against the Folger Shakespeare",
-   "normalized": "the miserable have no other medicine but only hope",
-   "first_used": "2026-11-19",
-   "editions": [
-    "2026-11-19-evening"
-   ]
-  },
-  {
-   "text": "I will honour Christmas in my heart, and try to keep it all the year.",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Four (Scrooge); text verified against Standard Ebooks",
-   "normalized": "i will honour christmas in my heart and try to keep it all the year",
-   "first_used": "2026-11-20",
-   "editions": [
-    "2026-11-20-morning"
-   ]
-  },
-  {
-   "text": "There is nothing like staying at home for real comfort.",
-   "attribution": "Jane Austen, Emma (1815), Vol. II, Ch. 14 (Mrs. Elton); text verified against Standard Ebooks",
-   "normalized": "there is nothing like staying at home for real comfort",
-   "first_used": "2026-11-20",
-   "editions": [
-    "2026-11-20-evening"
-   ]
-  },
-  {
-   "text": "If I have seen further it is by standing on the shoulders of Giants.",
-   "attribution": "Isaac Newton, letter to Robert Hooke, 5 February 1675/76 (original held by the Historical Society of Pennsylvania); verified against the HSP digital library record and the Linda Hall Library",
-   "normalized": "if i have seen further it is by standing on the shoulders of giants",
-   "first_used": "2026-11-21",
-   "editions": [
-    "2026-11-21-morning"
-   ]
-  },
-  {
-   "text": "Do. Or do not. There is no try.",
-   "attribution": "Yoda, Star Wars: The Empire Strikes Back (1980), screenplay by Leigh Brackett and Lawrence Kasdan",
-   "normalized": "do or do not there is no try",
-   "first_used": "2026-11-21",
-   "editions": [
-    "2026-11-21-evening"
-   ]
-  },
-  {
-   "text": "Believe me, my young friend, there is nothing—absolute nothing—half so much worth doing as simply messing about in boats.",
-   "attribution": "the Water Rat, in Kenneth Grahame, The Wind in the Willows (1908), Chapter I, “The River Bank”; text per Project Gutenberg eBook #289",
-   "normalized": "believe me my young friend there is nothing absolute nothing half so much worth doing as simply messing about in boats",
-   "first_used": "2026-11-22",
-   "editions": [
-    "2026-11-22-morning"
-   ]
-  },
-  {
-   "text": "For my part, I travel not to go anywhere, but to go. I travel for travel’s sake. The great affair is to move.",
-   "attribution": "Robert Louis Stevenson, Travels with a Donkey in the Cévennes (1879), “Cheylard and Luc”; text per Wikisource",
-   "normalized": "for my part i travel not to go anywhere but to go i travel for travels sake the great affair is to move",
-   "first_used": "2026-11-22",
-   "editions": [
-    "2026-11-22-evening"
-   ]
-  },
-  {
-   "text": "Men at some time are masters of their fates. / The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings.",
-   "attribution": "Cassius, in William Shakespeare, Julius Caesar (1599), Act 1, Scene 2; text per Folger Shakespeare Library",
-   "normalized": "men at some time are masters of their fates the fault dear brutus is not in our stars but in ourselves that we are underlings",
-   "first_used": "2026-11-23",
-   "editions": [
-    "2026-11-23-morning"
-   ]
-  },
-  {
-   "text": "Hold every hour in your grasp. Lay hold of to-day’s task, and you will not need to depend so much upon to-morrow’s. While we are postponing, life speeds by.",
-   "attribution": "Seneca, Moral Letters to Lucilius, Letter 1, “On Saving Time,” trans. Richard M. Gummere (1917); text per Wikisource",
-   "normalized": "hold every hour in your grasp lay hold of to days task and you will not need to depend so much upon to morrows while we are postponing life speeds by",
-   "first_used": "2026-11-23",
-   "editions": [
-    "2026-11-23-evening"
-   ]
-  },
-  {
-   "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
-   "attribution": "Henry David Thoreau, Walden (1854), “Conclusion”; text verified via Digital Thoreau and Wikisource",
-   "normalized": "if you have built castles in the air your work need not be lost that is where they should be now put the foundations under them",
-   "first_used": "2026-11-24",
-   "editions": [
-    "2026-11-24-morning"
-   ]
-  },
-  {
-   "text": "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug.",
-   "attribution": "Louisa May Alcott, Little Women (1868), Chapter 1, “Playing Pilgrims” (Jo March); opening line, text checked against the Project Gutenberg edition listing and the American Battlefield Trust primary-source transcription",
-   "normalized": "christmas wont be christmas without any presents grumbled jo lying on the rug",
-   "first_used": "2026-11-24",
-   "editions": [
-    "2026-11-24-evening"
-   ]
-  },
-  {
-   "text": "“Mankind was my business. The common welfare was my business; charity, mercy, forbearance, and benevolence were, all, my business.”",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave One, “Marley’s Ghost” (spoken by Jacob Marley’s Ghost to Scrooge); text checked against the Standard Ebooks edition",
-   "normalized": "mankind was my business the common welfare was my business charity mercy forbearance and benevolence were all my business",
-   "first_used": "2026-11-25",
-   "editions": [
-    "2026-11-25-morning"
-   ]
-  },
-  {
-   "text": "“Isn’t it splendid to think of all the things there are to find out about? It just makes me feel glad to be alive—it’s such an interesting world.”",
-   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter II, “Matthew Cuthbert Is Surprised” (spoken by Anne to Matthew); text checked against the Standard Ebooks edition",
-   "normalized": "isnt it splendid to think of all the things there are to find out about it just makes me feel glad to be alive its such an interesting world",
-   "first_used": "2026-11-25",
-   "editions": [
-    "2026-11-25-evening"
-   ]
-  },
-  {
-   "text": "“Lives of great men all remind us We can make our lives sublime, And, departing, leave behind us Footprints on the sands of time.”",
-   "attribution": "Henry Wadsworth Longfellow, “A Psalm of Life” (1838), stanza 7; text checked against the Poetry Foundation",
-   "normalized": "lives of great men all remind us we can make our lives sublime and departing leave behind us footprints on the sands of time",
-   "first_used": "2026-11-26",
-   "editions": [
-    "2026-11-26-morning"
-   ]
-  },
-  {
-   "text": "“Heap on more wood!—the wind is chill; / But let it whistle as it will, / We’ll keep our Christmas merry still.”",
-   "attribution": "Sir Walter Scott, Marmion (1808), Introduction to Canto Sixth; text checked against Wikisource and the Scottish Poetry Library",
-   "normalized": "heap on more wood the wind is chill but let it whistle as it will well keep our christmas merry still",
-   "first_used": "2026-11-26",
-   "editions": [
-    "2026-11-26-evening"
-   ]
-  },
-  {
-   "text": "“Blow, blow, thou winter wind, / Thou art not so unkind / As man’s ingratitude.”",
-   "attribution": "William Shakespeare, As You Like It, Act 2, Scene 7 (song sung by Amiens); text checked against the Folger Shakespeare Library and the Poetry Foundation",
-   "normalized": "blow blow thou winter wind thou art not so unkind as mans ingratitude",
-   "first_used": "2026-11-27",
-   "editions": [
-    "2026-11-27-morning"
-   ]
-  },
-  {
-   "text": "“O Wind, / If Winter comes, can Spring be far behind?”",
-   "attribution": "Percy Bysshe Shelley, “Ode to the West Wind” (1820), closing lines; text checked against the Poetry Foundation",
-   "normalized": "o wind if winter comes can spring be far behind",
-   "first_used": "2026-11-27",
-   "editions": [
-    "2026-11-27-evening"
-   ]
-  },
-  {
-   "text": "“The poetry of earth is never dead.”",
-   "attribution": "John Keats, “On the Grasshopper and Cricket” (1816), opening line; text checked against the Poetry Foundation",
-   "normalized": "the poetry of earth is never dead",
-   "first_used": "2026-11-28",
-   "editions": [
-    "2026-11-28-morning"
-   ]
-  },
-  {
-   "text": "“There is nothing either good or bad but thinking makes it so.”",
-   "attribution": "William Shakespeare, Hamlet, Act 2, Scene 2 (Hamlet to Rosencrantz); text checked against the Folger Shakespeare Library",
-   "normalized": "there is nothing either good or bad but thinking makes it so",
-   "first_used": "2026-11-28",
-   "editions": [
-    "2026-11-28-evening"
-   ]
-  },
-  {
-   "text": "“No space of regret can make amends for one life’s opportunity misused!”",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave One (Marley's Ghost to Scrooge); text checked against Shmoop's full text and the Dickens Project (UC Santa Cruz)",
-   "normalized": "no space of regret can make amends for one lifes opportunity misused",
-   "first_used": "2026-11-29",
-   "editions": [
-    "2026-11-29-morning"
-   ]
-  },
-  {
-   "text": "“We are all in the gutter, but some of us are looking at the stars.”",
-   "attribution": "Oscar Wilde, Lady Windermere's Fan (1892), Act III (Lord Darlington); text checked against Wikisource and Standard Ebooks",
-   "normalized": "we are all in the gutter but some of us are looking at the stars",
-   "first_used": "2026-11-29",
-   "editions": [
-    "2026-11-29-evening"
-   ]
-  },
-  {
-   "text": "“To the attentive eye, each moment of the year has its own beauty, and in the same field, it beholds, every hour, a picture which was never seen before, and which shall never be seen again.”",
-   "attribution": "Ralph Waldo Emerson, Nature (1836), Chapter III, Beauty; text checked against the Wikisource transcription of the 1836 edition",
-   "normalized": "to the attentive eye each moment of the year has its own beauty and in the same field it beholds every hour a picture which was never seen before and which shall never be seen again",
-   "first_used": "2026-11-30",
-   "editions": [
-    "2026-11-30-morning"
-   ]
-  },
-  {
-   "text": "“In the middle of winter I at last discovered that there was in me an invincible summer.”",
-   "attribution": "Albert Camus, Return to Tipasa, in Summer (L'Été, 1954), trans. Justin O'Brien in The Myth of Sisyphus and Other Essays (1955); French: Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible",
-   "normalized": "in the middle of winter i at last discovered that there was in me an invincible summer",
-   "first_used": "2026-11-30",
-   "editions": [
-    "2026-11-30-evening"
-   ]
-  },
-  {
-   "text": "No one is useless in this world who lightens the burden of it for anyone else.",
-   "attribution": "Charles Dickens, Our Mutual Friend (1865)",
-   "normalized": "no one is useless in this world who lightens the burden of it for anyone else",
-   "first_used": "2026-12-01",
-   "editions": [
-    "2026-12-01-morning"
-   ]
-  },
-  {
-   "text": "Kindred spirits are not so scarce as I used to think. It’s splendid to find out there are so many of them in the world.",
-   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter 19",
-   "normalized": "kindred spirits are not so scarce as i used to think its splendid to find out there are so many of them in the world",
-   "first_used": "2026-12-02",
-   "editions": [
-    "2026-12-02-morning"
-   ]
-  },
-  {
-   "text": "The happiness he gives is quite as great as if it cost a fortune.",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Two; Scrooge speaking of Fezziwig",
-   "normalized": "the happiness he gives is quite as great as if it cost a fortune",
-   "first_used": "2026-12-02",
-   "editions": [
-    "2026-12-02-evening"
-   ]
-  },
-  {
-   "text": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Five; Scrooge on Christmas morning (verified against the Standard Ebooks text)",
-   "normalized": "i am as light as a feather i am as happy as an angel i am as merry as a schoolboy",
-   "first_used": "2026-12-03",
-   "editions": [
-    "2026-12-03-morning"
-   ]
-  },
-  {
-   "text": "“At Christmas I no more desire a rose / Than wish a snow in May’s new-fangled shows, / But like of each thing that in season grows.”",
-   "attribution": "William Shakespeare, Love's Labour's Lost, Act 1, Scene 1, Berowne (verified against the Folger Shakespeare text)",
-   "normalized": "at christmas i no more desire a rose than wish a snow in mays new fangled shows but like of each thing that in season grows",
-   "first_used": "2026-12-05",
-   "editions": [
-    "2026-12-05-evening"
-   ]
-  },
-  {
-   "text": "silly things do cease to be silly if they are done by sensible people in an impudent way.",
-   "attribution": "Jane Austen, Emma (1815), Volume II, Chapter VIII (Emma's thoughts on Frank Churchill); text verified against Project Gutenberg eBook #158",
-   "normalized": "silly things do cease to be silly if they are done by sensible people in an impudent way",
-   "first_used": "2026-12-06",
-   "editions": [
-    "2026-12-06-morning"
-   ]
-  },
-  {
-   "text": "Happy, happy Christmas, that can win us back to the delusions of our childish days; that can recall to the old man the pleasures of his youth",
-   "attribution": "Charles Dickens, The Pickwick Papers (1837), Chapter XXVIII (A Good-Humoured Christmas Chapter); text verified against Project Gutenberg eBook #580",
-   "normalized": "happy happy christmas that can win us back to the delusions of our childish days that can recall to the old man the pleasures of his youth",
-   "first_used": "2026-12-06",
-   "editions": [
-    "2026-12-06-evening"
-   ]
-  },
-  {
-   "text": "it is good to be children sometimes, and never better than at Christmas, when its mighty Founder was a child himself",
-   "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Three (The Second of the Three Spirits); text verified against Project Gutenberg eBook #46",
-   "normalized": "it is good to be children sometimes and never better than at christmas when its mighty founder was a child himself",
-   "first_used": "2026-12-07",
-   "editions": [
-    "2026-12-07-morning"
-   ]
-  },
-  {
-   "text": "Maybe Christmas, he thought, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more!",
-   "attribution": "Dr. Seuss (Theodor Seuss Geisel), How the Grinch Stole Christmas! (Random House, 1957); text checked against Wikiquote's entry for the book",
-   "normalized": "maybe christmas he thought doesnt come from a store maybe christmas perhaps means a little bit more",
-   "first_used": "2026-12-07",
-   "editions": [
-    "2026-12-07-evening"
-   ]
-  },
-  {
-   "text": "The discovery of a new dish confers more happiness on humanity, than the discovery of a new star.",
-   "attribution": "Jean Anthelme Brillat-Savarin, The Physiology of Taste (1825), Aphorism IX, translated by Fayette Robinson; text checked against Project Gutenberg eBook #5434",
-   "normalized": "the discovery of a new dish confers more happiness on humanity than the discovery of a new star",
-   "first_used": "2026-12-08",
-   "editions": [
-    "2026-12-08-morning"
-   ]
-  },
-  {
-   "text": "There is no love sincerer than the love of food.",
-   "attribution": "George Bernard Shaw, Man and Superman (1903), Act I (John Tanner); text checked against Project Gutenberg eBook #3328",
-   "normalized": "there is no love sincerer than the love of food",
-   "first_used": "2026-12-08",
-   "editions": [
-    "2026-12-08-evening"
-   ]
-  },
-  {
-   "text": "Reflect upon your present blessings — of which every man has many — not on your past misfortunes, of which all men have some.",
-   "attribution": "Charles Dickens, \"A Christmas Dinner,\" Sketches by Boz (1836); text checked against Project Gutenberg eBook #882",
-   "normalized": "reflect upon your present blessings of which every man has many not on your past misfortunes of which all men have some",
-   "first_used": "2026-12-09",
-   "editions": [
-    "2026-12-09-morning"
-   ]
-  },
-  {
-   "text": "I would rather sit on a pumpkin and have it all to myself than be crowded on a velvet cushion.",
-   "attribution": "Henry David Thoreau, \"Economy,\" Walden (1854); text checked against Project Gutenberg eBook #205",
-   "normalized": "i would rather sit on a pumpkin and have it all to myself than be crowded on a velvet cushion",
-   "first_used": "2026-12-09",
-   "editions": [
-    "2026-12-09-evening"
-   ]
-  },
-  {
-   "text": "“You have been my friend,” replied Charlotte. “That in itself is a tremendous thing.”",
-   "attribution": "E. B. White, Charlotte’s Web (1952), Chapter 21, “Last Day”",
-   "normalized": "you have been my friend replied charlotte that in itself is a tremendous thing",
-   "first_used": "2026-12-10",
-   "editions": [
-    "2026-12-10-morning"
-   ]
-  },
-  {
-   "text": "If you want to know what a man’s like, take a good look at how he treats his inferiors, not his equals.",
-   "attribution": "Sirius Black, in J. K. Rowling, Harry Potter and the Goblet of Fire (2000), Chapter 27, “Padfoot Returns”",
-   "normalized": "if you want to know what a mans like take a good look at how he treats his inferiors not his equals",
-   "first_used": "2026-12-10",
-   "editions": [
-    "2026-12-10-evening"
-   ]
-  },
-  {
-   "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
-   "attribution": "Henry S. Haskins, Meditations in Wall Street (1940)",
-   "normalized": "what lies behind us and what lies before us are tiny matters compared to what lies within us",
-   "first_used": "2026-12-11",
-   "editions": [
-    "2026-12-11-morning"
-   ]
-  },
-  {
-   "text": "He that can have Patience, can have what he will.",
-   "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1736)",
-   "normalized": "he that can have patience can have what he will",
-   "first_used": "2026-12-11",
-   "editions": [
-    "2026-12-11-evening"
-   ]
-  },
-  {
-   "text": "No one who cooks, cooks alone. Even at her most solitary, a cook in the kitchen is surrounded by generations of cooks past, the advice and menus of cooks present, the wisdom of cookbook writers.",
-   "attribution": "Laurie Colwin, Home Cooking: A Writer in the Kitchen (1988)",
-   "normalized": "no one who cooks cooks alone even at her most solitary a cook in the kitchen is surrounded by generations of cooks past the advice and menus of cooks present the wisdom of cookbook writers",
-   "first_used": "2026-12-12",
-   "editions": [
-    "2026-12-12-morning"
-   ]
-  },
-  {
-   "text": "It seems to me that our three basic needs, for food and security and love, are so mixed and mingled and entwined that we cannot straightly think of one without the others.",
-   "attribution": "M.F.K. Fisher, The Gastronomical Me (1943), foreword",
-   "normalized": "it seems to me that our three basic needs for food and security and love are so mixed and mingled and entwined that we cannot straightly think of one without the others",
-   "first_used": "2026-12-12",
-   "editions": [
-    "2026-12-12-evening"
-   ]
-  },
-  {
-   "text": "One cannot think well, love well, sleep well, if one has not dined well.",
-   "attribution": "Virginia Woolf, A Room of One’s Own (1929), ch. 1",
-   "normalized": "one cannot think well love well sleep well if one has not dined well",
-   "first_used": "2026-12-13",
-   "editions": [
-    "2026-12-13-morning"
-   ]
-  },
-  {
-   "text": "Tell me what kind of food you eat, and I will tell you what kind of man you are.",
-   "attribution": "Jean Anthelme Brillat-Savarin, The Physiology of Taste (1825), Aphorism IV, trans. Fayette Robinson",
-   "normalized": "tell me what kind of food you eat and i will tell you what kind of man you are",
-   "first_used": "2026-12-13",
-   "editions": [
-    "2026-12-13-evening"
-   ]
-  },
-  {
-   "text": "Cooking is like love. It should be entered into with abandon or not at all.",
-   "attribution": "Harriet Van Horne, “Not for Jiggers Only,” Vogue (October 1956)",
-   "normalized": "cooking is like love it should be entered into with abandon or not at all",
-   "first_used": "2026-12-14",
-   "editions": [
-    "2026-12-14-morning"
-   ]
-  },
-  {
-   "text": "You must reflect carefully beforehand with whom you are to eat and drink, rather than what you are to eat and drink.",
-   "attribution": "Epicurus, quoted by Seneca, Moral Letters to Lucilius, Letter 19 (trans. Richard M. Gummere)",
-   "normalized": "you must reflect carefully beforehand with whom you are to eat and drink rather than what you are to eat and drink",
-   "first_used": "2026-12-14",
-   "editions": [
-    "2026-12-14-evening"
-   ]
-  },
-  {
-   "text": "I look upon it, that he who does not mind his belly will hardly mind anything else.",
-   "attribution": "Samuel Johnson, as recorded by James Boswell, The Life of Samuel Johnson (1791), 1763 entry",
-   "normalized": "i look upon it that he who does not mind his belly will hardly mind anything else",
-   "first_used": "2026-12-15",
-   "editions": [
-    "2026-12-15-morning"
-   ]
-  },
-  {
-   "text": "If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.",
-   "attribution": "Thorin Oakenshield, in J.R.R. Tolkien, The Hobbit (1937), chapter 18, “The Return Journey”",
-   "normalized": "if more of us valued food and cheer and song above hoarded gold it would be a merrier world",
-   "first_used": "2026-12-15",
-   "editions": [
-    "2026-12-15-evening"
-   ]
-  },
-  {
-   "text": "Happiness is not a matter of intensity but of balance and order and rhythm and harmony.",
-   "attribution": "Thomas Merton, No Man Is an Island (1955), chapter 7, “Being and Doing”",
-   "normalized": "happiness is not a matter of intensity but of balance and order and rhythm and harmony",
-   "first_used": "2026-12-16",
-   "editions": [
-    "2026-12-16-morning"
-   ]
-  },
-  {
-   "text": "Where you tend a rose, my lad, a thistle cannot grow.",
-   "attribution": "Frances Hodgson Burnett, The Secret Garden (1911), chapter 27, “In the Garden”",
-   "normalized": "where you tend a rose my lad a thistle cannot grow",
-   "first_used": "2026-12-16",
-   "editions": [
-    "2026-12-16-evening"
-   ]
-  },
-  {
-   "text": "For how can one know color in perpetual green, and what good is warmth without cold to give it sweetness?",
-   "attribution": "John Steinbeck, Travels with Charley: In Search of America (1962)",
-   "normalized": "for how can one know color in perpetual green and what good is warmth without cold to give it sweetness",
-   "first_used": "2026-12-17",
-   "editions": [
-    "2026-12-17-morning"
-   ]
-  }
- ]
+  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
+  "updated": "2026-12-17T06:11-06:00",
+  "jokes": [
+    {
+      "text": "What happened when the lion ate the comedian? He felt funny.",
+      "normalized": "what happened when the lion ate the comedian he felt funny",
+      "first_used": "2026-10-06",
+      "editions": [
+        "2026-10-06-evening"
+      ]
+    },
+    {
+      "text": "What goes after USA? USB.",
+      "normalized": "what goes after usa usb",
+      "first_used": "2026-10-06",
+      "editions": [
+        "2026-10-06-evening"
+      ]
+    },
+    {
+      "text": "Why don’t scientists trust atoms? Because they make up everything.",
+      "normalized": "why dont scientists trust atoms because they make up everything",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-morning"
+      ]
+    },
+    {
+      "text": "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+      "normalized": "i told my wife she was drawing her eyebrows too high she looked surprised",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-noon"
+      ]
+    },
+    {
+      "text": "I’m reading a book about anti-gravity. It’s impossible to put down.",
+      "normalized": "im reading a book about anti gravity its impossible to put down",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-evening"
+      ]
+    },
+    {
+      "text": "Why did the scarecrow win an award? Because he was outstanding in his field.",
+      "normalized": "why did the scarecrow win an award because he was outstanding in his field",
+      "first_used": "2026-10-08",
+      "editions": [
+        "2026-10-08-morning",
+        "2026-10-10-morning"
+      ]
+    },
+    {
+      "text": "Why did the turkey join the band? Because it had the drumsticks.",
+      "normalized": "why did the turkey join the band because it had the drumsticks",
+      "first_used": "2026-10-09",
+      "editions": [
+        "2026-10-09-morning",
+        "2026-10-10-evening"
+      ]
+    },
+    {
+      "text": "What do snowmen eat for breakfast? Frosted Flakes.",
+      "normalized": "what do snowmen eat for breakfast frosted flakes",
+      "first_used": "2026-10-09",
+      "editions": [
+        "2026-10-09-evening"
+      ]
+    },
+    {
+      "text": "Why did the pumpkin pie go to the doctor? It was feeling a little crummy.",
+      "normalized": "why did the pumpkin pie go to the doctor it was feeling a little crummy",
+      "first_used": "2026-10-11",
+      "editions": [
+        "2026-10-11-morning"
+      ]
+    },
+    {
+      "text": "Why did the cranberries turn red? Because they saw the turkey dressing.",
+      "normalized": "why did the cranberries turn red because they saw the turkey dressing",
+      "first_used": "2026-10-11",
+      "editions": [
+        "2026-10-11-evening"
+      ]
+    },
+    {
+      "text": "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+      "normalized": "why did the golfer bring two pairs of pants in case he got a hole in one",
+      "first_used": "2026-10-12",
+      "editions": [
+        "2026-10-12-morning"
+      ]
+    },
+    {
+      "text": "What do you call a fake noodle? An impasta.",
+      "normalized": "what do you call a fake noodle an impasta",
+      "first_used": "2026-10-12",
+      "editions": [
+        "2026-10-12-evening"
+      ]
+    },
+    {
+      "text": "Why did the bicycle fall over? Because it was two-tired.",
+      "normalized": "why did the bicycle fall over because it was two tired",
+      "first_used": "2026-10-13",
+      "editions": [
+        "2026-10-13-morning"
+      ]
+    },
+    {
+      "text": "What do you call a bear with no teeth? A gummy bear.",
+      "normalized": "what do you call a bear with no teeth a gummy bear",
+      "first_used": "2026-10-13",
+      "editions": [
+        "2026-10-13-evening"
+      ]
+    },
+    {
+      "text": "What do you call cheese that isn't yours? Nacho cheese.",
+      "normalized": "what do you call cheese that isnt yours nacho cheese",
+      "first_used": "2026-10-14",
+      "editions": [
+        "2026-10-14-morning"
+      ]
+    },
+    {
+      "text": "Why did the math book look so sad? Because it had too many problems.",
+      "normalized": "why did the math book look so sad because it had too many problems",
+      "first_used": "2026-10-14",
+      "editions": [
+        "2026-10-14-evening"
+      ]
+    },
+    {
+      "text": "What do you call a fish wearing a bowtie? Sofishticated.",
+      "normalized": "what do you call a fish wearing a bowtie sofishticated",
+      "first_used": "2026-10-15",
+      "editions": [
+        "2026-10-15-morning"
+      ]
+    },
+    {
+      "text": "Why don’t eggs tell jokes? They’d crack each other up.",
+      "normalized": "why dont eggs tell jokes theyd crack each other up",
+      "first_used": "2026-10-15",
+      "editions": [
+        "2026-10-15-evening"
+      ]
+    },
+    {
+      "text": "Why didn’t the skeleton go to the dance? He had no body to go with.",
+      "normalized": "why didnt the skeleton go to the dance he had no body to go with",
+      "first_used": "2026-10-16",
+      "editions": [
+        "2026-10-16-morning"
+      ]
+    },
+    {
+      "text": "What did the ocean say to the beach? Nothing — it just waved.",
+      "normalized": "what did the ocean say to the beach nothing it just waved",
+      "first_used": "2026-10-16",
+      "editions": [
+        "2026-10-16-evening"
+      ]
+    },
+    {
+      "text": "What do you call a sleeping dinosaur? A dino-snore.",
+      "normalized": "what do you call a sleeping dinosaur a dino snore",
+      "first_used": "2026-10-17",
+      "editions": [
+        "2026-10-17-morning"
+      ]
+    },
+    {
+      "text": "What do you call a pile of cats? A meow-ntain.",
+      "normalized": "what do you call a pile of cats a meow ntain",
+      "first_used": "2026-10-17",
+      "editions": [
+        "2026-10-17-evening"
+      ]
+    },
+    {
+      "text": "Why can’t you give Elsa a balloon? Because she will let it go.",
+      "normalized": "why cant you give elsa a balloon because she will let it go",
+      "first_used": "2026-10-18",
+      "editions": [
+        "2026-10-18-morning"
+      ]
+    },
+    {
+      "text": "Why are ghosts bad liars? Because you can see right through them.",
+      "normalized": "why are ghosts bad liars because you can see right through them",
+      "first_used": "2026-10-18",
+      "editions": [
+        "2026-10-18-evening"
+      ]
+    },
+    {
+      "text": "Why did the vampire read the newspaper? He heard it had great circulation.",
+      "normalized": "why did the vampire read the newspaper he heard it had great circulation",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-morning"
+      ]
+    },
+    {
+      "text": "Why do bees have sticky hair? Because they use honeycombs.",
+      "normalized": "why do bees have sticky hair because they use honeycombs",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-evening"
+      ]
+    },
+    {
+      "text": "What did one wall say to the other wall? I’ll meet you at the corner.",
+      "normalized": "what did one wall say to the other wall i ll meet you at the corner",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-late"
+      ]
+    },
+    {
+      "text": "What do you call a factory that makes products that are just OK? A satisfactory.",
+      "normalized": "what do you call a factory that makes products that are just ok a satisfactory",
+      "first_used": "2026-10-20",
+      "editions": [
+        "2026-10-20-morning"
+      ]
+    },
+    {
+      "text": "What do you call an alligator in a vest? An investigator.",
+      "normalized": "what do you call an alligator in a vest an investigator",
+      "first_used": "2026-10-20",
+      "editions": [
+        "2026-10-20-evening"
+      ]
+    },
+    {
+      "text": "How do you organize a party in outer space? You planet.",
+      "normalized": "how do you organize a party in outer space you planet",
+      "first_used": "2026-10-21",
+      "editions": [
+        "2026-10-21-morning"
+      ]
+    },
+    {
+      "text": "How does a penguin build its house? Igloos it together.",
+      "normalized": "how does a penguin build its house igloos it together",
+      "first_used": "2026-10-21",
+      "editions": [
+        "2026-10-21-evening"
+      ]
+    },
+    {
+      "text": "What do you call a belt made out of watches? A waist of time.",
+      "normalized": "what do you call a belt made out of watches a waist of time",
+      "first_used": "2026-10-22",
+      "editions": [
+        "2026-10-22-morning"
+      ]
+    },
+    {
+      "text": "Why don’t skeletons fight each other? They don’t have the guts.",
+      "normalized": "why dont skeletons fight each other they dont have the guts",
+      "first_used": "2026-10-22",
+      "editions": [
+        "2026-10-22-evening"
+      ]
+    },
+    {
+      "text": "Why did the coffee file a police report? It got mugged.",
+      "normalized": "why did the coffee file a police report it got mugged",
+      "first_used": "2026-10-23",
+      "editions": [
+        "2026-10-23-morning"
+      ]
+    },
+    {
+      "text": "What do you call a can opener that doesn’t work? A can’t opener.",
+      "normalized": "what do you call a can opener that doesnt work a cant opener",
+      "first_used": "2026-10-23",
+      "editions": [
+        "2026-10-23-evening"
+      ]
+    },
+    {
+      "text": "What do you call a dog that does magic tricks? A labracadabrador.",
+      "normalized": "what do you call a dog that does magic tricks a labracadabrador",
+      "first_used": "2026-10-24",
+      "editions": [
+        "2026-10-24-morning"
+      ]
+    },
+    {
+      "text": "What kind of music do mummies like? Wrap music.",
+      "normalized": "what kind of music do mummies like wrap music",
+      "first_used": "2026-10-24",
+      "editions": [
+        "2026-10-24-evening"
+      ]
+    },
+    {
+      "text": "Why did the cookie go to the doctor? Because it was feeling crummy.",
+      "normalized": "why did the cookie go to the doctor because it was feeling crummy",
+      "first_used": "2026-10-25",
+      "editions": [
+        "2026-10-25-morning"
+      ]
+    },
+    {
+      "text": "Why do witches wear name tags? So they know which witch is which.",
+      "normalized": "why do witches wear name tags so they know which witch is which",
+      "first_used": "2026-10-25",
+      "editions": [
+        "2026-10-25-evening"
+      ]
+    },
+    {
+      "text": "Why did the pumpkin take the elevator? It wanted to get to the gourd floor.",
+      "normalized": "why did the pumpkin take the elevator it wanted to get to the gourd floor",
+      "first_used": "2026-10-26",
+      "editions": [
+        "2026-10-26-morning"
+      ]
+    },
+    {
+      "text": "Why don’t mummies take vacations? They’re afraid they’ll relax and unwind.",
+      "normalized": "why dont mummies take vacations theyre afraid theyll relax and unwind",
+      "first_used": "2026-10-26",
+      "editions": [
+        "2026-10-26-evening"
+      ]
+    },
+    {
+      "text": "What room does a ghost not need? A living room.",
+      "normalized": "what room does a ghost not need a living room",
+      "first_used": "2026-10-27",
+      "editions": [
+        "2026-10-27-morning"
+      ]
+    },
+    {
+      "text": "Why did the snowman call his dog Frost? Because Frost bites.",
+      "normalized": "why did the snowman call his dog frost because frost bites",
+      "first_used": "2026-10-27",
+      "editions": [
+        "2026-10-27-evening"
+      ]
+    },
+    {
+      "text": "What do you call a snowman with a six-pack? An abdominal snowman.",
+      "normalized": "what do you call a snowman with a sixpack an abdominal snowman",
+      "first_used": "2026-10-28",
+      "editions": [
+        "2026-10-28-morning"
+      ]
+    },
+    {
+      "text": "What kind of tree fits in your hand? A palm tree.",
+      "normalized": "what kind of tree fits in your hand a palm tree",
+      "first_used": "2026-10-28",
+      "editions": [
+        "2026-10-28-evening"
+      ]
+    },
+    {
+      "text": "What is a ghost’s favourite dessert? I scream.",
+      "normalized": "what is a ghosts favourite dessert i scream",
+      "first_used": "2026-10-29",
+      "editions": [
+        "2026-10-29-morning"
+      ]
+    },
+    {
+      "text": "How do you fix a cracked pumpkin? With a pumpkin patch.",
+      "normalized": "how do you fix a cracked pumpkin with a pumpkin patch",
+      "first_used": "2026-10-29",
+      "editions": [
+        "2026-10-29-evening"
+      ]
+    },
+    {
+      "text": "What do you call a skeleton who won’t get up in the morning? Lazy bones.",
+      "normalized": "what do you call a skeleton who wont get up in the morning lazy bones",
+      "first_used": "2026-10-30",
+      "editions": [
+        "2026-10-30-morning"
+      ]
+    },
+    {
+      "text": "What do you call a witch at the beach? A sand-witch.",
+      "normalized": "what do you call a witch at the beach a sand witch",
+      "first_used": "2026-10-30",
+      "editions": [
+        "2026-10-30-evening"
+      ]
+    },
+    {
+      "text": "What do you call a ghost’s true love? His ghoul-friend.",
+      "normalized": "what do you call a ghosts true love his ghoul friend",
+      "first_used": "2026-10-31",
+      "editions": [
+        "2026-10-31-morning"
+      ]
+    },
+    {
+      "text": "What do you call a skeleton who cleans the house? The grim sweeper.",
+      "normalized": "what do you call a skeleton who cleans the house the grim sweeper",
+      "first_used": "2026-10-31",
+      "editions": [
+        "2026-10-31-evening"
+      ]
+    },
+    {
+      "text": "Why are clocks never hungry? They always go back four seconds.",
+      "normalized": "why are clocks never hungry they always go back four seconds",
+      "first_used": "2026-11-01",
+      "editions": [
+        "2026-11-01-morning"
+      ]
+    },
+    {
+      "text": "Why did the arena get so chilly after the game? All the fans left.",
+      "normalized": "why did the arena get so chilly after the game all the fans left",
+      "first_used": "2026-11-01",
+      "editions": [
+        "2026-11-01-evening"
+      ]
+    },
+    {
+      "text": "What do you call a sleeping bull? A bulldozer.",
+      "normalized": "what do you call a sleeping bull a bulldozer",
+      "first_used": "2026-11-02",
+      "editions": [
+        "2026-11-02-morning"
+      ]
+    },
+    {
+      "text": "Why are elevator jokes so good? They work on many levels.",
+      "normalized": "why are elevator jokes so good they work on many levels",
+      "first_used": "2026-11-02",
+      "editions": [
+        "2026-11-02-evening"
+      ]
+    },
+    {
+      "text": "Why do cows wear bells? Because their horns don’t work.",
+      "normalized": "why do cows wear bells because their horns dont work",
+      "first_used": "2026-11-03",
+      "editions": [
+        "2026-11-03-morning"
+      ]
+    },
+    {
+      "text": "Why are fish so smart? Because they live in schools.",
+      "normalized": "why are fish so smart because they live in schools",
+      "first_used": "2026-11-03",
+      "editions": [
+        "2026-11-03-evening"
+      ]
+    },
+    {
+      "text": "What did the left eye say to the right eye? Between you and me, something smells.",
+      "normalized": "what did the left eye say to the right eye between you and me something smells",
+      "first_used": "2026-11-04",
+      "editions": [
+        "2026-11-04-morning"
+      ]
+    },
+    {
+      "text": "What do clouds wear under their shorts? Thunderwear.",
+      "normalized": "what do clouds wear under their shorts thunderwear",
+      "first_used": "2026-11-04",
+      "editions": [
+        "2026-11-04-evening"
+      ]
+    },
+    {
+      "text": "How do you make a tissue dance? Put a little boogie in it.",
+      "normalized": "how do you make a tissue dance put a little boogie in it",
+      "first_used": "2026-11-05",
+      "editions": [
+        "2026-11-05-morning"
+      ]
+    },
+    {
+      "text": "What did one plate say to the other? Dinner’s on me.",
+      "normalized": "what did one plate say to the other dinners on me",
+      "first_used": "2026-11-05",
+      "editions": [
+        "2026-11-05-evening"
+      ]
+    },
+    {
+      "text": "What's brown and sticky? A stick.",
+      "normalized": "whats brown and sticky a stick",
+      "first_used": "2026-11-06",
+      "editions": [
+        "2026-11-06-morning"
+      ]
+    },
+    {
+      "text": "I told my computer I needed a break, and now it won’t stop sending me KitKat ads.",
+      "normalized": "i told my computer i needed a break and now it won t stop sending me kitkat ads",
+      "first_used": "2026-11-06",
+      "editions": [
+        "2026-11-06-evening"
+      ]
+    },
+    {
+      "text": "What’s a vampire’s favorite fruit? A neck-tarine.",
+      "normalized": "whats a vampires favorite fruit a neck tarine",
+      "first_used": "2026-11-07",
+      "editions": [
+        "2026-11-07-morning"
+      ]
+    },
+    {
+      "text": "I asked the librarian if the library had any books on paranoia. She whispered, “They’re right behind you.”",
+      "normalized": "i asked the librarian if the library had any books on paranoia she whispered theyre right behind you",
+      "first_used": "2026-11-07",
+      "editions": [
+        "2026-11-07-evening"
+      ]
+    },
+    {
+      "text": "What’s orange and sounds like a parrot? A carrot.",
+      "normalized": "whats orange and sounds like a parrot a carrot",
+      "first_used": "2026-11-09",
+      "editions": [
+        "2026-11-09-morning"
+      ]
+    },
+    {
+      "text": "What do you call a deer with no eyes? No idea.",
+      "normalized": "what do you call a deer with no eyes no idea",
+      "first_used": "2026-11-09",
+      "editions": [
+        "2026-11-09-evening"
+      ]
+    },
+    {
+      "text": "What do you call a pony with a sore throat? A little hoarse.",
+      "normalized": "what do you call a pony with a sore throat a little hoarse",
+      "first_used": "2026-11-10",
+      "editions": [
+        "2026-11-10-morning"
+      ]
+    },
+    {
+      "text": "Why can’t a leopard ever hide? Because he’s always spotted.",
+      "normalized": "why cant a leopard ever hide because hes always spotted",
+      "first_used": "2026-11-10",
+      "editions": [
+        "2026-11-10-evening"
+      ]
+    },
+    {
+      "text": "What did the big flower say to the little flower? Hi, bud!",
+      "normalized": "what did the big flower say to the little flower hi bud",
+      "first_used": "2026-11-11",
+      "editions": [
+        "2026-11-11-morning"
+      ]
+    },
+    {
+      "text": "Why did the hockey player bring string to the game? So he could tie the score.",
+      "normalized": "why did the hockey player bring string to the game so he could tie the score",
+      "first_used": "2026-11-11",
+      "editions": [
+        "2026-11-11-evening"
+      ]
+    },
+    {
+      "text": "Why was the calendar so nervous? Its days were numbered.",
+      "normalized": "why was the calendar so nervous its days were numbered",
+      "first_used": "2026-11-12",
+      "editions": [
+        "2026-11-12-morning"
+      ]
+    },
+    {
+      "text": "What do you call a parade of rabbits hopping backwards? A receding hare-line.",
+      "normalized": "what do you call a parade of rabbits hopping backwards a receding hare line",
+      "first_used": "2026-11-12",
+      "editions": [
+        "2026-11-12-evening"
+      ]
+    },
+    {
+      "text": "Why did the moose bring a pencil to the hockey game? It wanted to draw a penalty.",
+      "normalized": "why did the moose bring a pencil to the hockey game it wanted to draw a penalty",
+      "first_used": "2026-11-13",
+      "editions": [
+        "2026-11-13-morning"
+      ]
+    },
+    {
+      "text": "What do you call a lazy kangaroo? A pouch potato.",
+      "normalized": "what do you call a lazy kangaroo a pouch potato",
+      "first_used": "2026-11-13",
+      "editions": [
+        "2026-11-13-evening"
+      ]
+    },
+    {
+      "text": "Why don't skeletons go trick-or-treating? They have no body to go with.",
+      "normalized": "why dont skeletons go trick or treating they have no body to go with",
+      "first_used": "2026-11-14",
+      "editions": [
+        "2026-11-14-morning"
+      ]
+    },
+    {
+      "text": "What did one snowman say to the other snowman? Do you smell carrots?",
+      "normalized": "what did one snowman say to the other snowman do you smell carrots",
+      "first_used": "2026-11-14",
+      "editions": [
+        "2026-11-14-evening"
+      ]
+    },
+    {
+      "text": "Why did the football coach go to the bank? To get his quarterback.",
+      "normalized": "why did the football coach go to the bank to get his quarterback",
+      "first_used": "2026-11-15",
+      "editions": [
+        "2026-11-15-morning"
+      ]
+    },
+    {
+      "text": "Why are frogs always so happy? They eat whatever bugs them.",
+      "normalized": "why are frogs always so happy they eat whatever bugs them",
+      "first_used": "2026-11-15",
+      "editions": [
+        "2026-11-15-evening"
+      ]
+    },
+    {
+      "text": "Why can’t a nose be 12 inches long? Because then it would be a foot.",
+      "normalized": "why can t a nose be 12 inches long because then it would be a foot",
+      "first_used": "2026-11-16",
+      "editions": [
+        "2026-11-16-morning"
+      ]
+    },
+    {
+      "text": "Why was the broom late for work? It overswept.",
+      "normalized": "why was the broom late for work it overswept",
+      "first_used": "2026-11-16",
+      "editions": [
+        "2026-11-16-evening"
+      ]
+    },
+    {
+      "text": "Why did the bagel go to the dentist? It needed a filling.",
+      "normalized": "why did the bagel go to the dentist it needed a filling",
+      "first_used": "2026-11-17",
+      "editions": [
+        "2026-11-17-morning"
+      ]
+    },
+    {
+      "text": "Why did the student eat his homework? The teacher told him it was a piece of cake.",
+      "normalized": "why did the student eat his homework the teacher told him it was a piece of cake",
+      "first_used": "2026-11-17",
+      "editions": [
+        "2026-11-17-evening"
+      ]
+    },
+    {
+      "text": "Why did the pencil get promoted? It always got straight to the point.",
+      "normalized": "why did the pencil get promoted it always got straight to the point",
+      "first_used": "2026-11-18",
+      "editions": [
+        "2026-11-18-morning"
+      ]
+    },
+    {
+      "text": "What do you call a reindeer with bad manners? Rude-olph.",
+      "normalized": "what do you call a reindeer with bad manners rude olph",
+      "first_used": "2026-11-18",
+      "editions": [
+        "2026-11-18-evening"
+      ]
+    },
+    {
+      "text": "What do you call a moose with no name? Anonymoose.",
+      "normalized": "what do you call a moose with no name anonymoose",
+      "first_used": "2026-11-19",
+      "editions": [
+        "2026-11-19-morning"
+      ]
+    },
+    {
+      "text": "What do you call a bear caught in the rain? A drizzly bear.",
+      "normalized": "what do you call a bear caught in the rain a drizzly bear",
+      "first_used": "2026-11-19",
+      "editions": [
+        "2026-11-19-evening"
+      ]
+    },
+    {
+      "text": "What do you call a snowman in July? A puddle.",
+      "normalized": "what do you call a snowman in july a puddle",
+      "first_used": "2026-11-20",
+      "editions": [
+        "2026-11-20-morning"
+      ]
+    },
+    {
+      "text": "What did the stamp say to the envelope? Stick with me and we’ll go places.",
+      "normalized": "what did the stamp say to the envelope stick with me and well go places",
+      "first_used": "2026-11-20",
+      "editions": [
+        "2026-11-20-evening"
+      ]
+    },
+    {
+      "text": "Why did the teddy bear say no to dessert? It was already stuffed.",
+      "normalized": "why did the teddy bear say no to dessert it was already stuffed",
+      "first_used": "2026-11-21",
+      "editions": [
+        "2026-11-21-morning"
+      ]
+    },
+    {
+      "text": "Why did the scarf break up with the hat? It felt too wrapped up in the relationship.",
+      "normalized": "why did the scarf break up with the hat it felt too wrapped up in the relationship",
+      "first_used": "2026-11-21",
+      "editions": [
+        "2026-11-21-evening"
+      ]
+    },
+    {
+      "text": "Why don’t mountains ever get cold? They wear snowcaps.",
+      "normalized": "why dont mountains ever get cold they wear snowcaps",
+      "first_used": "2026-11-22",
+      "editions": [
+        "2026-11-22-morning"
+      ]
+    },
+    {
+      "text": "What do you call a snowman’s temper tantrum? A meltdown.",
+      "normalized": "what do you call a snowmans temper tantrum a meltdown",
+      "first_used": "2026-11-22",
+      "editions": [
+        "2026-11-22-evening"
+      ]
+    },
+    {
+      "text": "What do you call an owl that does magic tricks? Hoo-dini.",
+      "normalized": "what do you call an owl that does magic tricks hoo dini",
+      "first_used": "2026-11-23",
+      "editions": [
+        "2026-11-23-morning"
+      ]
+    },
+    {
+      "text": "Why don’t oysters donate to charity? Because they’re shellfish.",
+      "normalized": "why dont oysters donate to charity because theyre shellfish",
+      "first_used": "2026-11-23",
+      "editions": [
+        "2026-11-23-evening"
+      ]
+    },
+    {
+      "text": "What do you call a sheep covered in chocolate? A candy baa.",
+      "normalized": "what do you call a sheep covered in chocolate a candy baa",
+      "first_used": "2026-11-24",
+      "editions": [
+        "2026-11-24-morning"
+      ]
+    },
+    {
+      "text": "What do you call a turkey the day after Thanksgiving? Lucky.",
+      "normalized": "what do you call a turkey the day after thanksgiving lucky",
+      "first_used": "2026-11-24",
+      "editions": [
+        "2026-11-24-evening"
+      ]
+    },
+    {
+      "text": "Why do potatoes make good detectives? Because they keep their eyes peeled.",
+      "normalized": "why do potatoes make good detectives because they keep their eyes peeled",
+      "first_used": "2026-11-25",
+      "editions": [
+        "2026-11-25-morning"
+      ]
+    },
+    {
+      "text": "Why did the Christmas tree go to the barber? It needed a trim.",
+      "normalized": "why did the christmas tree go to the barber it needed a trim",
+      "first_used": "2026-11-25",
+      "editions": [
+        "2026-11-25-evening"
+      ]
+    },
+    {
+      "text": "What did the turkey say to the computer? Google, google, google!",
+      "normalized": "what did the turkey say to the computer google google google",
+      "first_used": "2026-11-26",
+      "editions": [
+        "2026-11-26-morning"
+      ]
+    },
+    {
+      "text": "What kind of music did the Pilgrims like? Plymouth Rock!",
+      "normalized": "what kind of music did the pilgrims like plymouth rock",
+      "first_used": "2026-11-26",
+      "editions": [
+        "2026-11-26-evening"
+      ]
+    },
+    {
+      "text": "What kind of key opens a banana? A monkey!",
+      "normalized": "what kind of key opens a banana a monkey",
+      "first_used": "2026-11-27",
+      "editions": [
+        "2026-11-27-morning"
+      ]
+    },
+    {
+      "text": "Why did the gingerbread man go to school? He wanted to be a smart cookie!",
+      "normalized": "why did the gingerbread man go to school he wanted to be a smart cookie",
+      "first_used": "2026-11-27",
+      "editions": [
+        "2026-11-27-evening"
+      ]
+    },
+    {
+      "text": "Why did the toque get a promotion? It was always on top of things!",
+      "normalized": "why did the toque get a promotion it was always on top of things",
+      "first_used": "2026-11-28",
+      "editions": [
+        "2026-11-28-morning"
+      ]
+    },
+    {
+      "text": "Why do bananas wear sunscreen? Because they peel!",
+      "normalized": "why do bananas wear sunscreen because they peel",
+      "first_used": "2026-11-28",
+      "editions": [
+        "2026-11-28-evening"
+      ]
+    },
+    {
+      "text": "How do you know when the moon has had enough to eat? When it's full!",
+      "normalized": "how do you know when the moon has had enough to eat when its full",
+      "first_used": "2026-11-29",
+      "editions": [
+        "2026-11-29-morning"
+      ]
+    },
+    {
+      "text": "Why did the snowflake break up with the raindrop? It needed some space to chill.",
+      "normalized": "why did the snowflake break up with the raindrop it needed some space to chill",
+      "first_used": "2026-11-29",
+      "editions": [
+        "2026-11-29-evening"
+      ]
+    },
+    {
+      "text": "Why did the mitten go to the party alone? It couldn't find its match.",
+      "normalized": "why did the mitten go to the party alone it couldnt find its match",
+      "first_used": "2026-11-30",
+      "editions": [
+        "2026-11-30-morning"
+      ]
+    },
+    {
+      "text": "Where do snowmen keep their money? In a snow bank.",
+      "normalized": "where do snowmen keep their money in a snow bank",
+      "first_used": "2026-11-30",
+      "editions": [
+        "2026-11-30-evening"
+      ]
+    },
+    {
+      "text": "Why did Santa’s helper go to the doctor? He had low elf-esteem.",
+      "normalized": "why did santas helper go to the doctor he had low elf esteem",
+      "first_used": "2026-12-01",
+      "editions": [
+        "2026-12-01-morning"
+      ]
+    },
+    {
+      "text": "What do you call a polar bear wearing earmuffs? Anything you want. He can’t hear you.",
+      "normalized": "what do you call a polar bear wearing earmuffs anything you want he cant hear you",
+      "first_used": "2026-12-02",
+      "editions": [
+        "2026-12-02-morning"
+      ]
+    },
+    {
+      "text": "Why are Santa’s elves such good listeners? Because they’re all ears.",
+      "normalized": "why are santas elves such good listeners because theyre all ears",
+      "first_used": "2026-12-02",
+      "editions": [
+        "2026-12-02-evening"
+      ]
+    },
+    {
+      "text": "Why was the Christmas tree so bad at knitting? It kept dropping its needles.",
+      "normalized": "why was the christmas tree so bad at knitting it kept dropping its needles",
+      "first_used": "2026-12-03",
+      "editions": [
+        "2026-12-03-morning"
+      ]
+    },
+    {
+      "text": "What do elves learn in school? The elf-abet.",
+      "normalized": "what do elves learn in school the elf abet",
+      "first_used": "2026-12-05",
+      "editions": [
+        "2026-12-05-evening"
+      ]
+    },
+    {
+      "text": "What did the hat say to the scarf? You hang around. I'll go on ahead.",
+      "normalized": "what did the hat say to the scarf you hang around ill go on ahead",
+      "first_used": "2026-12-06",
+      "editions": [
+        "2026-12-06-morning"
+      ]
+    },
+    {
+      "text": "How do snowmen get around? By riding an icicle.",
+      "normalized": "how do snowmen get around by riding an icicle",
+      "first_used": "2026-12-06",
+      "editions": [
+        "2026-12-06-evening"
+      ]
+    },
+    {
+      "text": "What do you call an old snowman? Water.",
+      "normalized": "what do you call an old snowman water",
+      "first_used": "2026-12-07",
+      "editions": [
+        "2026-12-07-morning"
+      ]
+    },
+    {
+      "text": "What kind of motorcycle does Santa ride? A Holly Davidson.",
+      "normalized": "what kind of motorcycle does santa ride a holly davidson",
+      "first_used": "2026-12-07",
+      "editions": [
+        "2026-12-07-evening"
+      ]
+    },
+    {
+      "text": "Why did the baker go to therapy? He really kneaded it.",
+      "normalized": "why did the baker go to therapy he really kneaded it",
+      "first_used": "2026-12-08",
+      "editions": [
+        "2026-12-08-morning"
+      ]
+    },
+    {
+      "text": "Why did the chef stop making omelettes? He couldn't take any more yolks.",
+      "normalized": "why did the chef stop making omelettes he couldnt take any more yolks",
+      "first_used": "2026-12-08",
+      "editions": [
+        "2026-12-08-evening"
+      ]
+    },
+    {
+      "text": "What kind of nuts always seem to have a cold? Cashews!",
+      "normalized": "what kind of nuts always seem to have a cold cashews",
+      "first_used": "2026-12-09",
+      "editions": [
+        "2026-12-09-morning"
+      ]
+    },
+    {
+      "text": "Why did the music teacher bring a ladder to class? To reach the high notes!",
+      "normalized": "why did the music teacher bring a ladder to class to reach the high notes",
+      "first_used": "2026-12-09",
+      "editions": [
+        "2026-12-09-evening"
+      ]
+    },
+    {
+      "text": "What do you call a pig that does karate? A pork chop!",
+      "normalized": "what do you call a pig that does karate a pork chop",
+      "first_used": "2026-12-10",
+      "editions": [
+        "2026-12-10-morning"
+      ]
+    },
+    {
+      "text": "What do you call a cow with no legs? Ground beef!",
+      "normalized": "what do you call a cow with no legs ground beef",
+      "first_used": "2026-12-10",
+      "editions": [
+        "2026-12-10-evening"
+      ]
+    },
+    {
+      "text": "What do you call a cow during an earthquake? A milkshake!",
+      "normalized": "what do you call a cow during an earthquake a milkshake",
+      "first_used": "2026-12-11",
+      "editions": [
+        "2026-12-11-morning"
+      ]
+    },
+    {
+      "text": "What do you call an elf who sings? A wrapper!",
+      "normalized": "what do you call an elf who sings a wrapper",
+      "first_used": "2026-12-11",
+      "editions": [
+        "2026-12-11-evening"
+      ]
+    },
+    {
+      "text": "What do you call a cat on the beach at Christmas? Sandy Claws!",
+      "normalized": "what do you call a cat on the beach at christmas sandy claws",
+      "first_used": "2026-12-12",
+      "editions": [
+        "2026-12-12-morning"
+      ]
+    },
+    {
+      "text": "Why did the cookie cry? Because its mother had been a wafer so long!",
+      "normalized": "why did the cookie cry because its mother had been a wafer so long",
+      "first_used": "2026-12-12",
+      "editions": [
+        "2026-12-12-evening"
+      ]
+    },
+    {
+      "text": "How does the moon cut its hair? Eclipse it.",
+      "normalized": "how does the moon cut its hair eclipse it",
+      "first_used": "2026-12-13",
+      "editions": [
+        "2026-12-13-morning"
+      ]
+    },
+    {
+      "text": "Why did the mushroom get invited to every party? Because he was a fungi.",
+      "normalized": "why did the mushroom get invited to every party because he was a fungi",
+      "first_used": "2026-12-13",
+      "editions": [
+        "2026-12-13-evening"
+      ]
+    },
+    {
+      "text": "Why did the lettuce win the race? Because it was a head.",
+      "normalized": "why did the lettuce win the race because it was a head",
+      "first_used": "2026-12-14",
+      "editions": [
+        "2026-12-14-morning"
+      ]
+    },
+    {
+      "text": "What does a skeleton order at a restaurant? Spare ribs.",
+      "normalized": "what does a skeleton order at a restaurant spare ribs",
+      "first_used": "2026-12-14",
+      "editions": [
+        "2026-12-14-evening"
+      ]
+    },
+    {
+      "text": "What kind of nut has no shell? A doughnut.",
+      "normalized": "what kind of nut has no shell a doughnut",
+      "first_used": "2026-12-15",
+      "editions": [
+        "2026-12-15-morning"
+      ]
+    },
+    {
+      "text": "Why did the tomato blush? It saw the salad dressing.",
+      "normalized": "why did the tomato blush it saw the salad dressing",
+      "first_used": "2026-12-15",
+      "editions": [
+        "2026-12-15-evening"
+      ]
+    },
+    {
+      "text": "Why are skeletons always so calm? Nothing gets under their skin.",
+      "normalized": "why are skeletons always so calm nothing gets under their skin",
+      "first_used": "2026-12-16",
+      "editions": [
+        "2026-12-16-morning"
+      ]
+    },
+    {
+      "text": "What’s a polar bear’s favourite cereal? Ice Krispies.",
+      "normalized": "whats a polar bears favourite cereal ice krispies",
+      "first_used": "2026-12-16",
+      "editions": [
+        "2026-12-16-evening"
+      ]
+    },
+    {
+      "text": "What do you call Santa when he runs out of money? Saint Nickel-less.",
+      "normalized": "what do you call santa when he runs out of money saint nickel less",
+      "first_used": "2026-12-17",
+      "editions": [
+        "2026-12-17-morning"
+      ]
+    },
+    {
+      "text": "Why are Christmas trees so bad at knitting? Because they always drop their needles.",
+      "normalized": "why are christmas trees so bad at knitting because they always drop their needles",
+      "first_used": "2026-12-17",
+      "editions": [
+        "2026-12-17-evening"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "text": "And you can always, always give something, even if it is only kindness!",
+      "attribution": "Anne Frank, essay “Give!” (26 March 1944)",
+      "normalized": "you can always always give something even if it is only kindness",
+      "first_used": "2026-10-06",
+      "editions": [
+        "2026-10-06-evening"
+      ],
+      "variants": [
+        "You can always, always give something, even if it is only kindness!"
+      ]
+    },
+    {
+      "text": "Be happy now, without reason — or you never will be at all.",
+      "attribution": "Dan Millman",
+      "normalized": "be happy now without reason or you never will be at all",
+      "first_used": "2026-10-06",
+      "editions": [
+        "2026-10-06-evening"
+      ]
+    },
+    {
+      "text": "The only way to do great work is to love what you do.",
+      "attribution": "Steve Jobs, Stanford commencement address (12 June 2005)",
+      "normalized": "the only way to do great work is to love what you do",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-morning"
+      ]
+    },
+    {
+      "text": "Well done is better than well said.",
+      "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1737)",
+      "normalized": "well done is better than well said",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-noon"
+      ]
+    },
+    {
+      "text": "Let us never negotiate out of fear. But let us never fear to negotiate.",
+      "attribution": "John F. Kennedy, Inaugural address (Jan. 20, 1961)",
+      "normalized": "let us never negotiate out of fear but let us never fear to negotiate",
+      "first_used": "2026-10-07",
+      "editions": [
+        "2026-10-07-evening"
+      ]
+    },
+    {
+      "text": "There was no second chance. We knew that.",
+      "attribution": "Margaret Hamilton, on writing Apollo’s flight software, MIT News (2009)",
+      "normalized": "there was no second chance we knew that",
+      "first_used": "2026-10-08",
+      "editions": [
+        "2026-10-08-morning"
+      ]
+    },
+    {
+      "text": "Injustice anywhere is a threat to justice everywhere.",
+      "attribution": "Martin Luther King Jr., Letter from Birmingham Jail (1963)",
+      "normalized": "injustice anywhere is a threat to justice everywhere",
+      "first_used": "2026-10-09",
+      "editions": [
+        "2026-10-09-morning"
+      ]
+    },
+    {
+      "text": "Gratitude is not only the greatest of virtues, but the parent of all the others.",
+      "attribution": "Cicero, Pro Plancio (54 BC)",
+      "normalized": "gratitude is not only the greatest of virtues but the parent of all the others",
+      "first_used": "2026-10-09",
+      "editions": [
+        "2026-10-09-evening"
+      ]
+    },
+    {
+      "text": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+      "attribution": "James Baldwin, “As Much Truth As One Can Bear,” The New York Times Book Review (1962)",
+      "normalized": "not everything that is faced can be changed but nothing can be changed until it is faced",
+      "first_used": "2026-10-10",
+      "editions": [
+        "2026-10-10-morning"
+      ]
+    },
+    {
+      "text": "As we express our gratitude, we must never forget that the highest appreciation is not to utter words, but to live by them.",
+      "attribution": "John F. Kennedy, Thanksgiving Day Proclamation (1963)",
+      "normalized": "as we express our gratitude we must never forget that the highest appreciation is not to utter words but to live by them",
+      "first_used": "2026-10-10",
+      "editions": [
+        "2026-10-10-evening"
+      ]
+    },
+    {
+      "text": "Waste no more time arguing what a good man should be. Be one.",
+      "attribution": "Marcus Aurelius, Meditations, Book 10, §16 (tr. Maxwell Staniforth, 1964)",
+      "normalized": "waste no more time arguing what a good man should be be one",
+      "first_used": "2026-10-11",
+      "editions": [
+        "2026-10-11-morning"
+      ]
+    },
+    {
+      "text": "The world will little note, nor long remember what we say here, but it can never forget what they did here.",
+      "attribution": "Abraham Lincoln, Gettysburg Address (Nov. 19, 1863; Bliss copy)",
+      "normalized": "the world will little note nor long remember what we say here but it can never forget what they did here",
+      "first_used": "2026-10-11",
+      "editions": [
+        "2026-10-11-evening"
+      ]
+    },
+    {
+      "text": "I would maintain that thanks are the highest form of thought; and that gratitude is happiness doubled by wonder.",
+      "attribution": "G. K. Chesterton, A Short History of England (1917), ch. VI",
+      "normalized": "i would maintain that thanks are the highest form of thought and that gratitude is happiness doubled by wonder",
+      "first_used": "2026-10-12",
+      "editions": [
+        "2026-10-12-morning"
+      ]
+    },
+    {
+      "text": "He says the best way out is always through.",
+      "attribution": "Robert Frost, “A Servant to Servants,” North of Boston (1914)",
+      "normalized": "he says the best way out is always through",
+      "first_used": "2026-10-12",
+      "editions": [
+        "2026-10-12-evening"
+      ]
+    },
+    {
+      "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+      "attribution": "Mark Twain, “Pudd’nhead Wilson’s New Calendar,” Following the Equator (1897)",
+      "normalized": "courage is resistance to fear mastery of fear not absence of fear",
+      "first_used": "2026-10-13",
+      "editions": [
+        "2026-10-13-morning"
+      ]
+    },
+    {
+      "text": "Without courage, we cannot practice any other virtue with consistency.",
+      "attribution": "Maya Angelou, interview with USA Today (March 5, 1988)",
+      "normalized": "without courage we cannot practice any other virtue with consistency",
+      "first_used": "2026-10-13",
+      "editions": [
+        "2026-10-13-evening"
+      ]
+    },
+    {
+      "text": "You must do the thing you think you cannot do.",
+      "attribution": "Eleanor Roosevelt, You Learn by Living (1960), ch. 2",
+      "normalized": "you must do the thing you think you cannot do",
+      "first_used": "2026-10-14",
+      "editions": [
+        "2026-10-14-morning"
+      ]
+    },
+    {
+      "text": "…if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+      "attribution": "Henry David Thoreau, Walden (1854), “Conclusion”",
+      "normalized": "if one advances confidently in the direction of his dreams and endeavors to live the life which he has imagined he will meet with a success unexpected in common hours",
+      "first_used": "2026-10-14",
+      "editions": [
+        "2026-10-14-evening"
+      ]
+    },
+    {
+      "text": "I am not afraid of storms, for I am learning how to sail my ship.",
+      "attribution": "Louisa May Alcott, Little Women (1868)",
+      "normalized": "i am not afraid of storms for i am learning how to sail my ship",
+      "first_used": "2026-10-15",
+      "editions": [
+        "2026-10-15-morning"
+      ]
+    },
+    {
+      "text": "This above all: to thine own self be true, / And it must follow, as the night the day, / Thou canst not then be false to any man.",
+      "attribution": "William Shakespeare, Hamlet, Act 1, Scene 3 (Polonius); text per Folger Shakespeare Library",
+      "normalized": "this above all to thine own self be true and it must follow as the night the day thou canst not then be false to any man",
+      "variants": [
+        "to thine own self be true"
+      ],
+      "first_used": "2026-10-15",
+      "editions": [
+        "2026-10-15-evening"
+      ]
+    },
+    {
+      "text": "I’m so glad I live in a world where there are Octobers.",
+      "attribution": "L. M. Montgomery, Anne of Green Gables (1908), ch. 16 (Anne Shirley); text per Project Gutenberg",
+      "normalized": "im so glad i live in a world where there are octobers",
+      "first_used": "2026-10-16",
+      "editions": [
+        "2026-10-16-morning"
+      ]
+    },
+    {
+      "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness…",
+      "attribution": "Charles Dickens, A Tale of Two Cities (1859), Book 1, Chapter 1; text per Project Gutenberg",
+      "normalized": "it was the best of times it was the worst of times it was the age of wisdom it was the age of foolishness",
+      "variants": [
+        "It was the best of times, it was the worst of times"
+      ],
+      "first_used": "2026-10-16",
+      "editions": [
+        "2026-10-16-evening"
+      ]
+    },
+    {
+      "text": "All that is gold does not glitter, / Not all those who wander are lost.",
+      "attribution": "J. R. R. Tolkien, The Fellowship of the Ring (1954), Book I, Chapter 10, “Strider” (Gandalf’s letter); verified via Tolkien Gateway and SparkNotes",
+      "normalized": "all that is gold does not glitter not all those who wander are lost",
+      "variants": [
+        "not all those who wander are lost",
+        "all that is gold does not glitter"
+      ],
+      "first_used": "2026-10-17",
+      "editions": [
+        "2026-10-17-morning"
+      ]
+    },
+    {
+      "text": "“Hope” is the thing with feathers - / That perches in the soul -",
+      "attribution": "Emily Dickinson, poem 314 (Franklin, The Poems of Emily Dickinson: Reading Edition, 1999); text per Poetry Foundation",
+      "normalized": "hope is the thing with feathers that perches in the soul",
+      "first_used": "2026-10-17",
+      "editions": [
+        "2026-10-17-evening"
+      ]
+    },
+    {
+      "text": "“Marilla, isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?”",
+      "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter 21, “A New Departure in Flavorings” (Anne Shirley); text verified against the Project Gutenberg edition",
+      "normalized": "marilla isnt it nice to think that tomorrow is a new day with no mistakes in it yet",
+      "first_used": "2026-10-18",
+      "editions": [
+        "2026-10-18-morning"
+      ]
+    },
+    {
+      "text": "“All we have to decide is what to do with the time that is given us.”",
+      "attribution": "J. R. R. Tolkien, The Fellowship of the Ring (1954), Book One, Chapter 2, “The Shadow of the Past” (Gandalf to Frodo)",
+      "normalized": "all we have to decide is what to do with the time that is given us",
+      "first_used": "2026-10-18",
+      "editions": [
+        "2026-10-18-evening"
+      ]
+    },
+    {
+      "text": "“Do what you can, with what you’ve got, where you are.”",
+      "attribution": "Squire Bill Widener of Widener’s Valley, Virginia, as quoted by Theodore Roosevelt in An Autobiography (1913), Chapter IX, “Outdoors and Indoors”",
+      "normalized": "do what you can with what youve got where you are",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-morning"
+      ]
+    },
+    {
+      "text": "“No man is an island, entire of itself; every man is a piece of the continent, a part of the main.”",
+      "attribution": "John Donne, Devotions upon Emergent Occasions (1624), Meditation XVII",
+      "normalized": "no man is an island entire of itself every man is a piece of the continent a part of the main",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-evening"
+      ]
+    },
+    {
+      "text": "“Hold fast to dreams / For if dreams die / Life is a broken-winged bird / That cannot fly.”",
+      "attribution": "Langston Hughes, “Dreams” (1923)",
+      "normalized": "hold fast to dreams for if dreams die life is a broken winged bird that cannot fly",
+      "first_used": "2026-10-19",
+      "editions": [
+        "2026-10-19-late"
+      ]
+    },
+    {
+      "text": "“All the world’s a stage, / And all the men and women merely players.”",
+      "attribution": "William Shakespeare, As You Like It, Act 2, Scene 7 (Jaques); text per Folger Shakespeare Library",
+      "normalized": "all the world s a stage and all the men and women merely players",
+      "first_used": "2026-10-20",
+      "editions": [
+        "2026-10-20-morning"
+      ]
+    },
+    {
+      "text": "“It does not do to dwell on dreams and forget to live.”",
+      "attribution": "J.K. Rowling, Harry Potter and the Philosopher’s Stone (Bloomsbury, 1997), chapter 12 “The Mirror of Erised” (Albus Dumbledore)",
+      "normalized": "it does not do to dwell on dreams and forget to live",
+      "first_used": "2026-10-20",
+      "editions": [
+        "2026-10-20-evening"
+      ]
+    },
+    {
+      "text": "“The only thing we have to fear is fear itself.”",
+      "attribution": "Franklin D. Roosevelt, First Inaugural Address (Washington, D.C., March 4, 1933)",
+      "normalized": "the only thing we have to fear is fear itself",
+      "first_used": "2026-10-21",
+      "editions": [
+        "2026-10-21-morning"
+      ]
+    },
+    {
+      "text": "“The woods are lovely, dark and deep, But I have promises to keep, And miles to go before I sleep.”",
+      "attribution": "Robert Frost, “Stopping by Woods on a Snowy Evening,” New Hampshire (1923)",
+      "normalized": "the woods are lovely dark and deep but i have promises to keep and miles to go before i sleep",
+      "first_used": "2026-10-21",
+      "editions": [
+        "2026-10-21-evening"
+      ]
+    },
+    {
+      "text": "“There is no charm equal to tenderness of heart.”",
+      "attribution": "Jane Austen, Emma (1815)",
+      "normalized": "there is no charm equal to tenderness of heart",
+      "first_used": "2026-10-22",
+      "editions": [
+        "2026-10-22-morning"
+      ]
+    },
+    {
+      "text": "“I am no bird; and no net ensnares me: I am a free human being with an independent will.”",
+      "attribution": "Charlotte Brontë, Jane Eyre (1847), Chapter 23",
+      "normalized": "i am no bird and no net ensnares me i am a free human being with an independent will",
+      "first_used": "2026-10-22",
+      "editions": [
+        "2026-10-22-evening"
+      ]
+    },
+    {
+      "text": "“Our life is frittered away by detail.… Simplicity, simplicity, simplicity!”",
+      "attribution": "Henry David Thoreau, Walden (1854), ch. 2, “Where I Lived, and What I Lived For”; text verified against the Project Gutenberg edition",
+      "normalized": "our life is frittered away by detail simplicity simplicity simplicity",
+      "first_used": "2026-10-23",
+      "editions": [
+        "2026-10-23-morning"
+      ]
+    },
+    {
+      "text": "It is only with the heart that one can see rightly; what is essential is invisible to the eye.",
+      "attribution": "Antoine de Saint-Exupéry, The Little Prince (1943), ch. XXI, tr. Katherine Woods",
+      "normalized": "it is only with the heart that one can see rightly what is essential is invisible to the eye",
+      "first_used": "2026-10-23",
+      "editions": [
+        "2026-10-23-evening"
+      ]
+    },
+    {
+      "text": "We shall not cease from exploration / And the end of all our exploring / Will be to arrive where we started / And know the place for the first time.",
+      "attribution": "T. S. Eliot, “Little Gidding,” Four Quartets (1942)",
+      "normalized": "we shall not cease from exploration  and the end of all our exploring  will be to arrive where we started  and know the place for the first time",
+      "first_used": "2026-10-24",
+      "editions": [
+        "2026-10-24-morning"
+      ]
+    },
+    {
+      "text": "“Trust thyself: every heart vibrates to that iron string.”",
+      "attribution": "Ralph Waldo Emerson, “Self-Reliance,” Essays: First Series (1841); text verified against the Project Gutenberg edition",
+      "normalized": "trust thyself every heart vibrates to that iron string",
+      "first_used": "2026-10-24",
+      "editions": [
+        "2026-10-24-evening"
+      ]
+    },
+    {
+      "text": "“The only way to make sense out of change is to plunge into it, move with it, and join the dance.”",
+      "attribution": "Alan Watts, The Wisdom of Insecurity (1951), ch. 3 “The Great Stream”; verified via WIST Quotations",
+      "normalized": "the only way to make sense out of change is to plunge into it move with it and join the dance",
+      "first_used": "2026-10-25",
+      "editions": [
+        "2026-10-25-morning"
+      ]
+    },
+    {
+      "text": "Delicious autumn! My very soul is wedded to it, and if I were a bird I would fly about the earth seeking the successive autumns.",
+      "attribution": "George Eliot, letter to Maria Lewis, Oct. 1, 1841",
+      "normalized": "delicious autumn my very soul is wedded to it and if i were a bird i would fly about the earth seeking the successive autumns",
+      "first_used": "2026-10-25",
+      "editions": [
+        "2026-10-25-evening"
+      ]
+    },
+    {
+      "text": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
+      "attribution": "Samuel Beckett, Worstward Ho (1983)",
+      "normalized": "ever tried ever failed no matter try again fail again fail better",
+      "first_used": "2026-10-26",
+      "editions": [
+        "2026-10-26-morning"
+      ]
+    },
+    {
+      "text": "“Nothing in life is to be feared, it is only to be understood.”",
+      "attribution": "Marie Curie",
+      "normalized": "nothing in life is to be feared it is only to be understood",
+      "first_used": "2026-10-26",
+      "editions": [
+        "2026-10-26-evening"
+      ]
+    },
+    {
+      "text": "“Tell me, what is it you plan to do with your one wild and precious life?”",
+      "attribution": "Mary Oliver, “The Summer Day”",
+      "normalized": "tell me what is it you plan to do with your one wild and precious life",
+      "first_used": "2026-10-27",
+      "editions": [
+        "2026-10-27-morning"
+      ]
+    },
+    {
+      "text": "“I took a deep breath and listened to the old brag of my heart. I am, I am, I am.”",
+      "attribution": "Sylvia Plath, The Bell Jar (1963), Chapter 20",
+      "normalized": "i took a deep breath and listened to the old brag of my heart i am i am i am",
+      "first_used": "2026-10-27",
+      "editions": [
+        "2026-10-27-evening"
+      ]
+    },
+    {
+      "text": "“Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.”",
+      "attribution": "Rachel Carson, The Sense of Wonder (1965); first published as “Help Your Child to Wonder,” Woman’s Home Companion (1956)",
+      "normalized": "those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts",
+      "first_used": "2026-10-28",
+      "editions": [
+        "2026-10-28-morning"
+      ]
+    },
+    {
+      "text": "“We know what we are, but know not what we may be.”",
+      "attribution": "William Shakespeare, Hamlet, Act 4, Scene 5 (Ophelia)",
+      "normalized": "we know what we are but know not what we may be",
+      "first_used": "2026-10-28",
+      "editions": [
+        "2026-10-28-evening"
+      ]
+    },
+    {
+      "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+      "attribution": "Helen Keller, Optimism: An Essay (1903); text verified via Wikisource and the American Foundation for the Blind",
+      "normalized": "optimism is the faith that leads to achievement nothing can be done without hope",
+      "first_used": "2026-10-29",
+      "editions": [
+        "2026-10-29-morning"
+      ]
+    },
+    {
+      "text": "Lost time is never found again.",
+      "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1748)",
+      "normalized": "lost time is never found again",
+      "first_used": "2026-10-29",
+      "editions": [
+        "2026-10-29-evening"
+      ]
+    },
+    {
+      "text": "“It is not length of life, but depth of life.”",
+      "attribution": "Ralph Waldo Emerson, “Immortality,” Letters and Social Aims",
+      "normalized": "it is not length of life but depth of life",
+      "first_used": "2026-10-30",
+      "editions": [
+        "2026-10-30-morning"
+      ]
+    },
+    {
+      "text": "“Things do not change; we change.”",
+      "attribution": "Henry David Thoreau, Walden, “Conclusion”",
+      "normalized": "things do not change we change",
+      "first_used": "2026-10-30",
+      "editions": [
+        "2026-10-30-evening"
+      ]
+    },
+    {
+      "text": "“Double, double toil and trouble; / Fire burn and cauldron bubble.”",
+      "attribution": "William Shakespeare, Macbeth, Act 4, Scene 1",
+      "normalized": "double double toil and trouble fire burn and cauldron bubble",
+      "first_used": "2026-10-31",
+      "editions": [
+        "2026-10-31-morning"
+      ]
+    },
+    {
+      "text": "“There is nothing in the world so irresistibly contagious as laughter and good-humour.”",
+      "attribution": "Charles Dickens, A Christmas Carol, Stave Three",
+      "normalized": "there is nothing in the world so irresistibly contagious as laughter and good humour",
+      "first_used": "2026-10-31",
+      "editions": [
+        "2026-10-31-evening"
+      ]
+    },
+    {
+      "text": "“As if you could kill time without injuring eternity.”",
+      "attribution": "Henry David Thoreau, Walden (1854), “Economy”",
+      "normalized": "as if you could kill time without injuring eternity",
+      "first_used": "2026-11-01",
+      "editions": [
+        "2026-11-01-morning"
+      ]
+    },
+    {
+      "text": "“A thing of beauty is a joy for ever.”",
+      "attribution": "John Keats, Endymion (1818), Book I, line 1",
+      "normalized": "a thing of beauty is a joy for ever",
+      "first_used": "2026-11-01",
+      "editions": [
+        "2026-11-01-evening"
+      ]
+    },
+    {
+      "text": "“Why, sometimes I’ve believed as many as six impossible things before breakfast.”",
+      "attribution": "Lewis Carroll, Through the Looking-Glass (1871), Chapter 5 (the White Queen); text verified against the Project Gutenberg edition",
+      "normalized": "why sometimes ive believed as many as six impossible things before breakfast",
+      "first_used": "2026-11-02",
+      "editions": [
+        "2026-11-02-morning"
+      ]
+    },
+    {
+      "text": "One half of the world cannot understand the pleasures of the other.",
+      "attribution": "Jane Austen, Emma (1815), Vol. I, Ch. 9",
+      "normalized": "one half of the world cannot understand the pleasures of the other",
+      "first_used": "2026-11-02",
+      "editions": [
+        "2026-11-02-evening"
+      ]
+    },
+    {
+      "text": "I dwell in Possibility – / A fairer House than Prose –",
+      "attribution": "Emily Dickinson, “I dwell in Possibility” (c. 1862)",
+      "normalized": "i dwell in possibility a fairer house than prose",
+      "first_used": "2026-11-03",
+      "editions": [
+        "2026-11-03-morning"
+      ]
+    },
+    {
+      "text": "To you from failing hands we throw / The torch; be yours to hold it high.",
+      "attribution": "John McCrae, “In Flanders Fields” (1915)",
+      "normalized": "to you from failing hands we throw the torch be yours to hold it high",
+      "first_used": "2026-11-03",
+      "editions": [
+        "2026-11-03-evening"
+      ]
+    },
+    {
+      "text": "Whatever our souls are made of, his and mine are the same.",
+      "attribution": "Emily Brontë, Wuthering Heights (1847), Chapter 9",
+      "normalized": "whatever our souls are made of his and mine are the same",
+      "first_used": "2026-11-04",
+      "editions": [
+        "2026-11-04-morning"
+      ]
+    },
+    {
+      "text": "There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises with every attempt to intimidate me.",
+      "attribution": "Jane Austen, Pride and Prejudice (1813), Elizabeth Bennet, Chapter 31",
+      "normalized": "there is a stubbornness about me that never can bear to be frightened at the will of others my courage always rises with every attempt to intimidate me",
+      "first_used": "2026-11-04",
+      "editions": [
+        "2026-11-04-evening"
+      ]
+    },
+    {
+      "text": "Do I dare disturb the universe?",
+      "attribution": "T. S. Eliot, The Love Song of J. Alfred Prufrock (1915)",
+      "normalized": "do i dare disturb the universe",
+      "first_used": "2026-11-05",
+      "editions": [
+        "2026-11-05-morning"
+      ]
+    },
+    {
+      "text": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "attribution": "Stephen King, Rita Hayworth and Shawshank Redemption, in Different Seasons (1982)",
+      "normalized": "hope is a good thing maybe the best of things and no good thing ever dies",
+      "first_used": "2026-11-05",
+      "editions": [
+        "2026-11-05-evening"
+      ]
+    },
+    {
+      "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "attribution": "Will Durant, The Story of Philosophy (1926), summarizing Aristotle",
+      "normalized": "we are what we repeatedly do excellence then is not an act but a habit",
+      "first_used": "2026-11-06",
+      "editions": [
+        "2026-11-06-morning"
+      ]
+    },
+    {
+      "text": "“Try to be a rainbow in someone else’s cloud.”",
+      "attribution": "Maya Angelou, Letter to My Daughter (2008)",
+      "normalized": "try to be a rainbow in someone else s cloud",
+      "first_used": "2026-11-06",
+      "editions": [
+        "2026-11-06-evening"
+      ]
+    },
+    {
+      "text": "Act as if what you do makes a difference. It does.",
+      "attribution": "William James",
+      "normalized": "act as if what you do makes a difference it does",
+      "first_used": "2026-11-07",
+      "editions": [
+        "2026-11-07-morning"
+      ]
+    },
+    {
+      "text": "“Ask not what your country can do for you — ask what you can do for your country.”",
+      "attribution": "John F. Kennedy, Inaugural address (Jan. 20, 1961); text per JFK Presidential Library",
+      "normalized": "ask not what your country can do for you ask what you can do for your country",
+      "first_used": "2026-11-07",
+      "editions": [
+        "2026-11-07-evening"
+      ]
+    },
+    {
+      "text": "“Two roads diverged in a wood, and I— / I took the one less traveled by, / And that has made all the difference.”",
+      "attribution": "Robert Frost, “The Road Not Taken,” Mountain Interval (1916); text per Poetry Foundation",
+      "normalized": "two roads diverged in a wood and i i took the one less traveled by and that has made all the difference",
+      "first_used": "2026-11-09",
+      "editions": [
+        "2026-11-09-morning"
+      ]
+    },
+    {
+      "text": "“They shall grow not old, as we that are left grow old: / Age shall not weary them, nor the years condemn.”",
+      "attribution": "Laurence Binyon, “For the Fallen” (first published in The Times, Sept. 21, 1914)",
+      "normalized": "they shall grow not old as we that are left grow old age shall not weary them nor the years condemn",
+      "first_used": "2026-11-09",
+      "editions": [
+        "2026-11-09-evening"
+      ]
+    },
+    {
+      "text": "“To strive, to seek, to find, and not to yield.”",
+      "attribution": "Alfred, Lord Tennyson, “Ulysses” (1842), final line",
+      "normalized": "to strive to seek to find and not to yield",
+      "first_used": "2026-11-10",
+      "editions": [
+        "2026-11-10-morning"
+      ]
+    },
+    {
+      "text": "My subject is War, and the pity of War. The Poetry is in the pity.",
+      "attribution": "Wilfred Owen, draft preface to Poems (written 1918, published 1920)",
+      "normalized": "my subject is war and the pity of war the poetry is in the pity",
+      "first_used": "2026-11-10",
+      "editions": [
+        "2026-11-10-evening"
+      ]
+    },
+    {
+      "text": "May we never see another War! for in my Opinion there never was a good War, or a bad Peace.",
+      "attribution": "Benjamin Franklin, letter to Josiah Quincy Sr., Passy, France, Sept. 11, 1783",
+      "normalized": "may we never see another war for in my opinion there never was a good war or a bad peace",
+      "first_used": "2026-11-11",
+      "editions": [
+        "2026-11-11-morning"
+      ]
+    },
+    {
+      "text": "I hate war as only a soldier who has lived it can, only as one who has seen its brutality, its futility, its stupidity.",
+      "attribution": "Dwight D. Eisenhower, speech to the Canadian Club, Ottawa, Jan. 10, 1946",
+      "normalized": "i hate war as only a soldier who has lived it can only as one who has seen its brutality its futility its stupidity",
+      "first_used": "2026-11-11",
+      "editions": [
+        "2026-11-11-evening"
+      ]
+    },
+    {
+      "text": "The best way to predict the future is to invent it.",
+      "attribution": "Alan Kay, Xerox PARC planning meeting, 1971",
+      "normalized": "the best way to predict the future is to invent it",
+      "first_used": "2026-11-12",
+      "editions": [
+        "2026-11-12-morning"
+      ]
+    },
+    {
+      "text": "Simplicity is prerequisite for reliability.",
+      "attribution": "Edsger W. Dijkstra, How do we tell truths that might hurt? (EWD 498), 1975",
+      "normalized": "simplicity is prerequisite for reliability",
+      "first_used": "2026-11-12",
+      "editions": [
+        "2026-11-12-evening"
+      ]
+    },
+    {
+      "text": "How far that little candle throws his beams! So shines a good deed in a naughty world.",
+      "attribution": "William Shakespeare, The Merchant of Venice, Act 5, Scene 1 (Portia)",
+      "normalized": "how far that little candle throws his beams so shines a good deed in a naughty world",
+      "first_used": "2026-11-13",
+      "editions": [
+        "2026-11-13-morning"
+      ]
+    },
+    {
+      "text": "The mountains are calling & I must go.",
+      "attribution": "John Muir, letter to his sister Sarah Muir Galloway, Sept. 3, 1873",
+      "normalized": "the mountains are calling i must go",
+      "first_used": "2026-11-13",
+      "editions": [
+        "2026-11-13-evening"
+      ]
+    },
+    {
+      "text": "The only way to have a friend is to be one.",
+      "attribution": "Ralph Waldo Emerson, \"Friendship,\" Essays: First Series (1841)",
+      "normalized": "the only way to have a friend is to be one",
+      "first_used": "2026-11-14",
+      "editions": [
+        "2026-11-14-morning"
+      ]
+    },
+    {
+      "text": "The universe is full of magical things patiently waiting for our wits to grow sharper.",
+      "attribution": "Eden Phillpotts, A Shadow Passes (1918)",
+      "normalized": "the universe is full of magical things patiently waiting for our wits to grow sharper",
+      "variants": [
+        "The world is full of magic things, patiently waiting for our senses to grow sharper."
+      ],
+      "first_used": "2026-11-14",
+      "editions": [
+        "2026-11-14-evening"
+      ]
+    },
+    {
+      "text": "Some are born great, some achieve greatness, and some have greatness thrust upon ’em.",
+      "attribution": "William Shakespeare, Twelfth Night, Act 2, Scene 5 (Malvolio, reading Maria’s letter); text verified against the Project Gutenberg edition",
+      "normalized": "some are born great some achieve greatness and some have greatness thrust upon em",
+      "first_used": "2026-11-15",
+      "editions": [
+        "2026-11-15-morning"
+      ]
+    },
+    {
+      "text": "Hitch your wagon to a star.",
+      "attribution": "Ralph Waldo Emerson, “Civilization,” Society and Solitude (1870)",
+      "normalized": "hitch your wagon to a star",
+      "first_used": "2026-11-15",
+      "editions": [
+        "2026-11-15-evening"
+      ]
+    },
+    {
+      "text": "I wandered lonely as a cloud / That floats on high o’er vales and hills",
+      "attribution": "William Wordsworth, “I Wandered Lonely as a Cloud,” Poems, in Two Volumes (1807)",
+      "normalized": "i wandered lonely as a cloud that floats on high o er vales and hills",
+      "first_used": "2026-11-16",
+      "editions": [
+        "2026-11-16-morning"
+      ]
+    },
+    {
+      "text": "What’s past is prologue.",
+      "attribution": "William Shakespeare, The Tempest, Act 2, Scene 1 (Antonio)",
+      "normalized": "what s past is prologue",
+      "first_used": "2026-11-16",
+      "editions": [
+        "2026-11-16-evening"
+      ]
+    },
+    {
+      "text": "The robbed that smiles steals something from the thief.",
+      "attribution": "William Shakespeare, Othello, Act 1, Scene 3 (the Duke of Venice); text per the Folger Shakespeare Library",
+      "normalized": "the robbed that smiles steals something from the thief",
+      "first_used": "2026-11-17",
+      "editions": [
+        "2026-11-17-morning"
+      ]
+    },
+    {
+      "text": "Our doubts are traitors / And makes us lose the good we oft might win / By fearing to attempt.",
+      "attribution": "William Shakespeare, Measure for Measure, Act 1, Scene 4 (Lucio); text per the Folger Shakespeare Library",
+      "normalized": "our doubts are traitors and makes us lose the good we oft might win by fearing to attempt",
+      "first_used": "2026-11-17",
+      "editions": [
+        "2026-11-17-evening"
+      ]
+    },
+    {
+      "text": "“It’s no use going back to yesterday, because I was a different person then.”",
+      "attribution": "Lewis Carroll, Alice’s Adventures in Wonderland (1865), Chapter 10, “The Lobster Quadrille” (Alice); text per Project Gutenberg",
+      "normalized": "its no use going back to yesterday because i was a different person then",
+      "first_used": "2026-11-18",
+      "editions": [
+        "2026-11-18-morning"
+      ]
+    },
+    {
+      "text": "Heaven is under our feet as well as over our heads.",
+      "attribution": "Henry David Thoreau, Walden (1854), “The Pond in Winter”; text verified against Digital Thoreau’s Walden: A Fluid Text (SUNY Geneseo)",
+      "normalized": "heaven is under our feet as well as over our heads",
+      "first_used": "2026-11-18",
+      "editions": [
+        "2026-11-18-evening"
+      ]
+    },
+    {
+      "text": "I declare after all there is no enjoyment like reading! How much sooner one tires of anything than of a book!",
+      "attribution": "Jane Austen, Pride and Prejudice (1813), Chapter 11 (Caroline Bingley); text verified against Standard Ebooks",
+      "normalized": "i declare after all there is no enjoyment like reading how much sooner one tires of anything than of a book",
+      "first_used": "2026-11-19",
+      "editions": [
+        "2026-11-19-morning"
+      ]
+    },
+    {
+      "text": "The miserable have no other medicine / But only hope.",
+      "attribution": "William Shakespeare, Measure for Measure, Act 3, Scene 1 (Claudio); text verified against the Folger Shakespeare",
+      "normalized": "the miserable have no other medicine but only hope",
+      "first_used": "2026-11-19",
+      "editions": [
+        "2026-11-19-evening"
+      ]
+    },
+    {
+      "text": "I will honour Christmas in my heart, and try to keep it all the year.",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Four (Scrooge); text verified against Standard Ebooks",
+      "normalized": "i will honour christmas in my heart and try to keep it all the year",
+      "first_used": "2026-11-20",
+      "editions": [
+        "2026-11-20-morning"
+      ]
+    },
+    {
+      "text": "There is nothing like staying at home for real comfort.",
+      "attribution": "Jane Austen, Emma (1815), Vol. II, Ch. 14 (Mrs. Elton); text verified against Standard Ebooks",
+      "normalized": "there is nothing like staying at home for real comfort",
+      "first_used": "2026-11-20",
+      "editions": [
+        "2026-11-20-evening"
+      ]
+    },
+    {
+      "text": "If I have seen further it is by standing on the shoulders of Giants.",
+      "attribution": "Isaac Newton, letter to Robert Hooke, 5 February 1675/76 (original held by the Historical Society of Pennsylvania); verified against the HSP digital library record and the Linda Hall Library",
+      "normalized": "if i have seen further it is by standing on the shoulders of giants",
+      "first_used": "2026-11-21",
+      "editions": [
+        "2026-11-21-morning"
+      ]
+    },
+    {
+      "text": "Do. Or do not. There is no try.",
+      "attribution": "Yoda, Star Wars: The Empire Strikes Back (1980), screenplay by Leigh Brackett and Lawrence Kasdan",
+      "normalized": "do or do not there is no try",
+      "first_used": "2026-11-21",
+      "editions": [
+        "2026-11-21-evening"
+      ]
+    },
+    {
+      "text": "Believe me, my young friend, there is nothing—absolute nothing—half so much worth doing as simply messing about in boats.",
+      "attribution": "the Water Rat, in Kenneth Grahame, The Wind in the Willows (1908), Chapter I, “The River Bank”; text per Project Gutenberg eBook #289",
+      "normalized": "believe me my young friend there is nothing absolute nothing half so much worth doing as simply messing about in boats",
+      "first_used": "2026-11-22",
+      "editions": [
+        "2026-11-22-morning"
+      ]
+    },
+    {
+      "text": "For my part, I travel not to go anywhere, but to go. I travel for travel’s sake. The great affair is to move.",
+      "attribution": "Robert Louis Stevenson, Travels with a Donkey in the Cévennes (1879), “Cheylard and Luc”; text per Wikisource",
+      "normalized": "for my part i travel not to go anywhere but to go i travel for travels sake the great affair is to move",
+      "first_used": "2026-11-22",
+      "editions": [
+        "2026-11-22-evening"
+      ]
+    },
+    {
+      "text": "Men at some time are masters of their fates. / The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings.",
+      "attribution": "Cassius, in William Shakespeare, Julius Caesar (1599), Act 1, Scene 2; text per Folger Shakespeare Library",
+      "normalized": "men at some time are masters of their fates the fault dear brutus is not in our stars but in ourselves that we are underlings",
+      "first_used": "2026-11-23",
+      "editions": [
+        "2026-11-23-morning"
+      ]
+    },
+    {
+      "text": "Hold every hour in your grasp. Lay hold of to-day’s task, and you will not need to depend so much upon to-morrow’s. While we are postponing, life speeds by.",
+      "attribution": "Seneca, Moral Letters to Lucilius, Letter 1, “On Saving Time,” trans. Richard M. Gummere (1917); text per Wikisource",
+      "normalized": "hold every hour in your grasp lay hold of to days task and you will not need to depend so much upon to morrows while we are postponing life speeds by",
+      "first_used": "2026-11-23",
+      "editions": [
+        "2026-11-23-evening"
+      ]
+    },
+    {
+      "text": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+      "attribution": "Henry David Thoreau, Walden (1854), “Conclusion”; text verified via Digital Thoreau and Wikisource",
+      "normalized": "if you have built castles in the air your work need not be lost that is where they should be now put the foundations under them",
+      "first_used": "2026-11-24",
+      "editions": [
+        "2026-11-24-morning"
+      ]
+    },
+    {
+      "text": "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug.",
+      "attribution": "Louisa May Alcott, Little Women (1868), Chapter 1, “Playing Pilgrims” (Jo March); opening line, text checked against the Project Gutenberg edition listing and the American Battlefield Trust primary-source transcription",
+      "normalized": "christmas wont be christmas without any presents grumbled jo lying on the rug",
+      "first_used": "2026-11-24",
+      "editions": [
+        "2026-11-24-evening"
+      ]
+    },
+    {
+      "text": "“Mankind was my business. The common welfare was my business; charity, mercy, forbearance, and benevolence were, all, my business.”",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave One, “Marley’s Ghost” (spoken by Jacob Marley’s Ghost to Scrooge); text checked against the Standard Ebooks edition",
+      "normalized": "mankind was my business the common welfare was my business charity mercy forbearance and benevolence were all my business",
+      "first_used": "2026-11-25",
+      "editions": [
+        "2026-11-25-morning"
+      ]
+    },
+    {
+      "text": "“Isn’t it splendid to think of all the things there are to find out about? It just makes me feel glad to be alive—it’s such an interesting world.”",
+      "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter II, “Matthew Cuthbert Is Surprised” (spoken by Anne to Matthew); text checked against the Standard Ebooks edition",
+      "normalized": "isnt it splendid to think of all the things there are to find out about it just makes me feel glad to be alive its such an interesting world",
+      "first_used": "2026-11-25",
+      "editions": [
+        "2026-11-25-evening"
+      ]
+    },
+    {
+      "text": "“Lives of great men all remind us We can make our lives sublime, And, departing, leave behind us Footprints on the sands of time.”",
+      "attribution": "Henry Wadsworth Longfellow, “A Psalm of Life” (1838), stanza 7; text checked against the Poetry Foundation",
+      "normalized": "lives of great men all remind us we can make our lives sublime and departing leave behind us footprints on the sands of time",
+      "first_used": "2026-11-26",
+      "editions": [
+        "2026-11-26-morning"
+      ]
+    },
+    {
+      "text": "“Heap on more wood!—the wind is chill; / But let it whistle as it will, / We’ll keep our Christmas merry still.”",
+      "attribution": "Sir Walter Scott, Marmion (1808), Introduction to Canto Sixth; text checked against Wikisource and the Scottish Poetry Library",
+      "normalized": "heap on more wood the wind is chill but let it whistle as it will well keep our christmas merry still",
+      "first_used": "2026-11-26",
+      "editions": [
+        "2026-11-26-evening"
+      ]
+    },
+    {
+      "text": "“Blow, blow, thou winter wind, / Thou art not so unkind / As man’s ingratitude.”",
+      "attribution": "William Shakespeare, As You Like It, Act 2, Scene 7 (song sung by Amiens); text checked against the Folger Shakespeare Library and the Poetry Foundation",
+      "normalized": "blow blow thou winter wind thou art not so unkind as mans ingratitude",
+      "first_used": "2026-11-27",
+      "editions": [
+        "2026-11-27-morning"
+      ]
+    },
+    {
+      "text": "“O Wind, / If Winter comes, can Spring be far behind?”",
+      "attribution": "Percy Bysshe Shelley, “Ode to the West Wind” (1820), closing lines; text checked against the Poetry Foundation",
+      "normalized": "o wind if winter comes can spring be far behind",
+      "first_used": "2026-11-27",
+      "editions": [
+        "2026-11-27-evening"
+      ]
+    },
+    {
+      "text": "“The poetry of earth is never dead.”",
+      "attribution": "John Keats, “On the Grasshopper and Cricket” (1816), opening line; text checked against the Poetry Foundation",
+      "normalized": "the poetry of earth is never dead",
+      "first_used": "2026-11-28",
+      "editions": [
+        "2026-11-28-morning"
+      ]
+    },
+    {
+      "text": "“There is nothing either good or bad but thinking makes it so.”",
+      "attribution": "William Shakespeare, Hamlet, Act 2, Scene 2 (Hamlet to Rosencrantz); text checked against the Folger Shakespeare Library",
+      "normalized": "there is nothing either good or bad but thinking makes it so",
+      "first_used": "2026-11-28",
+      "editions": [
+        "2026-11-28-evening"
+      ]
+    },
+    {
+      "text": "“No space of regret can make amends for one life’s opportunity misused!”",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave One (Marley's Ghost to Scrooge); text checked against Shmoop's full text and the Dickens Project (UC Santa Cruz)",
+      "normalized": "no space of regret can make amends for one lifes opportunity misused",
+      "first_used": "2026-11-29",
+      "editions": [
+        "2026-11-29-morning"
+      ]
+    },
+    {
+      "text": "“We are all in the gutter, but some of us are looking at the stars.”",
+      "attribution": "Oscar Wilde, Lady Windermere's Fan (1892), Act III (Lord Darlington); text checked against Wikisource and Standard Ebooks",
+      "normalized": "we are all in the gutter but some of us are looking at the stars",
+      "first_used": "2026-11-29",
+      "editions": [
+        "2026-11-29-evening"
+      ]
+    },
+    {
+      "text": "“To the attentive eye, each moment of the year has its own beauty, and in the same field, it beholds, every hour, a picture which was never seen before, and which shall never be seen again.”",
+      "attribution": "Ralph Waldo Emerson, Nature (1836), Chapter III, Beauty; text checked against the Wikisource transcription of the 1836 edition",
+      "normalized": "to the attentive eye each moment of the year has its own beauty and in the same field it beholds every hour a picture which was never seen before and which shall never be seen again",
+      "first_used": "2026-11-30",
+      "editions": [
+        "2026-11-30-morning"
+      ]
+    },
+    {
+      "text": "“In the middle of winter I at last discovered that there was in me an invincible summer.”",
+      "attribution": "Albert Camus, Return to Tipasa, in Summer (L'Été, 1954), trans. Justin O'Brien in The Myth of Sisyphus and Other Essays (1955); French: Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible",
+      "normalized": "in the middle of winter i at last discovered that there was in me an invincible summer",
+      "first_used": "2026-11-30",
+      "editions": [
+        "2026-11-30-evening"
+      ]
+    },
+    {
+      "text": "No one is useless in this world who lightens the burden of it for anyone else.",
+      "attribution": "Charles Dickens, Our Mutual Friend (1865)",
+      "normalized": "no one is useless in this world who lightens the burden of it for anyone else",
+      "first_used": "2026-12-01",
+      "editions": [
+        "2026-12-01-morning"
+      ]
+    },
+    {
+      "text": "Kindred spirits are not so scarce as I used to think. It’s splendid to find out there are so many of them in the world.",
+      "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter 19",
+      "normalized": "kindred spirits are not so scarce as i used to think its splendid to find out there are so many of them in the world",
+      "first_used": "2026-12-02",
+      "editions": [
+        "2026-12-02-morning"
+      ]
+    },
+    {
+      "text": "The happiness he gives is quite as great as if it cost a fortune.",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Two; Scrooge speaking of Fezziwig",
+      "normalized": "the happiness he gives is quite as great as if it cost a fortune",
+      "first_used": "2026-12-02",
+      "editions": [
+        "2026-12-02-evening"
+      ]
+    },
+    {
+      "text": "I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Five; Scrooge on Christmas morning (verified against the Standard Ebooks text)",
+      "normalized": "i am as light as a feather i am as happy as an angel i am as merry as a schoolboy",
+      "first_used": "2026-12-03",
+      "editions": [
+        "2026-12-03-morning"
+      ]
+    },
+    {
+      "text": "“At Christmas I no more desire a rose / Than wish a snow in May’s new-fangled shows, / But like of each thing that in season grows.”",
+      "attribution": "William Shakespeare, Love's Labour's Lost, Act 1, Scene 1, Berowne (verified against the Folger Shakespeare text)",
+      "normalized": "at christmas i no more desire a rose than wish a snow in mays new fangled shows but like of each thing that in season grows",
+      "first_used": "2026-12-05",
+      "editions": [
+        "2026-12-05-evening"
+      ]
+    },
+    {
+      "text": "silly things do cease to be silly if they are done by sensible people in an impudent way.",
+      "attribution": "Jane Austen, Emma (1815), Volume II, Chapter VIII (Emma's thoughts on Frank Churchill); text verified against Project Gutenberg eBook #158",
+      "normalized": "silly things do cease to be silly if they are done by sensible people in an impudent way",
+      "first_used": "2026-12-06",
+      "editions": [
+        "2026-12-06-morning"
+      ]
+    },
+    {
+      "text": "Happy, happy Christmas, that can win us back to the delusions of our childish days; that can recall to the old man the pleasures of his youth",
+      "attribution": "Charles Dickens, The Pickwick Papers (1837), Chapter XXVIII (A Good-Humoured Christmas Chapter); text verified against Project Gutenberg eBook #580",
+      "normalized": "happy happy christmas that can win us back to the delusions of our childish days that can recall to the old man the pleasures of his youth",
+      "first_used": "2026-12-06",
+      "editions": [
+        "2026-12-06-evening"
+      ]
+    },
+    {
+      "text": "it is good to be children sometimes, and never better than at Christmas, when its mighty Founder was a child himself",
+      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Three (The Second of the Three Spirits); text verified against Project Gutenberg eBook #46",
+      "normalized": "it is good to be children sometimes and never better than at christmas when its mighty founder was a child himself",
+      "first_used": "2026-12-07",
+      "editions": [
+        "2026-12-07-morning"
+      ]
+    },
+    {
+      "text": "Maybe Christmas, he thought, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more!",
+      "attribution": "Dr. Seuss (Theodor Seuss Geisel), How the Grinch Stole Christmas! (Random House, 1957); text checked against Wikiquote's entry for the book",
+      "normalized": "maybe christmas he thought doesnt come from a store maybe christmas perhaps means a little bit more",
+      "first_used": "2026-12-07",
+      "editions": [
+        "2026-12-07-evening"
+      ]
+    },
+    {
+      "text": "The discovery of a new dish confers more happiness on humanity, than the discovery of a new star.",
+      "attribution": "Jean Anthelme Brillat-Savarin, The Physiology of Taste (1825), Aphorism IX, translated by Fayette Robinson; text checked against Project Gutenberg eBook #5434",
+      "normalized": "the discovery of a new dish confers more happiness on humanity than the discovery of a new star",
+      "first_used": "2026-12-08",
+      "editions": [
+        "2026-12-08-morning"
+      ]
+    },
+    {
+      "text": "There is no love sincerer than the love of food.",
+      "attribution": "George Bernard Shaw, Man and Superman (1903), Act I (John Tanner); text checked against Project Gutenberg eBook #3328",
+      "normalized": "there is no love sincerer than the love of food",
+      "first_used": "2026-12-08",
+      "editions": [
+        "2026-12-08-evening"
+      ]
+    },
+    {
+      "text": "Reflect upon your present blessings — of which every man has many — not on your past misfortunes, of which all men have some.",
+      "attribution": "Charles Dickens, \"A Christmas Dinner,\" Sketches by Boz (1836); text checked against Project Gutenberg eBook #882",
+      "normalized": "reflect upon your present blessings of which every man has many not on your past misfortunes of which all men have some",
+      "first_used": "2026-12-09",
+      "editions": [
+        "2026-12-09-morning"
+      ]
+    },
+    {
+      "text": "I would rather sit on a pumpkin and have it all to myself than be crowded on a velvet cushion.",
+      "attribution": "Henry David Thoreau, \"Economy,\" Walden (1854); text checked against Project Gutenberg eBook #205",
+      "normalized": "i would rather sit on a pumpkin and have it all to myself than be crowded on a velvet cushion",
+      "first_used": "2026-12-09",
+      "editions": [
+        "2026-12-09-evening"
+      ]
+    },
+    {
+      "text": "“You have been my friend,” replied Charlotte. “That in itself is a tremendous thing.”",
+      "attribution": "E. B. White, Charlotte’s Web (1952), Chapter 21, “Last Day”",
+      "normalized": "you have been my friend replied charlotte that in itself is a tremendous thing",
+      "first_used": "2026-12-10",
+      "editions": [
+        "2026-12-10-morning"
+      ]
+    },
+    {
+      "text": "If you want to know what a man’s like, take a good look at how he treats his inferiors, not his equals.",
+      "attribution": "Sirius Black, in J. K. Rowling, Harry Potter and the Goblet of Fire (2000), Chapter 27, “Padfoot Returns”",
+      "normalized": "if you want to know what a mans like take a good look at how he treats his inferiors not his equals",
+      "first_used": "2026-12-10",
+      "editions": [
+        "2026-12-10-evening"
+      ]
+    },
+    {
+      "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "attribution": "Henry S. Haskins, Meditations in Wall Street (1940)",
+      "normalized": "what lies behind us and what lies before us are tiny matters compared to what lies within us",
+      "first_used": "2026-12-11",
+      "editions": [
+        "2026-12-11-morning"
+      ]
+    },
+    {
+      "text": "He that can have Patience, can have what he will.",
+      "attribution": "Benjamin Franklin, Poor Richard’s Almanack (1736)",
+      "normalized": "he that can have patience can have what he will",
+      "first_used": "2026-12-11",
+      "editions": [
+        "2026-12-11-evening"
+      ]
+    },
+    {
+      "text": "No one who cooks, cooks alone. Even at her most solitary, a cook in the kitchen is surrounded by generations of cooks past, the advice and menus of cooks present, the wisdom of cookbook writers.",
+      "attribution": "Laurie Colwin, Home Cooking: A Writer in the Kitchen (1988)",
+      "normalized": "no one who cooks cooks alone even at her most solitary a cook in the kitchen is surrounded by generations of cooks past the advice and menus of cooks present the wisdom of cookbook writers",
+      "first_used": "2026-12-12",
+      "editions": [
+        "2026-12-12-morning"
+      ]
+    },
+    {
+      "text": "It seems to me that our three basic needs, for food and security and love, are so mixed and mingled and entwined that we cannot straightly think of one without the others.",
+      "attribution": "M.F.K. Fisher, The Gastronomical Me (1943), foreword",
+      "normalized": "it seems to me that our three basic needs for food and security and love are so mixed and mingled and entwined that we cannot straightly think of one without the others",
+      "first_used": "2026-12-12",
+      "editions": [
+        "2026-12-12-evening"
+      ]
+    },
+    {
+      "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+      "attribution": "Virginia Woolf, A Room of One’s Own (1929), ch. 1",
+      "normalized": "one cannot think well love well sleep well if one has not dined well",
+      "first_used": "2026-12-13",
+      "editions": [
+        "2026-12-13-morning"
+      ]
+    },
+    {
+      "text": "Tell me what kind of food you eat, and I will tell you what kind of man you are.",
+      "attribution": "Jean Anthelme Brillat-Savarin, The Physiology of Taste (1825), Aphorism IV, trans. Fayette Robinson",
+      "normalized": "tell me what kind of food you eat and i will tell you what kind of man you are",
+      "first_used": "2026-12-13",
+      "editions": [
+        "2026-12-13-evening"
+      ]
+    },
+    {
+      "text": "Cooking is like love. It should be entered into with abandon or not at all.",
+      "attribution": "Harriet Van Horne, “Not for Jiggers Only,” Vogue (October 1956)",
+      "normalized": "cooking is like love it should be entered into with abandon or not at all",
+      "first_used": "2026-12-14",
+      "editions": [
+        "2026-12-14-morning"
+      ]
+    },
+    {
+      "text": "You must reflect carefully beforehand with whom you are to eat and drink, rather than what you are to eat and drink.",
+      "attribution": "Epicurus, quoted by Seneca, Moral Letters to Lucilius, Letter 19 (trans. Richard M. Gummere)",
+      "normalized": "you must reflect carefully beforehand with whom you are to eat and drink rather than what you are to eat and drink",
+      "first_used": "2026-12-14",
+      "editions": [
+        "2026-12-14-evening"
+      ]
+    },
+    {
+      "text": "I look upon it, that he who does not mind his belly will hardly mind anything else.",
+      "attribution": "Samuel Johnson, as recorded by James Boswell, The Life of Samuel Johnson (1791), 1763 entry",
+      "normalized": "i look upon it that he who does not mind his belly will hardly mind anything else",
+      "first_used": "2026-12-15",
+      "editions": [
+        "2026-12-15-morning"
+      ]
+    },
+    {
+      "text": "If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.",
+      "attribution": "Thorin Oakenshield, in J.R.R. Tolkien, The Hobbit (1937), chapter 18, “The Return Journey”",
+      "normalized": "if more of us valued food and cheer and song above hoarded gold it would be a merrier world",
+      "first_used": "2026-12-15",
+      "editions": [
+        "2026-12-15-evening"
+      ]
+    },
+    {
+      "text": "Happiness is not a matter of intensity but of balance and order and rhythm and harmony.",
+      "attribution": "Thomas Merton, No Man Is an Island (1955), chapter 7, “Being and Doing”",
+      "normalized": "happiness is not a matter of intensity but of balance and order and rhythm and harmony",
+      "first_used": "2026-12-16",
+      "editions": [
+        "2026-12-16-morning"
+      ]
+    },
+    {
+      "text": "Where you tend a rose, my lad, a thistle cannot grow.",
+      "attribution": "Frances Hodgson Burnett, The Secret Garden (1911), chapter 27, “In the Garden”",
+      "normalized": "where you tend a rose my lad a thistle cannot grow",
+      "first_used": "2026-12-16",
+      "editions": [
+        "2026-12-16-evening"
+      ]
+    },
+    {
+      "text": "For how can one know color in perpetual green, and what good is warmth without cold to give it sweetness?",
+      "attribution": "John Steinbeck, Travels with Charley: In Search of America (1962)",
+      "normalized": "for how can one know color in perpetual green and what good is warmth without cold to give it sweetness",
+      "first_used": "2026-12-17",
+      "editions": [
+        "2026-12-17-morning"
+      ]
+    },
+    {
+      "text": "An investment in knowledge pays the best interest.",
+      "attribution": "Benjamin Franklin, The Way to Wealth (1758)",
+      "normalized": "an investment in knowledge pays the best interest",
+      "first_used": "2026-12-17",
+      "editions": [
+        "2026-12-17-evening"
+      ]
+    }
+  ]
 }
