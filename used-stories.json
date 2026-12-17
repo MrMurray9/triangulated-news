@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-16T16:09-06:00",
+ "updated": "2026-12-17T06:11-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -14456,6 +14456,159 @@
    "topic": "dallas stars at edmonton oilers puck drops tomorrow night edmonton 24 8 4 starts a homestand against dallas three days",
    "headline": "Dallas Stars at Edmonton Oilers",
    "id": "story-2026-12-16-pm-oilers-next",
+   "returning": true
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "the blood tribe accepts an 842 million federal settlement for land it was promised in 1877 and never got and",
+   "headline": "The Blood Tribe accepts an $842-million federal settlement for land it was promised in 1877 and never got, and says not one acre of the reserve will be sold",
+   "id": "story-2026-12-17-am-blood-tribe-842m-treaty-land-settlement",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "smith says alberta will stay on year round daylight time for at least a year before anyone thinks about turning",
+   "headline": "Smith says Alberta will stay on year-round daylight time for at least a year before anyone thinks about turning the clocks back, despite dark-morning crashes",
+   "id": "story-2026-12-17-am-smith-daylight-time-at-least-a-year",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "edmonton council approves only half of the nearly 12 million police asked for to patrol the new south and west",
+   "headline": "Edmonton council approves only half of the nearly $12 million police asked for to patrol the new south and west LRT lines, and ends a $500,000 Bissell Centre grant",
+   "id": "story-2026-12-17-am-edmonton-council-halves-lrt-police-money",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "a new centrist coalition of about 31 senators including three carney appointees becomes the biggest group in the senate overnight",
+   "headline": "A new “Centrist Coalition” of about 31 senators, including three Carney appointees, becomes the biggest group in the Senate overnight",
+   "id": "story-2026-12-17-am-centrist-coalition-upper-chamber-shakeup",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "carney says getting everyone a family doctor and shorter waits will be ottawas top job in 2027 but more pharmacare",
+   "headline": "Carney says getting everyone a family doctor and shorter waits will be Ottawa’s top job in 2027, but more pharmacare isn’t coming next year",
+   "id": "story-2026-12-17-am-carney-health-care-2027-priority",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "flights saved porter and its pilots reach a tentative deal less than a day before the walkout deadline so every",
+   "headline": "Flights saved: Porter and its pilots reach a tentative deal less than a day before the walkout deadline, so every holiday trip goes ahead as booked",
+   "id": "story-2026-12-17-am-porter-pilots-tentative-deal-no-strike",
+   "returning": true
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "world",
+   "topic": "trump vetoes the second epstein files bill with less than 20 minutes to spare and the house plans an override",
+   "headline": "Trump vetoes the second Epstein files bill with less than 20 minutes to spare, and the House plans an override vote this morning",
+   "id": "story-2026-12-17-am-trump-vetoes-epstein-files-bill-override",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "world",
+   "topic": "an oil tanker catches fire after hitting a mine near the strait of hormuz irans navy says as tehran warns",
+   "headline": "An oil tanker catches fire after hitting a mine near the Strait of Hormuz, Iran’s navy says, as Tehran warns it may strike U.S. ships first",
+   "id": "story-2026-12-17-am-hormuz-tanker-mine-fire",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "business",
+   "topic": "india and the eu sign their mother of all deals after nearly 20 years of talks creating a free trade",
+   "headline": "India and the EU sign their “mother of all deals” after nearly 20 years of talks, creating a free-trade zone of two billion people",
+   "id": "story-2026-12-17-am-india-eu-free-trade-deal-signed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "business",
+   "topic": "spains pablo hernández de cos is formally named the next head of the european central bank taking over from christine",
+   "headline": "Spain’s Pablo Hernández de Cos is formally named the next head of the European Central Bank, taking over from Christine Lagarde on Feb. 8",
+   "id": "story-2026-12-17-am-ecb-hernandez-de-cos-appointed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner three separate labs get a material to carry electricity with zero resistance at about 3 c the warmest",
+   "headline": "Science corner: three separate labs get a material to carry electricity with zero resistance at about −3°C, the warmest superconductor yet, but only when squeezed two million times harder than air",
+   "id": "story-2026-12-17-am-superconductor-near-zero-celsius",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic is in talks to borrow about us 17 billion from wall street to buy nvidia chips the first deal",
+   "headline": "Anthropic is in talks to borrow about US$17 billion from Wall Street to buy Nvidia chips, the first deal under Nvidia’s US$500-billion financing plan",
+   "id": "story-2026-12-17-am-anthropic-17b-nvidia-chip-loan-talks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "allstate tells u s regulators its weeks long outage was caused by ai driven cyberattacks and agents are still waiting",
+   "headline": "Allstate tells U.S. regulators its weeks-long outage was caused by “AI-driven cyberattacks,” and agents are still waiting on some systems",
+   "id": "story-2026-12-17-am-allstate-admits-ai-driven-cyberattack",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a 10 year old in new brunswick swaps spots so she can stand beside her nonspeaking friend at the christmas",
+   "headline": "A 10-year-old in New Brunswick swaps spots so she can stand beside her nonspeaking friend at the Christmas concert, and his mom’s video of them melts Facebook",
+   "id": "story-2026-12-17-am-nb-girl-helps-nonspeaking-friend-concert",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "an 81 year old who mowed sydney lawns seven days a week to care for his sick wife can finally",
+   "headline": "An 81-year-old who mowed Sydney lawns seven days a week to care for his sick wife can finally retire, after strangers raise more than $1 million",
+   "id": "story-2026-12-17-am-sydney-mower-paul-mccarthy-retires-1m",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a dad in nepal sprints from the road and catches his 13 month old son in mid air after the",
+   "headline": "A dad in Nepal sprints from the road and catches his 13-month-old son in mid-air after the boy topples from a second-floor terrace, and the CCTV clip goes viral",
+   "id": "story-2026-12-17-am-nepal-father-catches-falling-toddler",
+   "returning": false
+  },
+  {
+   "date": "2026-12-17",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "dallas stars at edmonton oilers its game day the oilers 24 8 4 open a homestand against dallas 20 10",
+   "headline": "Dallas Stars at Edmonton Oilers",
+   "id": "story-2026-12-17-am-oilers-next",
    "returning": true
   }
  ]

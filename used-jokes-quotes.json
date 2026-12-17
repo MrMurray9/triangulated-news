@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-16T16:09-06:00",
+ "updated": "2026-12-17T06:11-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1090,6 +1090,14 @@
    "first_used": "2026-12-16",
    "editions": [
     "2026-12-16-evening"
+   ]
+  },
+  {
+   "text": "What do you call Santa when he runs out of money? Saint Nickel-less.",
+   "normalized": "what do you call santa when he runs out of money saint nickel less",
+   "first_used": "2026-12-17",
+   "editions": [
+    "2026-12-17-morning"
    ]
   }
  ],
@@ -2350,6 +2358,15 @@
    "first_used": "2026-12-16",
    "editions": [
     "2026-12-16-evening"
+   ]
+  },
+  {
+   "text": "For how can one know color in perpetual green, and what good is warmth without cold to give it sweetness?",
+   "attribution": "John Steinbeck, Travels with Charley: In Search of America (1962)",
+   "normalized": "for how can one know color in perpetual green and what good is warmth without cold to give it sweetness",
+   "first_used": "2026-12-17",
+   "editions": [
+    "2026-12-17-morning"
    ]
   }
  ]
