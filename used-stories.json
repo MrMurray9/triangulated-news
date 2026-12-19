@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-18T06:14-06:00",
+ "updated": "2026-12-19T16:26-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -14969,6 +14969,231 @@
    "topic": "utah mammoth at edmonton oilers the oilers beat the dallas stars 5 1 on thursday night at rogers place connor",
    "headline": "Utah Mammoth at Edmonton Oilers",
    "id": "story-2026-12-18-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton council passes its four year budget 10 3 raising property taxes 5 9 in 2027 or about 250 for",
+   "headline": "Edmonton council passes its four-year budget 10-3, raising property taxes 5.9% in 2027, or about $250 for the average homeowner",
+   "id": "story-2026-12-19-pm-edmonton-budget-property-levy",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "ottawa will now pay for trauma care for the civilian firefighters who ran into the deadly wainwright base fire and",
+   "headline": "Ottawa will now pay for trauma care for the civilian firefighters who ran into the deadly Wainwright base fire, and refund those who paid themselves",
+   "id": "story-2026-12-19-pm-wainwright-firefighters-trauma-care",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "about 350 000 people may be caught in albertas government data breach and the province will offer them credit monitoring",
+   "headline": "About 350,000 people may be caught in Alberta’s government data breach, and the province will offer them credit monitoring",
+   "id": "story-2026-12-19-pm-alberta-cyberattack-350000-credit-protection",
+   "returning": true
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "quebec suspends its ai minister anne nguyen while the chief electoral officer investigates allegations she overstated her credentials premier paul",
+   "headline": "Quebec suspends its AI minister, Anne Nguyen, while the chief electoral officer investigates allegations she overstated her credentials",
+   "id": "story-2026-12-19-pm-quebec-ai-minister-nguyen-suspended",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "17 treaty 8 first nations sue alberta and ottawa over who controls the water in the peace and athabasca rivers",
+   "headline": "17 Treaty 8 First Nations sue Alberta and Ottawa over who controls the water in the Peace and Athabasca rivers",
+   "id": "story-2026-12-19-pm-treaty-8-water-rights-lawsuit",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "geneviève bujold the montreal born star of anne of the thousand days dies at 84 geneviève bujold died friday morning",
+   "headline": "Geneviève Bujold, the Montreal-born star of Anne of the Thousand Days, dies at 84",
+   "id": "story-2026-12-19-pm-genevieve-bujold-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "french police arrest 662 as cost of living protests draw about 73 000 people under bans and 70 000 security",
+   "headline": "French police arrest 662 as cost-of-living protests draw about 73,000 people under bans and 70,000 security personnel",
+   "id": "story-2026-12-19-pm-france-cost-of-living-protests",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "romania says russian drones without a doubt hit three merchant ships in its black sea waters leaving a tanker captain",
+   "headline": "Romania says Russian drones “without a doubt” hit three merchant ships in its Black Sea waters, leaving a tanker captain missing",
+   "id": "story-2026-12-19-pm-romania-black-sea-drone-ships",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "china cancels the premiere and early screenings of dune part three after its costume designer said a robe was inspired",
+   "headline": "China cancels the premiere and early screenings of Dune: Part Three after its costume designer said a robe was inspired by the Dalai Lama",
+   "id": "story-2026-12-19-pm-china-dune-three-premiere-cancelled",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "luigi mangione is sentenced to 35 years in federal prison for killing unitedhealthcare ceo brian thompson a federal judge in",
+   "headline": "Luigi Mangione is sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson",
+   "id": "story-2026-12-19-pm-mangione-sentenced-35-years",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "u s intelligence believes russias gru was behind the deadly blasts at a serbian explosives factory officials tell the new",
+   "headline": "U.S. intelligence believes Russia’s GRU was behind the deadly blasts at a Serbian explosives factory, officials tell the New York Times",
+   "id": "story-2026-12-19-pm-serbia-explosions-gru-assessment",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "world",
+   "topic": "50 confirmed dead at chinakuri and indias coal minister promises safety audits of every mine in the country once the",
+   "headline": "50 confirmed dead at Chinakuri, and India’s coal minister promises safety audits of every mine in the country once the rescue ends",
+   "id": "story-2026-12-19-pm-india-chinakuri-mine-toll-50",
+   "returning": true
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "business",
+   "topic": "bouygues orange and iliad sign a binding 20 35 billion deal to buy sfr which would cut france to three",
+   "headline": "Bouygues, Orange and Iliad sign a binding €20.35-billion deal to buy SFR, which would cut France to three mobile operators",
+   "id": "story-2026-12-19-pm-sfr-binding-deal-bouygues-orange-iliad",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "business",
+   "topic": "tilray agrees to buy carlsbergs canadian business for about 100 million aiming to become canadas fourth largest brewer tilray brands",
+   "headline": "Tilray agrees to buy Carlsberg’s Canadian business for about $100 million, aiming to become Canada’s fourth-largest brewer",
+   "id": "story-2026-12-19-pm-tilray-buys-carlsberg-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "business",
+   "topic": "washington approves the first new five year farm bill since 2018 in an 88 9 vote and the president says",
+   "headline": "Washington approves the first new five-year farm bill since 2018 in an 88-9 vote, and the president says he will sign it",
+   "id": "story-2026-12-19-pm-farm-package-heads-to-white-house",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner more than 1 000 retrievers show dogs and humans share some of the genes behind personality traits like",
+   "headline": "Science corner: more than 1,000 retrievers show dogs and humans share some of the genes behind personality traits like boldness and sociability",
+   "id": "story-2026-12-19-pm-dogs-humans-shared-personality-genes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openais gpt live 1 2 lets chatgpt listen talk and watch live video at the same time and becomes the",
+   "headline": "OpenAI’s GPT-Live-1.2 lets ChatGPT listen, talk and watch live video at the same time, and becomes the default voice model for paid users",
+   "id": "story-2026-12-19-pm-chatgpt-live-video-voice",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google deepmind interpretability chief neel nanda quits warning of an ai chernobyl and urging the industry to slow down neel",
+   "headline": "Google DeepMind interpretability chief Neel Nanda quits, warning of an “AI Chernobyl” and urging the industry to slow down",
+   "id": "story-2026-12-19-pm-neel-nanda-quits-deepmind",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openai finds its researchers correctly identified what their codex agents did only 51 of the time on the decisions that",
+   "headline": "OpenAI finds its researchers correctly identified what their Codex agents did only 51% of the time on the decisions that mattered most",
+   "id": "story-2026-12-19-pm-codex-oversight-study",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a minnesota police cadet uses a catch pole to pull a shivering dog from an icy lake and the body",
+   "headline": "A Minnesota police cadet uses a catch pole to pull a shivering dog from an icy lake, and the body-camera video spreads on X",
+   "id": "story-2026-12-19-pm-minnetonka-cadet-pup-icy-lake-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "police in orange virginia arrest the grinch for stealing a christmas tree off a fire truck at the town parade",
+   "headline": "Police in Orange, Virginia, “arrest” the Grinch for stealing a Christmas tree off a fire truck at the town parade, and the staged bust goes viral",
+   "id": "story-2026-12-19-pm-grinch-arrested-orange-virginia-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "donut a deaf cat from nottingham is crowned the worlds loudest cat after an 82 7 decibel meow earns a",
+   "headline": "Donut, a deaf cat from Nottingham, is crowned the world’s loudest cat after an 82.7-decibel meow earns a Guinness record",
+   "id": "story-2026-12-19-pm-deaf-cat-donut-loudest-meow-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a florida high school choir turns a jetblue flight delay into an impromptu christmas carol concert and the video passes",
+   "headline": "A Florida high school choir turns a JetBlue flight delay into an impromptu Christmas carol concert, and the video passes 12 million views",
+   "id": "story-2026-12-19-pm-westminster-choir-jetblue-delay-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "two best friends in their 80s having coffee in philadelphia become tiktok stars after a stranger captions their chat us",
+   "headline": "Two best friends in their 80s having coffee in Philadelphia become TikTok stars after a stranger captions their chat “Us one day”",
+   "id": "story-2026-12-19-pm-philly-best-friends-80s-coffee-tiktok",
+   "returning": false
+  },
+  {
+   "date": "2026-12-19",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "anaheim ducks at edmonton oilers uta",
+   "headline": "Anaheim Ducks at Edmonton Oilers",
+   "id": "story-2026-12-19-pm-oilers-next",
    "returning": false
   }
  ]

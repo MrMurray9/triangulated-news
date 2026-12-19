@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-18T06:14-06:00",
+ "updated": "2026-12-19T16:26-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1114,6 +1114,14 @@
    "first_used": "2026-12-18",
    "editions": [
     "2026-12-18-morning"
+   ]
+  },
+  {
+   "text": "Why did the orange stop rolling down the hill? Because it ran out of juice.",
+   "normalized": "why did the orange stop rolling down the hill because it ran out of juice",
+   "first_used": "2026-12-19",
+   "editions": [
+    "2026-12-19-evening"
    ]
   }
  ],
@@ -2401,6 +2409,15 @@
    "first_used": "2026-12-18",
    "editions": [
     "2026-12-18-morning"
+   ]
+  },
+  {
+   "text": "Let us be grateful to the people who make us happy; they are the charming gardeners who make our souls blossom.",
+   "attribution": "Marcel Proust, “Les Regrets,” Les Plaisirs et les Jours (1896)",
+   "normalized": "let us be grateful to the people who make us happy they are the charming gardeners who make our souls blossom",
+   "first_used": "2026-12-19",
+   "editions": [
+    "2026-12-19-evening"
    ]
   }
  ]
