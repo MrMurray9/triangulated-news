@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-19T16:26-06:00",
+ "updated": "2026-12-20T06:31-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -15194,6 +15194,150 @@
    "topic": "anaheim ducks at edmonton oilers uta",
    "headline": "Anaheim Ducks at Edmonton Oilers",
    "id": "story-2026-12-19-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "strathmore installs a temporary bypass line as the town warns water conservation still isnt enough the town of strathmore east",
+   "headline": "Strathmore installs a temporary bypass line as the town warns water conservation still isn’t enough",
+   "id": "story-2026-12-20-am-strathmore-bypass-line-conservation",
+   "returning": true
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "supreme court of canada strikes down random police traffic stops ruling quebecs law enables racial profiling of black drivers on",
+   "headline": "Supreme Court of Canada strikes down random police traffic stops, ruling Quebec’s law enables racial profiling of Black drivers",
+   "id": "story-2026-12-20-am-supreme-court-random-traffic-stops",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "b c cancels the 8 5 billion massey tunnel replacement after 748 million was spent and will build a bridge",
+   "headline": "B.C. cancels the $8.5-billion Massey Tunnel replacement after $748 million was spent, and will build a bridge instead",
+   "id": "story-2026-12-20-am-bc-massey-tunnel-cancelled-bridge",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "world",
+   "topic": "hezbollah draws about 75 000 supporters to its biggest beirut rally yet massing near the lebanese prime ministers office more",
+   "headline": "Hezbollah draws about 75,000 supporters to its biggest Beirut rally yet, massing near the Lebanese prime minister’s office",
+   "id": "story-2026-12-20-am-hezbollah-beirut-rally-75000",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "world",
+   "topic": "israels prime minister eisenkot says he will not surrender after netanyahu backed rallies in tel aviv turn violent and injure",
+   "headline": "Israel’s Prime Minister Eisenkot says he “will not surrender” after Netanyahu-backed rallies in Tel Aviv turn violent and injure 43 police officers",
+   "id": "story-2026-12-20-am-israel-eisenkot-tel-aviv-clashes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "world",
+   "topic": "jordan hangs nine people convicted of terrorism including three over the karak church attack in its largest mass execution since",
+   "headline": "Jordan hangs nine people convicted of terrorism, including three over the Karak church attack, in its largest mass execution since 2017",
+   "id": "story-2026-12-20-am-jordan-hangs-nine-terrorism",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "world",
+   "topic": "russia halts trains on the crimean bridge again after a second ukrainian attack in three days russias transport ministry said",
+   "headline": "Russia halts trains on the Crimean Bridge again after a second Ukrainian attack in three days",
+   "id": "story-2026-12-20-am-kerch-bridge-second-attack",
+   "returning": true
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "business",
+   "topic": "qualcomm confirms global layoffs and says about 5 of its alphawave workforce will go as 442 san diego jobs are",
+   "headline": "Qualcomm confirms global layoffs and says about 5% of its Alphawave workforce will go, as 442 San Diego jobs are cut",
+   "id": "story-2026-12-20-am-qualcomm-global-layoffs-alphawave",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "business",
+   "topic": "spicejet managers tell unpaid cabin crew to look for other jobs as the grounded indian airlines flights stay suspended to",
+   "headline": "SpiceJet managers tell unpaid cabin crew to look for other jobs as the grounded Indian airline’s flights stay suspended to Dec. 31",
+   "id": "story-2026-12-20-am-spicejet-crew-told-seek-jobs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner the ursid meteor shower peaks monday night under a bright moon so look before dawn tuesday for the",
+   "headline": "Science corner: the Ursid meteor shower peaks Monday night under a bright moon, so look before dawn Tuesday for the best chance",
+   "id": "story-2026-12-20-am-ursid-meteor-shower-moonlit-peak",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic says its next opus model will block users from ai pretraining research while its own labs stay exempt sparking",
+   "headline": "Anthropic says its next Opus model will block users from AI pretraining research, while its own labs stay exempt, sparking a backlash",
+   "id": "story-2026-12-20-am-anthropic-block-pretraining-research",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "the chatgpt maker says one of its models proved the birch and swinnerton dyer rank conjecture a millennium prize problem",
+   "headline": "The ChatGPT maker says one of its models proved the Birch and Swinnerton-Dyer rank conjecture, a Millennium Prize problem, but mathematicians have not verified it",
+   "id": "story-2026-12-20-am-bsd-rank-conjecture-claim",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "cisf personnel in india brave snow to carry a mother dog and her puppies to a warm shelter and the",
+   "headline": "CISF personnel in India brave snow to carry a mother dog and her puppies to a warm shelter, and the force’s X video wins hearts",
+   "id": "story-2026-12-20-am-cisf-rescue-dog-puppies-snow-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a daughter returns to dublin airport for christmas after 11 years away and her family meets her son leo for",
+   "headline": "A daughter returns to Dublin Airport for Christmas after 11 years away, and her family meets her son Leo for the first time as the TikTok clip spreads",
+   "id": "story-2026-12-20-am-dublin-airport-reunion-laura-tiktok",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "pablito a tiny premature spider monkey at a mexican zoo clings to a stuffed toy for comfort and reminds the",
+   "headline": "Pablito, a tiny premature spider monkey at a Mexican zoo, clings to a stuffed toy for comfort and reminds the internet of Japan’s Punch",
+   "id": "story-2026-12-20-am-pablito-baby-spider-monkey-toy",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "anaheim ducks at edmonton oilers uta",
+   "headline": "Anaheim Ducks at Edmonton Oilers",
+   "id": "story-2026-12-20-am-oilers-next",
    "returning": false
   }
  ]
