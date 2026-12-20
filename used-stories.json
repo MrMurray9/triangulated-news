@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-20T06:31-06:00",
+ "updated": "2026-12-20T16:25-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -15338,6 +15338,186 @@
    "topic": "anaheim ducks at edmonton oilers uta",
    "headline": "Anaheim Ducks at Edmonton Oilers",
    "id": "story-2026-12-20-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "snowfall warnings blanket calgary and southern alberta as forecasters call for 20 to 30 cm by tuesday environment and climate",
+   "headline": "Snowfall warnings blanket Calgary and southern Alberta as forecasters call for 20 to 30 cm by Tuesday",
+   "id": "story-2026-12-20-pm-calgary-southern-alberta-snowfall-warning",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "a 14 year old calgary boy dies in an avalanche while snowmobiling with his father near golden b c a",
+   "headline": "A 14-year-old Calgary boy dies in an avalanche while snowmobiling with his father near Golden, B.C.",
+   "id": "story-2026-12-20-pm-calgary-teen-avalanche-quartz-creek-golden",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "a second teenager is charged with second degree murder in the casa loma home invasion killing of musician michael eckert",
+   "headline": "A second teenager is charged with second-degree murder in the Casa Loma home-invasion killing of musician Michael Eckert",
+   "id": "story-2026-12-20-pm-second-teen-charged-eckert-home-invasion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "bc ferries switches off in app bookings after finding a security vulnerability days before the holiday travel rush bc ferries",
+   "headline": "BC Ferries switches off in-app bookings after finding a security vulnerability, days before the holiday travel rush",
+   "id": "story-2026-12-20-pm-bc-ferries-app-bookings-disabled-security",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "newfoundland braces for a second winter storm in just over a week with up to 70 cm of snow and",
+   "headline": "Newfoundland braces for a second winter storm in just over a week, with up to 70 cm of snow and gusts to 140 km/h",
+   "id": "story-2026-12-20-pm-newfoundland-second-winter-storm",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "zelensky says canada will provide about 3 15 billion to support ukraines 2027 budget ukrainian president volodymyr zelensky said sunday",
+   "headline": "Zelensky says Canada will provide about $3.15 billion to support Ukraine’s 2027 budget",
+   "id": "story-2026-12-20-pm-zelensky-canada-ukraine-2027-budget",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "world",
+   "topic": "u s senate fails to advance the 1 15 trillion defence bill putting a 65 year streak of passage at",
+   "headline": "U.S. Senate fails to advance the $1.15-trillion defence bill, putting a 65-year streak of passage at risk",
+   "id": "story-2026-12-20-pm-senate-ndaa-fails-65-year-streak",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "world",
+   "topic": "eight people are now reported dead in bangladesh violence tied to hasina supporters as thousands of security personnel are deployed",
+   "headline": "Eight people are now reported dead in Bangladesh violence tied to Hasina supporters as thousands of security personnel are deployed",
+   "id": "story-2026-12-20-pm-bangladesh-hasina-supporters-eight-dead-security-deployed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "business",
+   "topic": "avengers doomsday posts the biggest domestic opening weekend ever at 365 million and dune part three helps set a record",
+   "headline": "Avengers: Doomsday posts the biggest domestic opening weekend ever at $365 million, and Dune: Part Three helps set a record weekend",
+   "id": "story-2026-12-20-pm-avengers-doomsday-record-opening",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "business",
+   "topic": "trigon workers ratify a six year deal ending a nearly 12 week strike that cut propane exports from prince rupert",
+   "headline": "Trigon workers ratify a six-year deal, ending a nearly 12-week strike that cut propane exports from Prince Rupert",
+   "id": "story-2026-12-20-pm-trigon-prince-rupert-strike-ends",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner webb spots a tiny early galaxy hebe that may be packed with the universes first stars nasas james",
+   "headline": "Science corner: Webb spots a tiny early galaxy, Hebe, that may be packed with the universe’s first stars",
+   "id": "story-2026-12-20-pm-webb-hebe-population-iii-stars",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner tiny british worms return to earth after seven months on the space station to help plan moon missions",
+   "headline": "Science corner: tiny British worms return to Earth after seven months on the space station to help plan Moon missions",
+   "id": "story-2026-12-20-pm-british-space-worms-return-iss",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "the u s senate unanimously passes sweeping ai chip export controls aimed at china and the house is expected to",
+   "headline": "The U.S. Senate unanimously passes sweeping AI chip export controls aimed at China, and the House is expected to vote Monday",
+   "id": "story-2026-12-20-pm-senate-ai-chip-export-controls",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "meta releases muse glimmer 1 5 a free 30 billion parameter open model that runs offline on a single graphics",
+   "headline": "Meta releases Muse Glimmer 1.5, a free 30-billion-parameter open model that runs offline on a single graphics card",
+   "id": "story-2026-12-20-pm-meta-muse-glimmer-1-5-open-model",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "nvidia and elon musk join the backlash against anthropics research block and developers publish a licence that excludes anthropic nvidias",
+   "headline": "Nvidia and Elon Musk join the backlash against Anthropic’s research block, and developers publish a licence that excludes Anthropic",
+   "id": "story-2026-12-20-pm-nvidia-musk-anthropic-research-block-backlash",
+   "returning": true
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "sheikh hamdan answers a young fans i love you with i love you too and a blown kiss at an",
+   "headline": "Sheikh Hamdan answers a young fan’s “I love you” with “I love you too” and a blown kiss at an Abu Dhabi endurance race",
+   "id": "story-2026-12-20-pm-sheikh-hamdan-young-fan-love-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "haryana grandparents aged 75 and 80 go skydiving in thailand telling their grandson we are from india we are not",
+   "headline": "Haryana grandparents aged 75 and 80 go skydiving in Thailand, telling their grandson, “We are from India, we are not scared”",
+   "id": "story-2026-12-20-pm-haryana-grandparents-skydiving-thailand",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "diljit dosanjh brings a fans father on stage in kolkata and dances with him fulfilling a wish the family had",
+   "headline": "Diljit Dosanjh brings a fan’s father on stage in Kolkata and dances with him, fulfilling a wish the family had hoped for all month",
+   "id": "story-2026-12-20-pm-diljit-dosanjh-fan-father-kolkata-dance",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "an edmonton teens christmas tree covered in hot wheels goes viral and she plans to give the toy cars to",
+   "headline": "An Edmonton teen’s Christmas tree covered in Hot Wheels goes viral, and she plans to give the toy cars to kids at the Stollery",
+   "id": "story-2026-12-20-pm-edmonton-hot-wheels-christmas-tree-stollery",
+   "returning": false
+  },
+  {
+   "date": "2026-12-20",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "anaheim ducks at edmonton oilers uta",
+   "headline": "Anaheim Ducks at Edmonton Oilers",
+   "id": "story-2026-12-20-pm-oilers-next",
    "returning": false
   }
  ]

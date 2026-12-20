@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-20T06:31-06:00",
+ "updated": "2026-12-20T16:25-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1130,6 +1130,14 @@
    "first_used": "2026-12-20",
    "editions": [
     "2026-12-20-morning"
+   ]
+  },
+  {
+   "text": "What do you call a dinosaur that crashes his car? Tyrannosaurus wrecks.",
+   "normalized": "what do you call a dinosaur that crashes his car tyrannosaurus wrecks",
+   "first_used": "2026-12-20",
+   "editions": [
+    "2026-12-20-evening"
    ]
   }
  ],
@@ -2435,6 +2443,15 @@
    "first_used": "2026-12-20",
    "editions": [
     "2026-12-20-morning"
+   ]
+  },
+  {
+   "text": "Keep your face always toward the sunshine, and shadows will fall behind you.",
+   "attribution": "Walt Whitman",
+   "normalized": "keep your face always toward the sunshine and shadows will fall behind you",
+   "first_used": "2026-12-20",
+   "editions": [
+    "2026-12-20-evening"
    ]
   }
  ]
