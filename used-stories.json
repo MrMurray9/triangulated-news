@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-20T16:25-06:00",
+ "updated": "2026-12-21T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -15680,6 +15680,186 @@
    "topic": "edmonton oilers at columbus blue jackets dec 27",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-21-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "albertas police watchdog is called in after a video shows a grande prairie officer punching a man during a casino",
+   "headline": "Alberta’s police watchdog is called in after a video shows a Grande Prairie officer punching a man during a casino arrest",
+   "id": "story-2026-12-21-pm-grande-prairie-police-casino-arrest-video-asirt",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "fugitive former edmonton investment manager accused in a 10 million fraud is arrested at vancouvers airport and due in calgary",
+   "headline": "Fugitive former Edmonton investment manager accused in a $10-million fraud is arrested at Vancouver’s airport and due in Calgary court",
+   "id": "story-2026-12-21-pm-fugitive-edmonton-investment-manager-alexander-arrested-vancouver",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "remains found near a kingston prison are identified as mason jenkins the convicted murderer who walked away from collins bay",
+   "headline": "Remains found near a Kingston prison are identified as Mason Jenkins, the convicted murderer who walked away from Collins Bay in September",
+   "id": "story-2026-12-21-pm-collins-bay-escapee-mason-jenkins-remains-identified",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "six people including two youths are charged after peel police link a series of violent gta home invasions and carjackings",
+   "headline": "Six people, including two youths, are charged after Peel police link a series of violent GTA home invasions and carjackings",
+   "id": "story-2026-12-21-pm-peel-project-atlas-six-suspects-violent-robberies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "washington clears canada to buy 16 black hawk helicopters in a deal worth about us 1 3 billion reviving a",
+   "headline": "Washington clears Canada to buy 16 Black Hawk helicopters in a deal worth about US$1.3 billion, reviving a purchase paused by the trade war",
+   "id": "story-2026-12-21-pm-us-clears-black-hawk-helicopter-sale-canada",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "world",
+   "topic": "serbias former prime minister miloš vučević is arrested with eight others in a corruption sweep after octobers change of government",
+   "headline": "Serbia’s former prime minister Miloš Vučević is arrested with eight others in a corruption sweep after October’s change of government",
+   "id": "story-2026-12-21-pm-serbia-former-pm-vucevic-corruption-sweep",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "world",
+   "topic": "a gold mine shaft collapse in eastern sudan kills dozens with officials and witnesses putting the toll between 30 and",
+   "headline": "A gold mine shaft collapse in eastern Sudan kills dozens, with officials and witnesses putting the toll between 30 and 43",
+   "id": "story-2026-12-21-pm-sudan-kassala-gold-mine-collapse-dozens-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "world",
+   "topic": "mohamed mounir the egyptian singer who brought nubian music to the arab mainstream dies at 72 egyptian singer mohamed mounir",
+   "headline": "Mohamed Mounir, the Egyptian singer who brought Nubian music to the Arab mainstream, dies at 72",
+   "id": "story-2026-12-21-pm-egypt-singer-mohamed-mounir-nubian-music",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "business",
+   "topic": "capital one agrees to buy car shopping site cars com for about us 993 million in cash capital one said",
+   "headline": "Capital One agrees to buy car-shopping site Cars.com for about US$993 million in cash",
+   "id": "story-2026-12-21-pm-capital-one-agrees-buy-cars-com-993m",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "business",
+   "topic": "congress passes the first federal prediction market law banning contracts on terrorism assassinations death and war congress on monday passed",
+   "headline": "Congress passes the first federal prediction-market law, banning contracts on terrorism, assassinations, death and war",
+   "id": "story-2026-12-21-pm-congress-passes-death-bets-act-prediction-markets",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner nasa releases the last pictures from mars odyssey including gale crater two weeks after the 25 year mission",
+   "headline": "Science corner: NASA releases the last pictures from Mars Odyssey, including Gale Crater, two weeks after the 25-year mission ended",
+   "id": "story-2026-12-21-pm-nasa-mars-odyssey-final-images-released",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner starship flight 16 finally flies and spacex catches the booster for the first time in nearly two years",
+   "headline": "Science corner: Starship Flight 16 finally flies, and SpaceX catches the booster for the first time in nearly two years",
+   "id": "story-2026-12-21-pm-starship-flight-16-launches-booster-caught",
+   "returning": true
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openai opens voyager giving select partners such as amd shopify and epic games access to gpt ada an unreleased frontier",
+   "headline": "OpenAI opens Voyager, giving select partners such as AMD, Shopify and Epic Games access to GPT-Ada, an unreleased frontier model",
+   "id": "story-2026-12-21-pm-voyager-gpt-ada-partner-access",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "amazon opens its store to outside ai assistant instinct but keeps checkout on its own site amazon said monday it",
+   "headline": "Amazon opens its store to outside AI assistant Instinct, but keeps checkout on its own site",
+   "id": "story-2026-12-21-pm-amazon-instinct-ai-shopping-partnership",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "washington finishes a 331 0 vote to curb beijings access to advanced semiconductors and the bill heads to trumps desk",
+   "headline": "Washington finishes a 331-0 vote to curb Beijing’s access to advanced semiconductors, and the bill heads to Trump’s desk",
+   "id": "story-2026-12-21-pm-house-passes-ai-chip-export-controls-331-0",
+   "returning": true
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a meghalaya bride and groom skip the wedding car and ride home on a flower decked jcb and the video",
+   "headline": "A Meghalaya bride and groom skip the wedding car and ride home on a flower-decked JCB, and the video delights X",
+   "id": "story-2026-12-21-pm-meghalaya-newlyweds-decorated-jcb-wedding-ride-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "an 80 year old guatemalan firefighter dressed as santa rappels 50 metres down a bridge to bring gifts to more",
+   "headline": "An 80-year-old Guatemalan firefighter dressed as Santa rappels 50 metres down a bridge to bring gifts to more than 200 children",
+   "id": "story-2026-12-21-pm-guatemala-santa-rappels-bridge-gifts-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "pupils at a north yorkshire school surprise retiring dinner lady sue with a flashmob singing only sue and the facebook",
+   "headline": "Pupils at a North Yorkshire school surprise retiring dinner lady Sue with a flashmob singing “Only Sue,” and the Facebook video tops two million views",
+   "id": "story-2026-12-21-pm-yorkshire-school-only-sue-dinner-lady-sendoff-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "king 10 bursts into tears in a dallas courtroom when he learns his foster parents are adopting him just before",
+   "headline": "King, 10, bursts into tears in a Dallas courtroom when he learns his foster parents are adopting him, just before Christmas",
+   "id": "story-2026-12-21-pm-dallas-foster-boy-king-adoption-courtroom-surprise",
+   "returning": false
+  },
+  {
+   "date": "2026-12-21",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers are off until after christmas having won their last three games before",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-21-pm-oilers-next",
    "returning": false
   }
  ]
