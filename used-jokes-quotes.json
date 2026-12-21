@@ -1139,6 +1139,14 @@
    "editions": [
     "2026-12-20-evening"
    ]
+  },
+  {
+   "text": "Why don’t snowmen ever get into arguments? Because they’re always willing to chill out.",
+   "normalized": "why dont snowmen ever get into arguments because theyre always willing to chill out",
+   "first_used": "2026-12-21",
+   "editions": [
+    "2026-12-21-morning"
+   ]
   }
  ],
  "quotes": [
@@ -2452,6 +2460,15 @@
    "first_used": "2026-12-20",
    "editions": [
     "2026-12-20-evening"
+   ]
+  },
+  {
+   "text": "What good is the warmth of summer, without the cold of winter to give it sweetness.",
+   "attribution": "John Steinbeck, Travels with Charley: In Search of America (1962)",
+   "normalized": "what good is the warmth of summer without the cold of winter to give it sweetness",
+   "first_used": "2026-12-21",
+   "editions": [
+    "2026-12-21-morning"
    ]
   }
  ]
