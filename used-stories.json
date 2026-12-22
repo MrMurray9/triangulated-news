@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-22T06:24-06:00",
+ "updated": "2026-12-22T16:20-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16004,6 +16004,159 @@
    "topic": "edmonton oilers at columbus blue jackets there is no oilers hockey until after christmas when the schedule resumes edmonton opens",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-22-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "connor mcdavid and his wife lauren announce they are expecting their first child oilers captain connor mcdavid and his wife",
+   "headline": "Connor McDavid and his wife Lauren announce they are expecting their first child",
+   "id": "story-2026-12-22-pm-mcdavid-lauren-expecting-first-child",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "four people are dead and at least 19 hurt after 193 crashes on alberta roads during mondays snowstorm rcmp said",
+   "headline": "Four people are dead and at least 19 hurt after 193 crashes on Alberta roads during Monday’s snowstorm",
+   "id": "story-2026-12-22-pm-alberta-storm-four-dead-193-collisions",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "second degree murder charge laid against the 13 year old boy in the west edmonton shooting death of a 40",
+   "headline": "Second-degree murder charge laid against the 13-year-old boy in the west Edmonton shooting death of a 40-year-old woman",
+   "id": "story-2026-12-22-pm-west-edmonton-shooting-13-year-old-second-degree-murder-charge",
+   "returning": true
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "hamilton police hunt for a 42 year old man accused of punching an officer stealing his cruiser and crashing it",
+   "headline": "Hamilton police hunt for a 42-year-old man accused of punching an officer, stealing his cruiser and crashing it",
+   "id": "story-2026-12-22-pm-hamilton-officer-assaulted-cruiser-stolen-man-wanted",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "westjet encore flight attendants vote 99 4 per cent for a strike mandate over pay and unpaid work flight attendants",
+   "headline": "WestJet Encore flight attendants vote 99.4 per cent for a strike mandate over pay and unpaid work",
+   "id": "story-2026-12-22-pm-westjet-encore-flight-attendants-strike-mandate",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "surrey council cancels the planned 10 000 seat city centre arena that was to become the vancouver giants new home",
+   "headline": "Surrey council cancels the planned 10,000-seat City Centre arena that was to become the Vancouver Giants’ new home",
+   "id": "story-2026-12-22-pm-surrey-council-cancels-city-centre-arena",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "world",
+   "topic": "zelensky says ukraines own fp 7 ballistic missile scored its first 100 effective strike on a russian target president volodymyr",
+   "headline": "Zelensky says Ukraine’s own FP-7 ballistic missile scored its first “100% effective” strike on a Russian target",
+   "id": "story-2026-12-22-pm-ukraine-fp7-first-effective-hit-russian-target",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "world",
+   "topic": "u s military holds maritime and amphibious drills in the caribbean near cuba as talk of intervention grows the u",
+   "headline": "U.S. military holds maritime and amphibious drills in the Caribbean near Cuba as talk of intervention grows",
+   "id": "story-2026-12-22-pm-us-military-drills-caribbean-near-cuba",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "world",
+   "topic": "death toll from the explosives factory blasts near belgrade rises to 20 as the kremlin denies any russian role the",
+   "headline": "Death toll from the explosives factory blasts near Belgrade rises to 20 as the Kremlin denies any Russian role",
+   "id": "story-2026-12-22-pm-baric-explosives-plant-blasts-toll-20",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "business",
+   "topic": "frances safran agrees to buy u s gearbox maker triumph geared solutions for 570 million safran has agreed to acquire",
+   "headline": "France’s Safran agrees to buy U.S. gearbox maker Triumph Geared Solutions for $570 million",
+   "id": "story-2026-12-22-pm-safran-triumph-geared-solutions-570-million",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "business",
+   "topic": "airport workers rally at pearson trudeau calgary and vancouver airports against ottawas privatization plan airport workers and community groups protested",
+   "headline": "Airport workers rally at Pearson, Trudeau, Calgary and Vancouver airports against Ottawa’s privatization plan",
+   "id": "story-2026-12-22-pm-airport-workers-protest-privatization-four-airports",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner the brain treats a robotic third thumb almost like a real finger cambridge researchers find people can quickly",
+   "headline": "Science corner: the brain treats a robotic “Third Thumb” almost like a real finger, Cambridge researchers find",
+   "id": "story-2026-12-22-pm-cambridge-robotic-third-thumb-brain-adapts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openai says it is opening a toronto office and plans to grow its team in canada substantially openai announced tuesday",
+   "headline": "OpenAI says it is opening a Toronto office and plans to grow its team in Canada substantially",
+   "id": "story-2026-12-22-pm-openai-toronto-office-hiring",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "independent evaluator metr says anthropics ai agents could sabotage oversight without being caught the nonprofit evaluator metr said in a",
+   "headline": "Independent evaluator METR says Anthropic’s AI agents could sabotage oversight without being caught",
+   "id": "story-2026-12-22-pm-metr-embedded-evaluator-agents-oversight-assessment",
+   "returning": true
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "britains king charles joins idris elba for a deadpan take on the viral preparing for our netflix documentary trend then",
+   "headline": "Britain’s King Charles joins Idris Elba for a deadpan take on the viral “Preparing for our Netflix documentary” trend, then both burst out laughing",
+   "id": "story-2026-12-22-pm-charles-idris-elba-netflix-trend-instagram",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "piper edinburgh zoos baby pygmy hippo sniffs a christmas card from her big sister haggis the viral hippo of 2024",
+   "headline": "Piper, Edinburgh Zoo’s baby pygmy hippo, sniffs a Christmas card from her big sister Haggis, the viral hippo of 2024",
+   "id": "story-2026-12-22-pm-edinburgh-zoo-pygmy-hippo-piper-haggis-christmas-card",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers are on their holiday break and do not play again until sunday",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-22-pm-oilers-next",
    "returning": false
   }
  ]
