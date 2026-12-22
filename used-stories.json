@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-21T16:16-06:00",
+ "updated": "2026-12-22T06:24-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -15860,6 +15860,150 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers are off until after christmas having won their last three games before",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-21-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "a 13 year old is in custody after a 40 year old woman is shot and killed in a west",
+   "headline": "A 13-year-old is in custody after a 40-year-old woman is shot and killed in a west Edmonton home",
+   "id": "story-2026-12-22-am-west-edmonton-shooting-13-year-old-custody",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgarys new bearspaw south feeder main is in service replacing the pipe behind two major water breaks the city of",
+   "headline": "Calgary’s new Bearspaw South feeder main is in service, replacing the pipe behind two major water breaks",
+   "id": "story-2026-12-22-am-calgary-bearspaw-south-feeder-main-in-service",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "a woman is charged with first degree murder after a five year old dies in st constant south of montreal",
+   "headline": "A woman is charged with first-degree murder after a five-year-old dies in St-Constant, south of Montreal",
+   "id": "story-2026-12-22-am-st-constant-woman-charged-first-degree-murder-child",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "about 90 homes in aklavik n w t are still without power on the fifth day of an outage in",
+   "headline": "About 90 homes in Aklavik, N.W.T., are still without power on the fifth day of an outage in polar night",
+   "id": "story-2026-12-22-am-aklavik-power-outage-fifth-day-transformers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "world",
+   "topic": "un security council picks guyanas catherine pollard as caretaker secretary general after failing to agree on a successor the un",
+   "headline": "UN Security Council picks Guyana’s Catherine Pollard as caretaker secretary-general after failing to agree on a successor",
+   "id": "story-2026-12-22-am-un-security-council-pollard-caretaker-secretary-general",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "world",
+   "topic": "iran says it fired missiles at a u s patriot system at kuwaits ali al salem air base and kuwait",
+   "headline": "Iran says it fired missiles at a U.S. Patriot system at Kuwait’s Ali Al Salem air base, and Kuwait reports intercepting missiles and drones",
+   "id": "story-2026-12-22-am-iran-claims-missile-strike-kuwait-ali-al-salem",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "world",
+   "topic": "buffalo supermarket shooter is convicted on all 27 federal counts including hate crimes and could face the death penalty a",
+   "headline": "Buffalo supermarket shooter is convicted on all 27 federal counts, including hate crimes, and could face the death penalty",
+   "id": "story-2026-12-22-am-buffalo-shooter-convicted-federal-hate-crimes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "business",
+   "topic": "trane technologies strikes a 6 75 billion deal for baltimore aircoil to expand in data centre cooling trane technologies said",
+   "headline": "Trane Technologies strikes a $6.75-billion deal for Baltimore Aircoil to expand in data-centre cooling",
+   "id": "story-2026-12-22-am-trane-baltimore-aircoil-6-75-billion-deal",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "business",
+   "topic": "sap enters exclusive talks to acquire ai planning startup pigment with a source putting the price at 3 billion sap",
+   "headline": "SAP enters exclusive talks to acquire AI planning startup Pigment, with a source putting the price at $3 billion",
+   "id": "story-2026-12-22-am-sap-exclusive-talks-acquire-pigment",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a 150 square metre pebble mosaic is unearthed at mieza where aristotle is believed to have taught alexander",
+   "headline": "Science corner: a 150-square-metre pebble mosaic is unearthed at Mieza, where Aristotle is believed to have taught Alexander the Great",
+   "id": "story-2026-12-22-am-mieza-mosaic-aristotle-alexander-gymnasium",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner one of the space stations two cooling loops shuts down after a pump fault and nasa says the",
+   "headline": "Science corner: one of the space station’s two cooling loops shuts down after a pump fault, and NASA says the crew is safe",
+   "id": "story-2026-12-22-am-iss-cooling-loop-b-shutdown-pump",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "ai data firm micro1 is acquiring coding agent startup openhands in a deal worth more than 100 million micro1 which",
+   "headline": "AI data firm micro1 is acquiring coding-agent startup OpenHands in a deal worth more than $100 million",
+   "id": "story-2026-12-22-am-micro1-acquires-openhands-100-million",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic releases claude opus 5 6 and sonnet 5 6 at unchanged prices with sonnet becoming the default for free",
+   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with Sonnet becoming the default for free users",
+   "id": "story-2026-12-22-am-anthropic-claude-opus-sonnet-5-6-launch",
+   "returning": true
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a polar bear chases a group into a building in resolute nunavut and paws at the glass door and the",
+   "headline": "A polar bear chases a group into a building in Resolute, Nunavut, and paws at the glass door, and the clip has X cracking Coca-Cola jokes",
+   "id": "story-2026-12-22-am-resolute-polar-bear-chases-group-into-building-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a facebook post advertising a welsh carol service turns rev robert moore of narberth into the internets hot priest the",
+   "headline": "A Facebook post advertising a Welsh carol service turns Rev. Robert Moore of Narberth into the internet’s “hot priest”",
+   "id": "story-2026-12-22-am-narberth-hot-priest-carol-service-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-22",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets there is no oilers hockey until after christmas when the schedule resumes edmonton opens",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-22-am-oilers-next",
    "returning": false
   }
  ]

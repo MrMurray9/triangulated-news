@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-21T16:16-06:00",
+ "updated": "2026-12-22T06:24-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1154,6 +1154,14 @@
    "first_used": "2026-12-21",
    "editions": [
     "2026-12-21-evening"
+   ]
+  },
+  {
+   "text": "What did the janitor say when he jumped out of the closet? Supplies!",
+   "normalized": "what did the janitor say when he jumped out of the closet supplies",
+   "first_used": "2026-12-22",
+   "editions": [
+    "2026-12-22-morning"
    ]
   }
  ],
@@ -2486,6 +2494,15 @@
    "first_used": "2026-12-21",
    "editions": [
     "2026-12-21-evening"
+   ]
+  },
+  {
+   "text": "The best time to plant a tree was 20 years ago. The second best time is now.",
+   "attribution": "Anonymous proverb",
+   "normalized": "the best time to plant a tree was 20 years ago the second best time is now",
+   "first_used": "2026-12-22",
+   "editions": [
+    "2026-12-22-morning"
    ]
   }
  ]
