@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-22T16:20-06:00",
+ "updated": "2026-12-23T06:26-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1170,6 +1170,14 @@
    "first_used": "2026-12-22",
    "editions": [
     "2026-12-22-evening"
+   ]
+  },
+  {
+   "text": "Why did the belt go to jail? For holding up a pair of pants.",
+   "normalized": "why did the belt go to jail for holding up a pair of pants",
+   "first_used": "2026-12-23",
+   "editions": [
+    "2026-12-23-morning"
    ]
   }
  ],
@@ -2520,6 +2528,15 @@
    "first_used": "2026-12-22",
    "editions": [
     "2026-12-22-evening"
+   ]
+  },
+  {
+   "text": "I think I have learned that the best way to lift one’s self up is to help someone else.",
+   "attribution": "Booker T. Washington, The Story of My Life and Work (1900)",
+   "normalized": "i think i have learned that the best way to lift ones self up is to help someone else",
+   "first_used": "2026-12-23",
+   "editions": [
+    "2026-12-23-morning"
    ]
   }
  ]

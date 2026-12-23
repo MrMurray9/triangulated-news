@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-22T16:20-06:00",
+ "updated": "2026-12-23T06:26-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16157,6 +16157,168 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers are on their holiday break and do not play again until sunday",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-22-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta courts land titles and traffic ticket payments are disrupted as government systems go offline after the cyberattack several alberta",
+   "headline": "Alberta courts, land titles and traffic-ticket payments are disrupted as government systems go offline after the cyberattack",
+   "id": "story-2026-12-23-am-alberta-government-systems-offline-cyberattack-upgrades",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary police warn scammers used an ai generated voice of chief katie mclellan to talk a victim into sending cryptocurrency",
+   "headline": "Calgary police warn scammers used an AI-generated voice of Chief Katie McLellan to talk a victim into sending cryptocurrency",
+   "id": "story-2026-12-23-am-calgary-police-chief-ai-voice-scam",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "gale forces bc ferries to scrap several wednesday sailings on the tsawwassen swartz bay and tsawwassen duke point routes bc",
+   "headline": "Gale forces BC Ferries to scrap several Wednesday sailings on the Tsawwassen–Swartz Bay and Tsawwassen–Duke Point routes",
+   "id": "story-2026-12-23-am-bc-ferries-gale-dec-23-sailings",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "dangerous social media challenges are linked to at least 45 deaths and 142 injuries among young people a mcgill study",
+   "headline": "Dangerous social media challenges are linked to at least 45 deaths and 142 injuries among young people, a McGill study finds",
+   "id": "story-2026-12-23-am-mcgill-study-social-media-challenges-45-deaths",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "world",
+   "topic": "clint eastwood the star of dirty harry and oscar winning director of unforgiven dies at 96 clint eastwood the actor",
+   "headline": "Clint Eastwood, the star of “Dirty Harry” and Oscar-winning director of “Unforgiven,” dies at 96",
+   "id": "story-2026-12-23-am-clint-eastwood-dies-96",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "world",
+   "topic": "pakistani air raids kill at least 12 in afghanistans paktika province the taliban says while pakistan says it killed 19",
+   "headline": "Pakistani air raids kill at least 12 in Afghanistan’s Paktika province, the Taliban says, while Pakistan says it killed 19 fighters",
+   "id": "story-2026-12-23-am-pakistan-airstrikes-afghanistan-paktika",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "world",
+   "topic": "hezbollah supporters block main roads across beirut bringing traffic to a near standstill after a christmas tree is set ablaze",
+   "headline": "Hezbollah supporters block main roads across Beirut, bringing traffic to a near standstill, after a Christmas tree is set ablaze",
+   "id": "story-2026-12-23-am-hezbollah-supporters-block-beirut-roads",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "world",
+   "topic": "germany arrests two latvian men suspected of plotting to firebomb a drone parts company that supplies ukraine police in germany",
+   "headline": "Germany arrests two Latvian men suspected of plotting to firebomb a drone-parts company that supplies Ukraine",
+   "id": "story-2026-12-23-am-germany-arrests-latvians-drone-parts-arson-plot",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "business",
+   "topic": "brookfield sells a 65 per cent stake in pennsylvania hydropower plants that supply google valuing the portfolio at about us",
+   "headline": "Brookfield sells a 65 per cent stake in Pennsylvania hydropower plants that supply Google, valuing the portfolio at about US$3.4 billion",
+   "id": "story-2026-12-23-am-brookfield-sells-pennsylvania-hydropower-google-stake",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "business",
+   "topic": "brookfield infrastructure agrees to sell its australian rail business arc infrastructure to western australia for a 3 1 billion brookfield",
+   "headline": "Brookfield Infrastructure agrees to sell its Australian rail business Arc Infrastructure to Western Australia for A$3.1 billion",
+   "id": "story-2026-12-23-am-brookfield-infrastructure-sells-arc-western-australia",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a molecule that can lead to amino acids and dna bases has been detected in the atmosphere of",
+   "headline": "Science corner: a molecule that can lead to amino acids and DNA bases has been detected in the atmosphere of Saturn’s moon Titan",
+   "id": "story-2026-12-23-am-titan-methanimine-alma-prebiotic",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner tonights cold moon is the closest full moon since january 2018 a christmas eve supermoon the december full",
+   "headline": "Science corner: tonight’s Cold Moon is the closest full moon since January 2018, a Christmas Eve supermoon",
+   "id": "story-2026-12-23-am-christmas-eve-supermoon-closest-since-2018",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "ottawa adds up to 200m in new funding for the second phase of its quantum champions program the federal government",
+   "headline": "Ottawa adds up to $200M in new funding for the second phase of its Quantum Champions Program",
+   "id": "story-2026-12-23-am-ottawa-200m-quantum-champions-phase-two",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "a poisoned release of the popular pymilvus ai database toolkit carried a credential stealer but a coding bug stopped it",
+   "headline": "A poisoned release of the popular PyMilvus AI database toolkit carried a credential stealer, but a coding bug stopped it from sending data out",
+   "id": "story-2026-12-23-am-pymilvus-poisoned-release-ai-credentials",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "an nypd detective who jumped into the freezing harlem river to save a 6 year old girl says he went",
+   "headline": "An NYPD detective who jumped into the freezing Harlem River to save a 6-year-old girl says he “went into dad mode”",
+   "id": "story-2026-12-23-am-nypd-detective-harlem-river-rescue-dad-mode",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "air force sgt michael geist walks onto his sons basketball court in michigan surprising them with an early christmas homecoming",
+   "headline": "Air Force Sgt. Michael Geist walks onto his sons’ basketball court in Michigan, surprising them with an early Christmas homecoming",
+   "id": "story-2026-12-23-am-air-force-sergeant-geist-sons-basketball-surprise",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a ridiculously tiny weasel pursues a michigan man around his yard and the security camera clip is viral again a",
+   "headline": "A ridiculously tiny weasel pursues a Michigan man around his yard, and the security camera clip is viral again",
+   "id": "story-2026-12-23-am-michigan-tiny-weasel-pursues-man-viral",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets after the christmas break the oilers return to action on sunday dec 27 visiting",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-23-am-oilers-next",
    "returning": false
   }
  ]
