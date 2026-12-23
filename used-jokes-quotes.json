@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-23T06:26-06:00",
+ "updated": "2026-12-23T16:18-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1178,6 +1178,14 @@
    "first_used": "2026-12-23",
    "editions": [
     "2026-12-23-morning"
+   ]
+  },
+  {
+   "text": "Why was the snowman looking through a bag of carrots? He was picking his nose.",
+   "normalized": "why was the snowman looking through a bag of carrots he was picking his nose",
+   "first_used": "2026-12-23",
+   "editions": [
+    "2026-12-23-evening"
    ]
   }
  ],
@@ -2537,6 +2545,15 @@
    "first_used": "2026-12-23",
    "editions": [
     "2026-12-23-morning"
+   ]
+  },
+  {
+   "text": "No act of kindness, no matter how small, is ever wasted.",
+   "attribution": "Aesop, “The Lion and the Mouse” (as given in Bartlett’s Familiar Quotations)",
+   "normalized": "no act of kindness no matter how small is ever wasted",
+   "first_used": "2026-12-23",
+   "editions": [
+    "2026-12-23-evening"
    ]
   }
  ]

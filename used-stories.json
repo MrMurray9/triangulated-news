@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-23T06:26-06:00",
+ "updated": "2026-12-23T16:18-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16319,6 +16319,168 @@
    "topic": "edmonton oilers at columbus blue jackets after the christmas break the oilers return to action on sunday dec 27 visiting",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-23-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "three mounties were hurt when a vehicle struck them in wabasca and police are hunting for a 25 year old",
+   "headline": "Three Mounties were hurt when a vehicle struck them in Wabasca, and police are hunting for a 25-year-old man facing 18 charges",
+   "id": "story-2026-12-23-pm-wabasca-three-mounties-hurt-struck-vehicle-search",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "rcmp arrest six people and recover stolen vehicles drugs and a firearm in an enforcement sweep around bashaw the rcmps",
+   "headline": "RCMP arrest six people and recover stolen vehicles, drugs and a firearm in an enforcement sweep around Bashaw",
+   "id": "story-2026-12-23-pm-bashaw-rcmp-six-arrests-stolen-vehicles",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "canada will summon russias ambassador after a drone strike damaged a kyiv building that houses the canadian ambassadors residence a",
+   "headline": "Canada will summon Russia’s ambassador after a drone strike damaged a Kyiv building that houses the Canadian ambassador’s residence",
+   "id": "story-2026-12-23-pm-russian-drone-canadian-diplomatic-building-kyiv-ambassador-summoned",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "quebec says cities cannot display menorahs on municipal buildings under its secularism law and several montreal area mayors push back",
+   "headline": "Quebec says cities cannot display menorahs on municipal buildings under its secularism law, and several Montreal-area mayors push back",
+   "id": "story-2026-12-23-pm-quebec-menorahs-municipal-buildings-secularism-law",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ottawa pushes the ban on b c open net salmon farms back to 2034 and drops its closed containment requirement",
+   "headline": "Ottawa pushes the ban on B.C. open-net salmon farms back to 2034 and drops its closed-containment requirement",
+   "id": "story-2026-12-23-pm-bc-open-net-salmon-farms-2034-closed-containment-dropped",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "world",
+   "topic": "a finnish fighter jet shoots down a suspected drone or missile over central finland after it crossed in from the",
+   "headline": "A Finnish fighter jet shoots down a suspected drone or missile over central Finland after it crossed in from the east",
+   "id": "story-2026-12-23-pm-finland-fighter-jet-shoots-down-unmanned-aircraft-central-finland",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "world",
+   "topic": "spacex says it slowed starlink over ukraine in october because kyivs forces were using it for unauthorized aerial operations spacex",
+   "headline": "SpaceX says it slowed Starlink over Ukraine in October because Kyiv’s forces were using it for unauthorized aerial operations",
+   "id": "story-2026-12-23-pm-spacex-starlink-kyiv-speed-limits-unauthorized-use",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "world",
+   "topic": "deaths from a mudslide that swept away buses in southeastern peru rise to 54 with 60 people still missing the",
+   "headline": "Deaths from a mudslide that swept away buses in southeastern Peru rise to 54, with 60 people still missing",
+   "id": "story-2026-12-23-pm-peru-san-gaban-mudslide-deaths-54-missing-60",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "business",
+   "topic": "some canadian bank branches run short of cash as customers follow ottawas advice to keep emergency money on hand some",
+   "headline": "Some Canadian bank branches run short of cash as customers follow Ottawa’s advice to keep emergency money on hand",
+   "id": "story-2026-12-23-pm-canadian-bank-branches-short-cash-federal-cyberattack-advice",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "business",
+   "topic": "palo alto networks agrees to buy israeli ai security startup terra security in a deal reported at about us 550m",
+   "headline": "Palo Alto Networks agrees to buy Israeli AI security startup Terra Security in a deal reported at about US$550M",
+   "id": "story-2026-12-23-pm-palo-alto-networks-acquire-terra-security-reported-550m",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "business",
+   "topic": "china is weighing broader rare earth export curbs possibly an outright ban in response to a u s bill targeting",
+   "headline": "China is weighing broader rare earth export curbs, possibly an outright ban, in response to a U.S. bill targeting its access to advanced chips, sources say",
+   "id": "story-2026-12-23-pm-china-weighs-rare-earth-export-curbs-us-chip-bill",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner after 5 112 martian days nasas curiosity rover becomes the longest operating mission on the surface of mars",
+   "headline": "Science corner: after 5,112 Martian days, NASA’s Curiosity rover becomes the longest-operating mission on the surface of Mars",
+   "id": "story-2026-12-23-pm-curiosity-rover-longest-operating-mars-surface-mission",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner a sealed 3 200 year old tomb at saqqara holds the pink granite coffins of ramesses iis queen",
+   "headline": "Science corner: a sealed 3,200-year-old tomb at Saqqara holds the pink-granite coffins of Ramesses II’s queen Isetnofret and their son Khaemwaset",
+   "id": "story-2026-12-23-pm-saqqara-tomb-ramesses-ii-queen-isetnofret-prince-khaemwaset",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "toronto startup autoinference raises c 8 million and launches tokcan a canadian hosted ai service that promises not to keep",
+   "headline": "Toronto startup AutoInference raises C$8 million and launches TokCAN, a Canadian-hosted AI service that promises not to keep customers’ prompts",
+   "id": "story-2026-12-23-pm-autoinference-tokcan-canadian-token-factory",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "senator richard blumenthal warns meta google openai and spacex not to retaliate against ai whistleblowers u s senator richard blumenthal",
+   "headline": "Senator Richard Blumenthal warns Meta, Google, OpenAI and SpaceX not to retaliate against AI whistleblowers",
+   "id": "story-2026-12-23-pm-blumenthal-warns-meta-google-ai-labs-whistleblower-retaliation",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "airtels customer care account asks prime minister narendra modi to please share your number and the deleted reply becomes meme",
+   "headline": "Airtel’s customer care account asks Prime Minister Narendra Modi to “please share your number,” and the deleted reply becomes meme fodder on X",
+   "id": "story-2026-12-23-pm-airtel-cares-asks-pm-modi-share-mobile-number-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "memphis judge javier bailey ii 35 fights back tears as he frees andrew hayes after nearly 20 years in prison",
+   "headline": "Memphis judge Javier Bailey II, 35, fights back tears as he frees Andrew Hayes after nearly 20 years in prison for a murder he did not commit",
+   "id": "story-2026-12-23-pm-memphis-judge-javier-bailey-emotional-speech-andrew-hayes-freed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-23",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers are on their christmas break and next play on sunday dec 27",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-23-pm-oilers-next",
    "returning": false
   }
  ]
