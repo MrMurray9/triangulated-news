@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-24T06:23-06:00",
+ "updated": "2026-12-24T16:24-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16661,6 +16661,150 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers remain on their christmas break their next game is sunday dec 27",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-24-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "arrest at toronto pearson ends a two year search for the driver accused of killing 13 year old edmonton cyclist",
+   "headline": "Arrest at Toronto Pearson ends a two-year search for the driver accused of killing 13-year-old Edmonton cyclist Adam “AJ” Edhi in Mill Woods in 2024",
+   "id": "story-2026-12-24-pm-toronto-pearson-custody-2024-mill-woods-cyclist-death",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta sets out guidance for treating oilsands tailings water before any future release while downstream first nations warn about the",
+   "headline": "Alberta sets out guidance for treating oilsands tailings water before any future release, while downstream First Nations warn about the Athabasca River",
+   "id": "story-2026-12-24-pm-alberta-guidance-treating-releasing-oilsands-tailings-water",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "an air canada boeing 777 clips a parked air new zealand jet while pushing back at vancouver airport cancelling flights",
+   "headline": "An Air Canada Boeing 777 clips a parked Air New Zealand jet while pushing back at Vancouver airport, cancelling flights to London and Auckland",
+   "id": "story-2026-12-24-pm-air-canada-777-wingtip-air-new-zealand-vancouver",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ikea canada warns customers who reviewed products in 2024 or earlier that names emails and order details may have been",
+   "headline": "IKEA Canada warns customers who reviewed products in 2024 or earlier that names, emails and order details may have been exposed in a breach at its reviews provider",
+   "id": "story-2026-12-24-pm-ikea-canada-data-breach-yotpo-product-reviews",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "world",
+   "topic": "days of flooding and landslides kill at least 115 people in kinshasa 81 of them since wednesday flooding caused by",
+   "headline": "Days of flooding and landslides kill at least 115 people in Kinshasa, 81 of them since Wednesday",
+   "id": "story-2026-12-24-pm-kinshasa-floods-115-dead",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "world",
+   "topic": "five workers unaccounted for and more than 1 000 villagers evacuated after an explosion at a chemical plant in chinas",
+   "headline": "Five workers unaccounted for and more than 1,000 villagers evacuated after an explosion at a chemical plant in China’s Shanxi province",
+   "id": "story-2026-12-24-pm-shanxi-chemical-plant-explosion-five-unaccounted",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "world",
+   "topic": "sixty four people are now confirmed dead in perus san gabán disaster prosecutor emil mamani says three more than reported",
+   "headline": "Sixty-four people are now confirmed dead in Peru’s San Gabán disaster, prosecutor Emil Mamani says, three more than reported this morning",
+   "id": "story-2026-12-24-pm-peru-san-gaban-landslide-death-toll-64",
+   "returning": true
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "business",
+   "topic": "conagra agrees to sell its canadian tomato business including the dresden ont plant and its roughly 150 jobs to highbury",
+   "headline": "Conagra agrees to sell its Canadian tomato business, including the Dresden, Ont., plant and its roughly 150 jobs, to Highbury Canco",
+   "id": "story-2026-12-24-pm-conagra-sells-canadian-tomato-business-highbury-canco-dresden",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "business",
+   "topic": "arnault family offers 426 a share for the remaining 2 44 of christian dior as it tightens its grip on",
+   "headline": "Arnault family offers €426 a share for the remaining 2.44% of Christian Dior as it tightens its grip on LVMH",
+   "id": "story-2026-12-24-pm-arnault-family-tender-offer-christian-dior-426-euros",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "science",
+   "topic": "a stuck clamp stalls canadas joshua kutryk and nasas anil menon on a christmas eve spacewalk to begin replacing a",
+   "headline": "A stuck clamp stalls Canada’s Joshua Kutryk and NASA’s Anil Menon on a Christmas Eve spacewalk to begin replacing a failed space station cooling pump",
+   "id": "story-2026-12-24-pm-christmas-eve-spacewalk-kutryk-menon-stuck-coolant-connector",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "science",
+   "topic": "white tailed deer glow under ultraviolet light with tails hind legs and toe glands shining brightest university of georgia researchers",
+   "headline": "White-tailed deer glow under ultraviolet light, with tails, hind legs and toe glands shining brightest, University of Georgia researchers find",
+   "id": "story-2026-12-24-pm-white-tailed-deer-glow-ultraviolet-light",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "research in science finds ai chatbots gave safe medical advice 96 of the time at first then dropped it in",
+   "headline": "Research in Science finds AI chatbots gave safe medical advice 96% of the time at first, then dropped it in 83% of conversations when users pushed back",
+   "id": "story-2026-12-24-pm-chatbots-abandon-safe-medical-advice-pushback",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "sam altman calls this an urgent moment for ai and renews his pitch for a federal agency that could cap",
+   "headline": "Sam Altman calls this “an urgent moment for AI” and renews his pitch for a federal agency that could cap how smart advanced AI becomes",
+   "id": "story-2026-12-24-pm-sam-altman-proposes-federal-ai-agency-capability-limits",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a humanoid robot named syoma drops its snow shovel and walks away from the job outside a store in saratov",
+   "headline": "A humanoid robot named Syoma drops its snow shovel and walks away from the job outside a store in Saratov, Russia, and the clip spreads on X",
+   "id": "story-2026-12-24-pm-syoma-humanoid-robot-drops-snow-shovel-saratov-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a 6 foot 4 teen stays seated at a kansas city chiefs game whenever the 5 foot 4 woman behind",
+   "headline": "A 6-foot-4 teen stays seated at a Kansas City Chiefs game whenever the 5-foot-4 woman behind him is sitting, and a pastor’s Facebook post about it reaches more than a million people",
+   "id": "story-2026-12-24-pm-hudson-brimer-chiefs-game-courtesy-julie-porter-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets edmonton is still on its christmas break tonight the oilers return to action sunday",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-24-pm-oilers-next",
    "returning": false
   }
  ]

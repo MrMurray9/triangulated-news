@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-24T06:23-06:00",
+ "updated": "2026-12-24T16:24-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1194,6 +1194,14 @@
    "first_used": "2026-12-24",
    "editions": [
     "2026-12-24-morning"
+   ]
+  },
+  {
+   "text": "What did the buffalo say to his son when he left for school? Bison.",
+   "normalized": "what did the buffalo say to his son when he left for school bison",
+   "first_used": "2026-12-24",
+   "editions": [
+    "2026-12-24-evening"
    ]
   }
  ],
@@ -2571,6 +2579,15 @@
    "first_used": "2026-12-24",
    "editions": [
     "2026-12-24-morning"
+   ]
+  },
+  {
+   "text": "In this life we cannot do great things. We can only do small things with great love.",
+   "attribution": "Mother Teresa, as collected in Catholic Online’s Mother Teresa quotes",
+   "normalized": "in this life we cannot do great things we can only do small things with great love",
+   "first_used": "2026-12-24",
+   "editions": [
+    "2026-12-24-evening"
    ]
   }
  ]
