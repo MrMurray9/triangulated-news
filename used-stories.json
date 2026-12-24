@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-23T16:18-06:00",
+ "updated": "2026-12-24T06:23-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16481,6 +16481,186 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers are on their christmas break and next play on sunday dec 27",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-23-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "avalanche canada issues a special warning for the rockies and b c interior through dec 28 as holiday backcountry crowds",
+   "headline": "Avalanche Canada issues a special warning for the Rockies and B.C. Interior through Dec. 28 as holiday backcountry crowds build",
+   "id": "story-2026-12-24-am-avalanche-canada-special-warning-rockies-dec-28",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "a hit and run in northeast calgary leads to an assault on an officer and the seizure of muskets other",
+   "headline": "A hit-and-run in northeast Calgary leads to an assault on an officer and the seizure of muskets, other guns and knives",
+   "id": "story-2026-12-24-am-calgary-hit-and-run-muskets-firearms-seized-sargsyan",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "a 68 year old man is charged after a senior was pushed to the ground and sexually assaulted outside a",
+   "headline": "A 68-year-old man is charged after a senior was pushed to the ground and sexually assaulted outside a south Edmonton strip mall",
+   "id": "story-2026-12-24-am-edmonton-senior-sexual-assault-nadeau-charged",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "no one is hurt after an suv crashes through the front windows of a longueuil daycare when the driver has",
+   "headline": "No one is hurt after an SUV crashes through the front windows of a Longueuil daycare when the driver has a medical emergency",
+   "id": "story-2026-12-24-am-longueuil-daycare-suv-crash-no-injuries",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "b c rejects a cowichan proposal that would let richmond property owners in the title area sell only to the",
+   "headline": "B.C. rejects a Cowichan proposal that would let Richmond property owners in the title area sell only to the Crown during the appeal",
+   "id": "story-2026-12-24-am-cowichan-richmond-crown-only-sales-bc-rejects",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "canadas first long covid guidelines put preventing infection first through vaccines masks and cleaner indoor air a new canadian guideline",
+   "headline": "Canada’s first long COVID guidelines put preventing infection first, through vaccines, masks and cleaner indoor air",
+   "id": "story-2026-12-24-am-canada-long-covid-guidelines-prevention-first",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "world",
+   "topic": "zelenskyy asks to stretch the christmas ceasefires into a full two weeks as a u s brokered truce with russia",
+   "headline": "Zelenskyy asks to stretch the Christmas ceasefires into a full two weeks as a U.S.-brokered truce with Russia begins and Moscow alleges violations",
+   "id": "story-2026-12-24-am-ukraine-christmas-ceasefire-zelensky-two-week-extension",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "world",
+   "topic": "ousted bangladesh leader sheikh hasina plans to return from exile in india on saturday by land her aide says despite",
+   "headline": "Ousted Bangladesh leader Sheikh Hasina plans to return from exile in India on Saturday by land, her aide says, despite a death sentence",
+   "id": "story-2026-12-24-am-hasina-plans-return-bangladesh-saturday-land-border",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "world",
+   "topic": "death toll from the san gabán mudslide in southeastern peru climbs to 61 with 60 still missing the death toll",
+   "headline": "Death toll from the San Gabán mudslide in southeastern Peru climbs to 61, with 60 still missing",
+   "id": "story-2026-12-24-am-peru-san-gaban-mudslide-death-toll-61",
+   "returning": true
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "business",
+   "topic": "the u s and china extend their trade truce by six months to july 10 2027 washington says the united",
+   "headline": "The U.S. and China extend their trade truce by six months, to July 10, 2027, Washington says",
+   "id": "story-2026-12-24-am-us-trade-truce-extended-six-months-july-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "business",
+   "topic": "mda space adopts a poison pill two months after czech defence group csg became its largest shareholder mda space has",
+   "headline": "MDA Space adopts a “poison pill” two months after Czech defence group CSG became its largest shareholder",
+   "id": "story-2026-12-24-am-mda-space-poison-pill-csg-largest-shareholder",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "business",
+   "topic": "tesla delivers its first cybercab to a private customer even as u s regulators investigate the steering wheel free robotaxi",
+   "headline": "Tesla delivers its first Cybercab to a private customer, even as U.S. regulators investigate the steering-wheel-free robotaxi",
+   "id": "story-2026-12-24-am-tesla-first-cybercab-private-customer-austin",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner 100 newly catalogued gravitational wave signals lift the cosmic tally to 490 including oddly spinning black holes astronomers",
+   "headline": "Science corner: 100 newly catalogued gravitational-wave signals lift the cosmic tally to 490, including oddly spinning black holes",
+   "id": "story-2026-12-24-am-ligo-virgo-kagra-100-new-gravitational-waves-490",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner skin cells from neon tetra fish a common aquarium species can be coaxed to emit laser light cells",
+   "headline": "Science corner: skin cells from neon tetra fish, a common aquarium species, can be coaxed to emit laser light",
+   "id": "story-2026-12-24-am-neon-tetra-fish-cells-tiny-lasers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "cohere completes its merger with germanys aleph alpha creating a transatlantic sovereign ai company headquartered in toronto and berlin canadian",
+   "headline": "Cohere completes its merger with Germany’s Aleph Alpha, creating a transatlantic “sovereign AI” company headquartered in Toronto and Berlin",
+   "id": "story-2026-12-24-am-cohere-completes-merger-aleph-alpha-sovereign-ai",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "ai tools put an estimated 128 000 fabricated citations into 2025 research papers a nature study finds research papers from",
+   "headline": "AI tools put an estimated 128,000 fabricated citations into 2025 research papers, a Nature study finds",
+   "id": "story-2026-12-24-am-ai-fake-citations-128000-2025-papers-nature-study",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "two bundled up children walk to kindergarten through 50 c cold in yakutsk siberia and the video draws amazed reactions",
+   "headline": "Two bundled-up children walk to kindergarten through −50°C cold in Yakutsk, Siberia, and the video draws amazed reactions on X",
+   "id": "story-2026-12-24-am-siberian-children-yakutsk-minus-50-kindergarten-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "an amazon driver spots a barbie dreamhouse through a box turns it sideways and asks a curious 5 year old",
+   "headline": "An Amazon driver spots a Barbie Dreamhouse through a box, turns it sideways and asks a curious 5-year-old to “go get Dad,” saving her Christmas surprise",
+   "id": "story-2026-12-24-am-amazon-driver-beverly-barbie-dreamhouse-facebook",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "german big wave surfer sebastian steudtner races a jet ski through towering nazaré waves to rescue fellow surfer kalani lattanzi",
+   "headline": "German big-wave surfer Sebastian Steudtner races a jet ski through towering Nazaré waves to rescue fellow surfer Kalani Lattanzi, and the 15-second clip tops 4.2 million views",
+   "id": "story-2026-12-24-am-nazare-steudtner-lattanzi-jet-ski-instagram",
+   "returning": false
+  },
+  {
+   "date": "2026-12-24",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers remain on their christmas break their next game is sunday dec 27",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-24-am-oilers-next",
    "returning": false
   }
  ]
