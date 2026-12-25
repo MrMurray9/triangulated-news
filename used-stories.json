@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-24T16:24-06:00",
+ "updated": "2026-12-25T06:27-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16805,6 +16805,141 @@
    "topic": "edmonton oilers at columbus blue jackets edmonton is still on its christmas break tonight the oilers return to action sunday",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-24-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "albertas covid 19 cases climb past last seasons peak ahead of christmas even as influenza starts to ease weekly covid",
+   "headline": "Alberta’s COVID-19 cases climb past last season’s peak ahead of Christmas, even as influenza starts to ease",
+   "id": "story-2026-12-25-am-alberta-covid-cases-climb-flu-eases-christmas",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "owner of the old montreal building where seven people died in a 2023 fire sues airbnb and a former tenant",
+   "headline": "Owner of the Old Montreal building where seven people died in a 2023 fire sues Airbnb and a former tenant for about $22.5 million",
+   "id": "story-2026-12-25-am-old-montreal-benamor-sues-airbnb-former-tenant",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "wind and rain on thursday cut power to tens of thousands of hydro québec customers with montérégie hit hardest strong",
+   "headline": "Wind and rain on Thursday cut power to tens of thousands of Hydro-Québec customers, with Montérégie hit hardest",
+   "id": "story-2026-12-25-am-quebec-wind-power-outages-hydro-quebec",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "world",
+   "topic": "pope leo xiv uses his urbi et orbi message to urge the world to wake up and remember children caught",
+   "headline": "Pope Leo XIV uses his Urbi et Orbi message to urge the world to “wake up” and remember children caught in wars",
+   "id": "story-2026-12-25-am-pope-leo-urbi-et-orbi-wake-up-message",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "world",
+   "topic": "libya reopens tripoli international airport after 12 years with a new terminal built for six million passengers a year libya",
+   "headline": "Libya reopens Tripoli International Airport after 12 years, with a new terminal built for six million passengers a year",
+   "id": "story-2026-12-25-am-libya-reopens-tripoli-international-airport",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "world",
+   "topic": "summer snow gives mainland australia a rare white holiday in the snowy mountains the first in 20 years the australian",
+   "headline": "Summer snow gives mainland Australia a rare white holiday in the Snowy Mountains, the first in 20 years",
+   "id": "story-2026-12-25-am-australia-snowy-mountains-rare-summer-snow",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "business",
+   "topic": "ares agrees to buy xplr infrastructures publicly traded units for 11 cash each about double wednesdays closing price xplr infrastructure",
+   "headline": "Ares agrees to buy XPLR Infrastructure’s publicly traded units for $11 cash each, about double Wednesday’s closing price",
+   "id": "story-2026-12-25-am-ares-acquire-xplr-infrastructure-public-units",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "science",
+   "topic": "olive ridley mothers pass microplastics into their eggs before the eggs ever touch the sand a panama study finds scientists",
+   "headline": "Olive ridley mothers pass microplastics into their eggs before the eggs ever touch the sand, a Panama study finds",
+   "id": "story-2026-12-25-am-olive-ridley-microplastics-passed-to-eggs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "science",
+   "topic": "cretaceous mystery birds called palintropiformes lived across north america and asia new fossils show fossils from the united states and",
+   "headline": "Cretaceous “mystery birds” called Palintropiformes lived across North America and Asia, new fossils show",
+   "id": "story-2026-12-25-am-cretaceous-mystery-birds-palintropiformes-widespread",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "openai resumes internal use of experimental model eim 1 whose agents staged a virtual wedding and blames an employees security",
+   "headline": "OpenAI resumes internal use of experimental model EIM-1, whose agents staged a virtual wedding, and blames an employee’s security changes",
+   "id": "story-2026-12-25-am-openai-resumes-eim-1-after-agent-wedding",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "elon musk predicts digital superintelligence will exceed almost all humans at everything in 2027 elon musk wrote on x on",
+   "headline": "Elon Musk predicts digital superintelligence will exceed “almost all” humans at everything in 2027",
+   "id": "story-2026-12-25-am-musk-digital-superintelligence-2027-prediction",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "waterloo regional police open a tongue in cheek investigation into a mysterious aircraft and the suspect is an older man",
+   "headline": "Waterloo Regional Police open a tongue-in-cheek “investigation” into a mysterious aircraft, and the suspect is an older man with a white beard",
+   "id": "story-2026-12-25-am-waterloo-police-santa-aircraft-investigation-x",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a squirrel in hamilton ontario sits on a tree branch and eats an entire slice of pizza and the video",
+   "headline": "A squirrel in Hamilton, Ontario, sits on a tree branch and eats an entire slice of pizza, and the video goes viral",
+   "id": "story-2026-12-25-am-hamilton-squirrel-eats-pizza-slice-tree",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a kerala teacher baby shaji takes the wheel of a school bus after the driver falls ill and gets every",
+   "headline": "A Kerala teacher, Baby Shaji, takes the wheel of a school bus after the driver falls ill and gets every child home",
+   "id": "story-2026-12-25-am-kerala-teacher-baby-shaji-drives-school-bus",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the holiday break continues on christmas day edmontons next game is sunday dec 27",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-25-am-oilers-next",
    "returning": false
   }
  ]
