@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-25T06:27-06:00",
+ "updated": "2026-12-25T16:26-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -16940,6 +16940,132 @@
    "topic": "edmonton oilers at columbus blue jackets the holiday break continues on christmas day edmontons next game is sunday dec 27",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-25-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "friends and family light candles at a vigil on dec 24 in okotoks for emma smith 18 and erika mandro",
+   "headline": "Friends and family light candles at a vigil on Dec. 24 in Okotoks for Emma Smith, 18, and Erika Mandro, 20",
+   "id": "story-2026-12-25-pm-okotoks-vigil-smith-mandro",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "a christmas day windstorm leaves tens of thousands without power in new brunswick and nova scotia a windstorm on christmas",
+   "headline": "A Christmas Day windstorm leaves tens of thousands without power in New Brunswick and Nova Scotia",
+   "id": "story-2026-12-25-pm-maritimes-windstorm-nb-ns-blackouts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "world",
+   "topic": "at least 19 people are killed in a christmas day stampede at a rice distribution in calabar nigeria police in",
+   "headline": "At least 19 people are killed in a Christmas Day stampede at a rice distribution in Calabar, Nigeria",
+   "id": "story-2026-12-25-pm-calabar-rice-stampede-19-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "world",
+   "topic": "king charles delivers his christmas message from highgrove for the first time and says technology must not eclipse humanity king",
+   "headline": "King Charles delivers his Christmas message from Highgrove for the first time and says technology must not “eclipse” humanity",
+   "id": "story-2026-12-25-pm-king-charles-highgrove-broadcast-humanity",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "world",
+   "topic": "sheikh hasinas return is now set for monday dec 28 through the benapole border crossing her party says the bangladesh",
+   "headline": "Sheikh Hasina’s return is now set for Monday, Dec. 28, through the Benapole border crossing, her party says",
+   "id": "story-2026-12-25-pm-hasina-return-moved-to-december-28-benapole",
+   "returning": true
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "business",
+   "topic": "ray ban maker essilorluxottica agrees to buy montreals new look vision group and its nearly 500 stores essilorluxottica the french",
+   "headline": "Ray-Ban maker EssilorLuxottica agrees to buy Montreal’s New Look Vision Group and its nearly 500 stores",
+   "id": "story-2026-12-25-pm-essilorluxottica-buys-new-look-vision-group",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "business",
+   "topic": "singapore is set to charge megaspeed international on monday over alleged criminal proceeds tied to diverted nvidia chips singapore based",
+   "headline": "Singapore is set to charge Megaspeed International on Monday over alleged criminal proceeds tied to diverted Nvidia chips",
+   "id": "story-2026-12-25-pm-singapore-megaspeed-charges-monday-chip-diversion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner nasas chandra telescope lights up a cosmic christmas tree of young stars in ngc 2264 nasa featured a",
+   "headline": "Science corner: NASA’s Chandra telescope lights up a cosmic Christmas tree of young stars in NGC 2264",
+   "id": "story-2026-12-25-pm-cosmic-tree-ngc-2264-chandra-xrays",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "science",
+   "topic": "sunday is the earliest retry for the stalled pump repair and joshua kutryk now holds canadas record for time outside",
+   "headline": "Sunday is the earliest retry for the stalled pump repair, and Joshua Kutryk now holds Canada’s record for time outside the station",
+   "id": "story-2026-12-25-pm-kutryk-spacewalk-moved-sunday-canadian-record",
+   "returning": true
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "south korea says a suspected ai assisted hack may have exposed data on about 860 000 travellers the personal information",
+   "headline": "South Korea says a suspected AI-assisted hack may have exposed data on about 860,000 travellers",
+   "id": "story-2026-12-25-pm-south-korea-customs-suspected-ai-hack-860000",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "open source projects have patched about 21 000 issues flagged by anthropics ai scanner but most reports remain unfixed anthropic",
+   "headline": "Open-source projects have patched about 21,000 issues flagged by Anthropic’s AI scanner, but most reports remain unfixed",
+   "id": "story-2026-12-25-pm-anthropic-oss-scanner-21000-issues-patched",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a blinkit delivery partner in manali stops his rounds puts an injured dog in his delivery bag and takes it",
+   "headline": "A Blinkit delivery partner in Manali stops his rounds, puts an injured dog in his delivery bag and takes it to a rescue centre",
+   "id": "story-2026-12-25-pm-blinkit-delivery-partner-rescues-injured-dog-manali",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "stone cold steve austin sings jingle bells with a cooking pot and a wooden spoon then spells out merry christmas",
+   "headline": "Stone Cold Steve Austin sings “Jingle Bells” with a cooking pot and a wooden spoon, then spells out “Merry Christmas”",
+   "id": "story-2026-12-25-pm-stone-cold-steve-austin-jingle-bells-pot-spoon",
+   "returning": false
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets christmas day is still a day off for the oilers they return to action",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-25-pm-oilers-next",
    "returning": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-25T06:27-06:00",
+ "updated": "2026-12-25T16:26-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1210,6 +1210,14 @@
    "first_used": "2026-12-25",
    "editions": [
     "2026-12-25-morning"
+   ]
+  },
+  {
+   "text": "What do you get when you cross a snowman and a vampire? Frostbite.",
+   "normalized": "what do you get when you cross a snowman and a vampire frostbite",
+   "first_used": "2026-12-25",
+   "editions": [
+    "2026-12-25-evening"
    ]
   }
  ],
@@ -2605,6 +2613,15 @@
    "first_used": "2026-12-25",
    "editions": [
     "2026-12-25-morning"
+   ]
+  },
+  {
+   "text": "The best and most beautiful things in the world cannot be seen nor even touched, but just felt in the heart.",
+   "attribution": "Helen Keller, The Story of My Life",
+   "normalized": "the best and most beautiful things in the world cannot be seen nor even touched but just felt in the heart",
+   "first_used": "2026-12-25",
+   "editions": [
+    "2026-12-25-evening"
    ]
   }
  ]
