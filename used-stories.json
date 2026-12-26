@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-25T16:26-06:00",
+ "updated": "2026-12-26T06:30-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -17066,6 +17066,123 @@
    "topic": "edmonton oilers at columbus blue jackets christmas day is still a day off for the oilers they return to action",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-25-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "retlaws candlelit church fills again as the nearly abandoned alberta village marks 34 years of christmas services once a year",
+   "headline": "Retlaw’s candlelit church fills again as the nearly abandoned Alberta village marks 34 years of Christmas services",
+   "id": "story-2026-12-26-am-retlaw-candlelight",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "coastal flooding warnings now cover haida gwaii metro vancouver and victoria as a boxing day storm meets high tides environment",
+   "headline": "Coastal flooding warnings now cover Haida Gwaii, Metro Vancouver and Victoria as a Boxing Day storm meets high tides",
+   "id": "story-2026-12-26-am-bc-coastal-flooding",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "world",
+   "topic": "christmas night fire at a retirement home in porto belo brazil kills at least 14 and injures eight at least",
+   "headline": "Christmas night fire at a retirement home in Porto Belo, Brazil, kills at least 14 and injures eight",
+   "id": "story-2026-12-26-am-brazil-care-home-fire",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "world",
+   "topic": "boko haram attack near lake chad kills 56 chadian soldiers and wounds 145 army says boko haram fighters killed 56",
+   "headline": "Boko Haram attack near Lake Chad kills 56 Chadian soldiers and wounds 145, army says",
+   "id": "story-2026-12-26-am-chad-boko-haram",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "world",
+   "topic": "u s navy ship uss hershel woody williams filmed 12 km off cuba as trump weighs military action cruise ship",
+   "headline": "U.S. Navy ship USS Hershel “Woody” Williams filmed 12 km off Cuba as Trump weighs military action",
+   "id": "story-2026-12-26-am-cuba-warship",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "world",
+   "topic": "russian missiles hit kyiv about an hour after the christmas ceasefire ends killing one and wounding 13 russia attacked kyiv",
+   "headline": "Russian missiles hit Kyiv about an hour after the Christmas ceasefire ends, killing one and wounding 13",
+   "id": "story-2026-12-26-am-kyiv-after-truce",
+   "returning": true
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "business",
+   "topic": "hellofresh says hackers used ai powered methods to access some customer information across its brands the hellofresh group said in",
+   "headline": "HelloFresh says hackers used AI-powered methods to access some customer information across its brands",
+   "id": "story-2026-12-26-am-hellofresh-breach",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner swiss researchers make wood glow green for years by letting a luminous fungus grow inside it at empa",
+   "headline": "Science corner: Swiss researchers make wood glow green for years by letting a luminous fungus grow inside it",
+   "id": "story-2026-12-26-am-glowing-wood",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "china says it will fast track rules letting ai companies train on data they obtained lawfully chinas national data administration",
+   "headline": "China says it will fast-track rules letting AI companies train on data they obtained lawfully",
+   "id": "story-2026-12-26-am-china-ai-data-rules",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "bundled up baghpat schoolgirl asks her district magistrate on a foggy morning to declare a school holiday a schoolgirl in",
+   "headline": "Bundled-up Baghpat schoolgirl asks her district magistrate on a foggy morning to declare a school holiday",
+   "id": "story-2026-12-26-am-baghpat-holiday",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "off duty american airlines captain turns down an empty row to help a tired texas mom and her two small",
+   "headline": "Off-duty American Airlines captain turns down an empty row to help a tired Texas mom and her two small children",
+   "id": "story-2026-12-26-am-pilot-helps-mom",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "aaradhya bachchan wins fans with a retro dance to jai jai shiv shankar at her schools annual day aaradhya bachchan",
+   "headline": "Aaradhya Bachchan wins fans with a retro dance to “Jai Jai Shiv Shankar” at her school’s annual day",
+   "id": "story-2026-12-26-am-aaradhya-dance",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers are off again today boxing day their holiday break ends tomorrow sunday",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-26-am-oilers-next",
    "returning": false
   }
  ]

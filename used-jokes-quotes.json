@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-25T16:26-06:00",
+ "updated": "2026-12-26T06:30-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1218,6 +1218,14 @@
    "first_used": "2026-12-25",
    "editions": [
     "2026-12-25-evening"
+   ]
+  },
+  {
+   "text": "Why did the music teacher go to jail? Because she got caught with the keys.",
+   "normalized": "why did the music teacher go to jail because she got caught with the keys",
+   "first_used": "2026-12-26",
+   "editions": [
+    "2026-12-26-morning"
    ]
   }
  ],
@@ -2622,6 +2630,15 @@
    "first_used": "2026-12-25",
    "editions": [
     "2026-12-25-evening"
+   ]
+  },
+  {
+   "text": "Adopt the pace of nature: her secret is patience.",
+   "attribution": "Ralph Waldo Emerson",
+   "normalized": "adopt the pace of nature her secret is patience",
+   "first_used": "2026-12-26",
+   "editions": [
+    "2026-12-26-morning"
    ]
   }
  ]
