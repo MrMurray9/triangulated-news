@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-26T06:30-06:00",
+ "updated": "2026-12-26T16:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -17183,6 +17183,204 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers are off again today boxing day their holiday break ends tomorrow sunday",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-26-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton homicide detectives take over after a man is found dead with visible injuries in wîhkwêntôwin on christmas morning edmonton",
+   "headline": "Edmonton homicide detectives take over after a man is found dead with visible injuries in Wîhkwêntôwin on Christmas morning",
+   "id": "story-2026-12-26-pm-edmonton-christmas-death",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "more than 680 000 in drugs and cellphones seized at drumheller institution bringing decembers two big hauls past 1 5",
+   "headline": "More than $680,000 in drugs and cellphones seized at Drumheller Institution, bringing December’s two big hauls past $1.5 million",
+   "id": "story-2026-12-26-pm-drumheller-contraband",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "rogers warns some internet and tv customers in ontario new brunswick and newfoundland and labrador that their personal data may",
+   "headline": "Rogers warns some internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador that their personal data may have been accessed",
+   "id": "story-2026-12-26-pm-rogers-cyber-incident",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "lotto max jackpot climbs to 90 million for only the second time ever after nobody wins the 85 million christmas",
+   "headline": "Lotto Max jackpot climbs to $90 million for only the second time ever after nobody wins the $85-million Christmas draw",
+   "id": "story-2026-12-26-pm-lotto-max-90-million",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "ten people including three children and two police officers go to hospital after smoke traps residents in a hamilton apartment",
+   "headline": "Ten people, including three children and two police officers, go to hospital after smoke traps residents in a Hamilton apartment fire",
+   "id": "story-2026-12-26-pm-hamilton-apartment-fire",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "about 15 000 b c hydro customers lose power and ferries are cancelled as the boxing day windstorm hits the",
+   "headline": "About 15,000 B.C. Hydro customers lose power and ferries are cancelled as the Boxing Day windstorm hits the coast",
+   "id": "story-2026-12-26-pm-bc-storm-outages-ferries",
+   "returning": true
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "world",
+   "topic": "israel says it targeted hezbollahs chief of staff bilal abu issa in a rare strike south of beirut israels military",
+   "headline": "Israel says it targeted Hezbollah’s chief of staff, Bilal Abu Issa, in a rare strike south of Beirut",
+   "id": "story-2026-12-26-pm-hezbollah-chief-of-staff-strike",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "world",
+   "topic": "floods and landslides in ecuadors esmeraldas province kill at least 17 as el niño rains continue at least 17 people",
+   "headline": "Floods and landslides in Ecuador’s Esmeraldas province kill at least 17 as El Niño rains continue",
+   "id": "story-2026-12-26-pm-ecuador-landslides",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "world",
+   "topic": "falling debris from an intercepted houthi missile kills two women and injures 24 in riyadh two women were killed and",
+   "headline": "Falling debris from an intercepted Houthi missile kills two women and injures 24 in Riyadh",
+   "id": "story-2026-12-26-pm-riyadh-missile-debris",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "world",
+   "topic": "iran declares australias navy a terrorist organization in retaliation for canberras listing of the revolutionary guards iran has designated the",
+   "headline": "Iran declares Australia’s navy a “terrorist organization” in retaliation for Canberra’s listing of the Revolutionary Guards",
+   "id": "story-2026-12-26-pm-iran-australian-navy",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "world",
+   "topic": "at least 3 000 kyiv apartment buildings are left without heating after russias post ceasefire strikes more than 3 000",
+   "headline": "At least 3,000 Kyiv apartment buildings are left without heating after Russia’s post-ceasefire strikes",
+   "id": "story-2026-12-26-pm-kyiv-heating-outages",
+   "returning": true
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "business",
+   "topic": "chinas cheap lab grown diamonds now up to 95 less than natural stones squeeze the global diamond trade china is",
+   "headline": "China’s cheap lab-grown diamonds, now up to 95% less than natural stones, squeeze the global diamond trade",
+   "id": "story-2026-12-26-pm-lab-grown-diamonds",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "business",
+   "topic": "new york extends its moratorium on large data centres through 2027 and orders them to cover their own energy costs",
+   "headline": "New York extends its moratorium on large data centres through 2027 and orders them to cover their own energy costs",
+   "id": "story-2026-12-26-pm-new-york-data-centers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner a brisk half hour walk changes breast milk for at least two hours boosting tiny bubble like messengers",
+   "headline": "Science corner: a brisk half-hour walk changes breast milk for at least two hours, boosting tiny bubble-like messengers, a small study finds",
+   "id": "story-2026-12-26-pm-breast-milk-exercise",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner the worlds first known all white giant panda spotted in 2019 has survived into adulthood at about nine",
+   "headline": "Science corner: the world’s first known all-white giant panda, spotted in 2019, has survived into adulthood at about nine years old",
+   "id": "story-2026-12-26-pm-white-panda-adulthood",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "sonys playstation privacy policy allows personal data to be used for ai training and there is no dedicated opt out",
+   "headline": "Sony’s PlayStation privacy policy allows personal data to be used for AI training, and there is no dedicated opt-out",
+   "id": "story-2026-12-26-pm-playstation-ai-training",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "springer nature takes nature springerlink and its submission system offline while it investigates a cybersecurity incident springer nature the worlds",
+   "headline": "Springer Nature takes Nature, SpringerLink and its submission system offline while it investigates a cybersecurity incident",
+   "id": "story-2026-12-26-pm-springer-nature-cyber",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "seven foot six tacko fall palms kevin harts head like a basketball courtside before the 76ers lakers christmas game before",
+   "headline": "Seven-foot-six Tacko Fall palms Kevin Hart’s head like a basketball courtside before the 76ers-Lakers Christmas game",
+   "id": "story-2026-12-26-pm-tacko-fall-kevin-hart",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "glasscamera a free iphone app that mimics classic film cameras and was coded entirely by ai goes viral over christmas",
+   "headline": "GlassCamera, a free iPhone app that mimics classic film cameras and was coded entirely by AI, goes viral over Christmas",
+   "id": "story-2026-12-26-pm-glasscamera-app",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "united worker buys a tank and cares for a college students pet betta fish after she was barred from flying",
+   "headline": "United worker buys a tank and cares for a college student’s pet betta fish after she was barred from flying with it from O’Hare",
+   "id": "story-2026-12-26-pm-ohare-pet-fish",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "ten years after a stranger bought their son a christmas gift and left a poem a south carolina family finds",
+   "headline": "Ten years after a stranger bought their son a Christmas gift and left a poem, a South Carolina family finds him on TikTok and writes one back",
+   "id": "story-2026-12-26-pm-walmart-poem-reunion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-26",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets the oilers wrap up their holiday break tonight tomorrow sunday dec 27 they open",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-26-pm-oilers-next",
    "returning": false
   }
  ]
