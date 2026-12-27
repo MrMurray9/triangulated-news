@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-26T16:19-06:00",
+ "updated": "2026-12-27T06:34-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -17381,6 +17381,186 @@
    "topic": "edmonton oilers at columbus blue jackets the oilers wrap up their holiday break tonight tomorrow sunday dec 27 they open",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-26-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "arson detectives are investigating a second suspicious barbershop fire in calgarys marda loop in less than a week for the",
+   "headline": "Arson detectives are investigating a second suspicious barbershop fire in Calgary’s Marda Loop in less than a week",
+   "id": "story-2026-12-27-am-marda-loop-barbershop-fire",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "nelson skalbania the vancouver dealmaker who signed wayne gretzky and brought the flames to calgary dies at 88 nelson skalbania",
+   "headline": "Nelson Skalbania, the Vancouver dealmaker who signed Wayne Gretzky and brought the Flames to Calgary, dies at 88",
+   "id": "story-2026-12-27-am-nelson-skalbania-dies",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "federal ev rebate requests topped 460 million by the end of november covering 105 451 vehicles transport canada had received",
+   "headline": "Federal EV rebate requests topped $460 million by the end of November, covering 105,451 vehicles",
+   "id": "story-2026-12-27-am-ev-rebate-requests",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "at least nine young women are killed in a crush at a yaoundé stadium before a concert by french rapper",
+   "headline": "At least nine young women are killed in a crush at a Yaoundé stadium before a concert by French rapper Tiakola",
+   "id": "story-2026-12-27-am-cameroon-stadium-crush",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "all four people aboard a simrik air helicopter die when it crashes in nepals dolakha district a simrik air helicopter",
+   "headline": "All four people aboard a Simrik Air helicopter die when it crashes in Nepal’s Dolakha district",
+   "id": "story-2026-12-27-am-nepal-helicopter-crash",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "prosecutors find signs an explosive may have detonated where a suspected russian drone crashed in southeastern poland polish prosecutors said",
+   "headline": "Prosecutors find signs an explosive may have detonated where a suspected Russian drone crashed in southeastern Poland",
+   "id": "story-2026-12-27-am-poland-russian-drone",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "serbians vote for a new president with a student backed chemistry professor seen as the front runner polling stations opened",
+   "headline": "Serbians vote for a new president, with a student-backed chemistry professor seen as the front-runner",
+   "id": "story-2026-12-27-am-serbia-presidential-vote",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "congos ebola outbreak passes 7 000 deaths with more than half of confirmed cases now fatal the ebola outbreak in",
+   "headline": "Congo’s Ebola outbreak passes 7,000 deaths, with more than half of confirmed cases now fatal",
+   "id": "story-2026-12-27-am-congo-ebola-7000",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "bangladesh suspends trade at benapole for two days and launches a security crackdown ahead of sheikh hasinas planned return a",
+   "headline": "Bangladesh suspends trade at Benapole for two days and launches a security crackdown ahead of Sheikh Hasina’s planned return",
+   "id": "story-2026-12-27-am-hasina-return-border",
+   "returning": true
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "world",
+   "topic": "a day after killing a top hezbollah commander israel strikes lebanons eastern bekaa and draws a rebuke from president aoun",
+   "headline": "A day after killing a top Hezbollah commander, Israel strikes Lebanon’s eastern Bekaa and draws a rebuke from President Aoun",
+   "id": "story-2026-12-27-am-bekaa-strikes",
+   "returning": true
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "business",
+   "topic": "saudi telecom group stc agrees to buy 96 of jordans umniah for 575 million saudi telecom company known as stc",
+   "headline": "Saudi telecom group stc agrees to buy 96% of Jordan’s Umniah for $575 million",
+   "id": "story-2026-12-27-am-stc-umniah",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "business",
+   "topic": "britains six biggest airlines logged 2 355 gps spoofing incidents this year with russia suspected six of britains most popular",
+   "headline": "Britain’s six biggest airlines logged 2,355 GPS spoofing incidents this year, with Russia suspected",
+   "id": "story-2026-12-27-am-uk-gps-spoofing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner a satellite tagged olive ridley turtle swam nearly 8 000 km to sri lankan waters and back to",
+   "headline": "Science corner: a satellite-tagged olive ridley turtle swam nearly 8,000 km to Sri Lankan waters and back to Odisha in a year",
+   "id": "story-2026-12-27-am-olive-ridley-journey",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "microsoft says ai agents wrote most of the front end of the new windows 11 photos gallery microsoft says the",
+   "headline": "Microsoft says AI agents wrote most of the front end of the new Windows 11 Photos Gallery",
+   "id": "story-2026-12-27-am-microsoft-photos-agents",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "majorities in six western countries distrust ai companies and most want ai developed more slowly a yougov survey finds between",
+   "headline": "Majorities in six Western countries distrust AI companies, and most want AI developed more slowly, a YouGov survey finds",
+   "id": "story-2026-12-27-am-yougov-ai-distrust",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a motion designer pitches himself to meta with a muse concept video on x and ai chief alexandr wang asks",
+   "headline": "A motion designer pitches himself to Meta with a Muse concept video on X, and AI chief Alexandr Wang asks when he can interview",
+   "id": "story-2026-12-27-am-muse-designer-interview",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a hillsborough county sergeant pulls over a speeding driver near tampa then gives her 20 for her foster childrens christmas",
+   "headline": "A Hillsborough County sergeant pulls over a speeding driver near Tampa, then gives her $20 for her foster children’s Christmas gifts",
+   "id": "story-2026-12-27-am-florida-deputy-foster-gifts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a six year old rides a homemade water cycle across a village pond with pipe floats and a rear paddle",
+   "headline": "A six-year-old rides a homemade “water cycle” across a village pond, with pipe floats and a rear paddle",
+   "id": "story-2026-12-27-am-floating-bicycle",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a dentist in puebla mexico lets patients pay part of their bill with pokémon cards dr david ochoa a 35",
+   "headline": "A dentist in Puebla, Mexico, lets patients pay part of their bill with Pokémon cards",
+   "id": "story-2026-12-27-am-pokemon-card-dentist",
+   "returning": false
+  },
+  {
+   "date": "2026-12-27",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at columbus blue jackets game day the oilers start a three game road trip this afternoon in columbus",
+   "headline": "Edmonton Oilers at Columbus Blue Jackets",
+   "id": "story-2026-12-27-am-oilers-next",
    "returning": false
   }
  ]
