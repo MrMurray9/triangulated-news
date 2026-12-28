@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-28T06:30-06:00",
+ "updated": "2026-12-28T16:20-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1258,6 +1258,14 @@
    "first_used": "2026-12-28",
    "editions": [
     "2026-12-28-morning"
+   ]
+  },
+  {
+   "text": "Why did the man run around his bed? Because he was trying to catch up on his sleep.",
+   "normalized": "why did the man run around his bed because he was trying to catch up on his sleep",
+   "first_used": "2026-12-28",
+   "editions": [
+    "2026-12-28-evening"
    ]
   }
  ],
@@ -2707,6 +2715,15 @@
    "first_used": "2026-12-28",
    "editions": [
     "2026-12-28-morning"
+   ]
+  },
+  {
+   "text": "The secret of getting ahead is getting started.",
+   "attribution": "Anonymous proverb",
+   "normalized": "the secret of getting ahead is getting started",
+   "first_used": "2026-12-28",
+   "editions": [
+    "2026-12-28-evening"
    ]
   }
  ]

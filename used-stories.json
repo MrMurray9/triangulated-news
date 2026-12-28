@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-28T06:30-06:00",
+ "updated": "2026-12-28T16:20-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -17822,6 +17822,132 @@
    "topic": "edmonton oilers at washington capitals the oilers visit the capitals tonight at 6 p m edmonton time on sportsnet the",
    "headline": "Edmonton Oilers at Washington Capitals",
    "id": "story-2026-12-28-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "a man is shot and killed by edmonton police outside a west end bar and asirt is investigating a man",
+   "headline": "A man is shot and killed by Edmonton police outside a west-end bar, and ASIRT is investigating",
+   "id": "story-2026-12-28-pm-west-edmonton-police-shooting-asirt",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "rcmp hunt a 21 year old accused of shooting a teen in high prairie and firing at officers mounties in",
+   "headline": "RCMP hunt a 21-year-old accused of shooting a teen in High Prairie and firing at officers",
+   "id": "story-2026-12-28-pm-high-prairie-prince-manhunt",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "toronto firefighter who fell about 30 feet from a danforth rooftop has no broken bones chief says a toronto firefighter",
+   "headline": "Toronto firefighter who fell about 30 feet from a Danforth rooftop has no broken bones, chief says",
+   "id": "story-2026-12-28-pm-danforth-firefighter-cleared-roof-fall",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "three canadians are detained after a fellow canadian is found dead at a resort north of cancún three canadian men",
+   "headline": "Three Canadians are detained after a fellow Canadian is found dead at a resort north of Cancún",
+   "id": "story-2026-12-28-pm-canadians-detained-cancun-resort-death",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "world",
+   "topic": "putin admits a russian missile crossed into finland blames a technical malfunction and apologizes russian president vladimir putin acknowledged monday",
+   "headline": "Putin admits a Russian missile crossed into Finland, blames a technical malfunction and apologizes",
+   "id": "story-2026-12-28-pm-finland-missile-airspace-admission",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "world",
+   "topic": "japan executes satoshi uematsu who killed 19 people at a sagamihara care home in 2016 japan executed two death row",
+   "headline": "Japan executes Satoshi Uematsu, who killed 19 people at a Sagamihara care home in 2016",
+   "id": "story-2026-12-28-pm-japan-executes-uematsu-sagamihara",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "business",
+   "topic": "u s goods trade deficit hits a record us 162 7 billion in november as ai related imports surge the",
+   "headline": "U.S. goods trade deficit hits a record US$162.7 billion in November as AI-related imports surge",
+   "id": "story-2026-12-28-pm-us-goods-trade-deficit-record-november",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "business",
+   "topic": "trump calls the federal reserve americas biggest and most dangerous enemy and demands the lowest rates u s president donald",
+   "headline": "Trump calls the Federal Reserve America’s “biggest and most dangerous enemy” and demands the lowest rates",
+   "id": "story-2026-12-28-pm-trump-fed-biggest-enemy-rates",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "business",
+   "topic": "the white house will not sign congresss bill tightening ai chip export controls but will let it become law u",
+   "headline": "The White House will not sign Congress’s bill tightening AI chip export controls, but will let it become law",
+   "id": "story-2026-12-28-pm-export-controls-bill-unsigned-law",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "science",
+   "topic": "science corner nasa rolls the artemis iii moon rockets short stack to the launch pad for a fueling test nasa",
+   "headline": "Science corner: NASA rolls the Artemis III moon rocket’s “short stack” to the launch pad for a fueling test",
+   "id": "story-2026-12-28-pm-artemis-iii-short-stack-rollout",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "anthropic removes a hidden umber finch device check module from claude desktop after a privacy backlash anthropic has removed a",
+   "headline": "Anthropic removes a hidden “Umber Finch” device-check module from Claude Desktop after a privacy backlash",
+   "id": "story-2026-12-28-pm-anthropic-removes-umber-finch-claude",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "openais codex cloud can build iphone and ipad apps and preview them in a browser without xcode openais codex cloud",
+   "headline": "OpenAI’s Codex Cloud can build iPhone and iPad apps and preview them in a browser without Xcode",
+   "id": "story-2026-12-28-pm-codex-cloud-iphone-app-previews",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a louisiana dog missing for nearly nine months is reunited with his family on christmas eve thanks to his microchip",
+   "headline": "A Louisiana dog missing for nearly nine months is reunited with his family on Christmas Eve, thanks to his microchip",
+   "id": "story-2026-12-28-pm-beaux-dog-microchip-christmas-eve",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at washington capitals puck drop against the capitals is tonight at 6 p m edmonton time on sportsnet",
+   "headline": "Edmonton Oilers at Washington Capitals",
+   "id": "story-2026-12-28-pm-oilers-next",
    "returning": false
   }
  ]
