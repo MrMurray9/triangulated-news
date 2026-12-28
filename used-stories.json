@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-27T16:27-06:00",
+ "updated": "2026-12-28T06:30-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -17705,6 +17705,123 @@
    "topic": "edmonton oilers at columbus blue jackets puck drop is tonight at 5 p m edmonton time as the oilers open",
    "headline": "Edmonton Oilers at Columbus Blue Jackets",
    "id": "story-2026-12-27-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "maple leafs fire head coach jim hiller after 40 games and name gerard gallant interim coach the toronto maple leafs",
+   "headline": "Maple Leafs fire head coach Jim Hiller after 40 games and name Gerard Gallant interim coach",
+   "id": "story-2026-12-28-am-leafs-fire-hiller-gallant",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "world",
+   "topic": "u s launches an attack on cuba hitting a military facility and naval shipyard in the port of havana the",
+   "headline": "U.S. launches an attack on Cuba, hitting a military facility and naval shipyard in the Port of Havana",
+   "id": "story-2026-12-28-am-us-cuba-havana-military",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "world",
+   "topic": "taiwan says taiwan is taiwan after trump calls the island part of china and warns an invasion is inevitable taiwans",
+   "headline": "Taiwan says “Taiwan is Taiwan” after Trump calls the island part of China and warns an invasion is “inevitable”",
+   "id": "story-2026-12-28-am-taiwan-rejects-trump-china-claim",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "world",
+   "topic": "putin hosts slovakias robert fico at the kremlin a rare visit to moscow by an eu leader russian president vladimir",
+   "headline": "Putin hosts Slovakia’s Robert Fico at the Kremlin, a rare visit to Moscow by an EU leader",
+   "id": "story-2026-12-28-am-putin-hosts-fico-kremlin",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "world",
+   "topic": "sheikh hasina is turned back at the bangladesh border and at least seven are killed in violence around her attempted",
+   "headline": "Sheikh Hasina is turned back at the Bangladesh border, and at least seven are killed in violence around her attempted return",
+   "id": "story-2026-12-28-am-hasina-barred-border",
+   "returning": true
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "world",
+   "topic": "cameroon detains the organisers of the yaoundé concert where a crowd crush killed 21 authorities in cameroon have detained the",
+   "headline": "Cameroon detains the organisers of the Yaoundé concert where a crowd crush killed 21",
+   "id": "story-2026-12-28-am-cameroon-organisers-detained",
+   "returning": true
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "business",
+   "topic": "singapore charges megaspeed over the alleged illegal transfer of 576 servers with nvidia ai chips worth 161 8 million singapore",
+   "headline": "Singapore charges Megaspeed over the alleged illegal transfer of 576 servers with Nvidia AI chips worth $161.8 million",
+   "id": "story-2026-12-28-am-megaspeed-charged-singapore",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "business",
+   "topic": "u s stock futures slip and oil edges up after the u s attack on cuba while asian shares mostly",
+   "headline": "U.S. stock futures slip and oil edges up after the U.S. attack on Cuba, while Asian shares mostly fall",
+   "id": "story-2026-12-28-am-world-shares-cuba-strikes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "science",
+   "topic": "science corner inside sodium superoxide magnetism runs along one dimensional chains and fades near 239 c japanese researchers find a",
+   "headline": "Science corner: inside sodium superoxide, magnetism runs along one-dimensional chains and fades near −239°C, Japanese researchers find",
+   "id": "story-2026-12-28-am-sodium-superoxide-1d-magnetism",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "chinas top legislature begins its first review of a draft law covering artificial intelligence chinas top legislative body began reviewing",
+   "headline": "China’s top legislature begins its first review of a draft law covering artificial intelligence",
+   "id": "story-2026-12-28-am-china-draft-ai-law-first-reading",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a malaysian boss gives five long serving employees a honda city car each worth more than rm500 000 in total",
+   "headline": "A Malaysian boss gives five long-serving employees a Honda City car each, worth more than RM500,000 in total",
+   "id": "story-2026-12-28-am-malaysian-boss-honda-cars",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "a greater cincinnati family meets the amazon driver who left their son words of encouragement at the doorbell camera a",
+   "headline": "A Greater Cincinnati family meets the Amazon driver who left their son words of encouragement at the doorbell camera",
+   "id": "story-2026-12-28-am-amazon-driver-encouragement-reunion",
+   "returning": false
+  },
+  {
+   "date": "2026-12-28",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at washington capitals the oilers visit the capitals tonight at 6 p m edmonton time on sportsnet the",
+   "headline": "Edmonton Oilers at Washington Capitals",
+   "id": "story-2026-12-28-am-oilers-next",
    "returning": false
   }
  ]
