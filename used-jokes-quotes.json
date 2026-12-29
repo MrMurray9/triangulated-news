@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-28T16:20-06:00",
+ "updated": "2026-12-29T06:24-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1266,6 +1266,14 @@
    "first_used": "2026-12-28",
    "editions": [
     "2026-12-28-evening"
+   ]
+  },
+  {
+   "text": "Why did the chicken cross the playground? To get to the other slide.",
+   "normalized": "why did the chicken cross the playground to get to the other slide",
+   "first_used": "2026-12-29",
+   "editions": [
+    "2026-12-29-morning"
    ]
   }
  ],
@@ -2724,6 +2732,15 @@
    "first_used": "2026-12-28",
    "editions": [
     "2026-12-28-evening"
+   ]
+  },
+  {
+   "text": "The year’s at the spring / And day’s at the morn; / Morning’s at seven",
+   "attribution": "Robert Browning, Pippa Passes (1841), Morning; text per Wikisource",
+   "normalized": "the years at the spring and days at the morn mornings at seven",
+   "first_used": "2026-12-29",
+   "editions": [
+    "2026-12-29-morning"
    ]
   }
  ]
