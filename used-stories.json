@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-29T06:24-06:00",
+ "updated": "2026-12-29T16:16-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -18119,6 +18119,168 @@
    "topic": "edmonton oilers at boston bruins edmonton finishes its three game road trip against boston on wednesday with the game streaming",
    "headline": "Edmonton Oilers at Boston Bruins",
    "id": "story-2026-12-29-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "calgary police charge two people after finding cocaine and more than 69 000 in cash in two homes calgary police",
+   "headline": "Calgary police charge two people after finding cocaine and more than $69,000 in cash in two homes",
+   "id": "story-2026-12-29-pm-calgary-cocaine-cash-trafficking-charges",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "police seek blue honda after hit and run at northeast calgary bus shelter seriously injures six year old a six",
+   "headline": "Police seek blue Honda after hit-and-run at northeast Calgary bus shelter seriously injures six-year-old",
+   "id": "story-2026-12-29-pm-northeast-calgary-bus-shelter-child-hit-run",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "daniel lillford who played leslie dancer on trailer park boys dies at 65 actor and playwright daniel lillford died at",
+   "headline": "Daniel Lillford, who played Leslie Dancer on Trailer Park Boys, dies at 65",
+   "id": "story-2026-12-29-pm-daniel-lillford-actor",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "weekend storms knock haida gwaiis balance rock off its perch near skidegate balance rock a well known boulder on the",
+   "headline": "Weekend storms knock Haida Gwaii’s Balance Rock off its perch near Skidegate",
+   "id": "story-2026-12-29-pm-haida-gwaii-balance-rock-topples",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "world",
+   "topic": "mongolia enthrones an 11 year old boy as its top buddhist leader drawing chinas criticism an 11 year old american",
+   "headline": "Mongolia enthrones an 11-year-old boy as its top Buddhist leader, drawing China’s criticism",
+   "id": "story-2026-12-29-pm-mongolia-enthrones-tenth-bogd",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "world",
+   "topic": "japans education minister yoshihiro seki resigns over fundraising parties attended by officials yoshihiro seki stepped down as japans education minister",
+   "headline": "Japan’s education minister Yoshihiro Seki resigns over fundraising parties attended by officials",
+   "id": "story-2026-12-29-pm-seki-education-minister-resigns",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "business",
+   "topic": "johnson johnson will start paying its us 5 5 billion talc settlement in early 2027 johnson johnson said tuesday that",
+   "headline": "Johnson & Johnson will start paying its US$5.5-billion talc settlement in early 2027",
+   "id": "story-2026-12-29-pm-johnson-johnson-talc-settlement-payments",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "business",
+   "topic": "hyundai and kia agree to pay us 80 million to settle claims they delayed recalls of fire prone engines hyundai",
+   "headline": "Hyundai and Kia agree to pay US$80 million to settle claims they delayed recalls of fire-prone engines",
+   "id": "story-2026-12-29-pm-hyundai-kia-us-engine-fire-settlement",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "science",
+   "topic": "hubble watches a young stars magnetic field pull escaping gas off a nearby planet imagine a planet losing its air",
+   "headline": "Hubble watches a young star’s magnetic field pull escaping gas off a nearby planet",
+   "id": "story-2026-12-29-pm-hubble-ds-tucanae-magnetic-siphon",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "science",
+   "topic": "a tiny spring like flick helps spotted lanternflies launch sticky waste away from their bodies the spotted lanternfly an invasive",
+   "headline": "A tiny spring-like flick helps spotted lanternflies launch sticky waste away from their bodies",
+   "id": "story-2026-12-29-pm-spotted-lanternfly-waste-catapult",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "science",
+   "topic": "kutryk and menon finish six and a half hour spacewalk and the repaired cooling pump is running canadian astronaut joshua",
+   "headline": "Kutryk and Menon finish six-and-a-half-hour spacewalk, and the repaired cooling pump is running",
+   "id": "story-2026-12-29-pm-iss-cooling-pump-repair-completed",
+   "returning": true
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "five leading ai executives will testify before a u s house committee on feb 9 sam altman of openai mark",
+   "headline": "Five leading AI executives will testify before a U.S. House committee on Feb. 9",
+   "id": "story-2026-12-29-pm-house-energy-commerce-february-ai-hearing",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "google says a hacker stole code from two gemini ai models during christmas week breach alphabet googles parent company disclosed",
+   "headline": "Google says a hacker stole code from two Gemini AI models during Christmas-week breach",
+   "id": "story-2026-12-29-pm-google-gemini-model-code-theft",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a florida sheriffs sergeant gives us 20 to a driver stopped while hurrying to buy gifts for foster children sergeant",
+   "headline": "A Florida sheriff’s sergeant gives US$20 to a driver stopped while hurrying to buy gifts for foster children",
+   "id": "story-2026-12-29-pm-florida-sergeant-gives-money-foster-gifts",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "workers in andhra pradesh invite a passing japanese photographer to share lunch under mango trees japanese photographer masashi mitsui was",
+   "headline": "Workers in Andhra Pradesh invite a passing Japanese photographer to share lunch under mango trees",
+   "id": "story-2026-12-29-pm-japanese-photographer-andhra-pradesh-lunch",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "a vietnamese facebook group celebrating ugly dogs has grown to nearly 744 000 members the facebook group cho xau viet",
+   "headline": "A Vietnamese Facebook group celebrating “ugly” dogs has grown to nearly 744,000 members",
+   "id": "story-2026-12-29-pm-vietnam-ugly-dogs-facebook-group",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "older adults dancing in their chairs to sugar sugar draw 6 6 million views on facebook a video of a",
+   "headline": "Older adults dancing in their chairs to “Sugar Sugar” draw 6.6 million views on Facebook",
+   "id": "story-2026-12-29-pm-brighton-chair-dancing-sugar-sugar",
+   "returning": false
+  },
+  {
+   "date": "2026-12-29",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at boston bruins the oilers visit the boston bruins on wednesday night with prime video carrying the game",
+   "headline": "Edmonton Oilers at Boston Bruins",
+   "id": "story-2026-12-29-pm-oilers-next",
    "returning": false
   }
  ]
