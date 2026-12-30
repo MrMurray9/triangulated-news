@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-29T16:16-06:00",
+ "updated": "2026-12-30T06:15-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -18281,6 +18281,159 @@
    "topic": "edmonton oilers at boston bruins the oilers visit the boston bruins on wednesday night with prime video carrying the game",
    "headline": "Edmonton Oilers at Boston Bruins",
    "id": "story-2026-12-29-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "saltlik calgary restaurant closure",
+   "headline": "Calgary steakhouse Saltlik closes after 24 years on Stephen Avenue, hinting at more to come",
+   "id": "story-2026-12-30-am-saltlik-calgary-stephen-avenue-closes",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta birds of prey foundation storm damage",
+   "headline": "Coaldale bird-of-prey centre asks for donations to repair snowstorm damage before spring reopening",
+   "id": "story-2026-12-30-am-coaldale-birds-of-prey-storm-repairs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "toronto new year eve free transit 2026",
+   "headline": "Toronto-area transit riders get free trips on Thursday night and into New Year’s morning",
+   "id": "story-2026-12-30-am-toronto-new-years-eve-free-transit",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "vancouver pokemon card shop christmas theft",
+   "headline": "Vancouver police warn collectibles dealers after thieves steal $300,000 in Pokémon cards on Christmas",
+   "id": "story-2026-12-30-am-vancouver-christmas-pokemon-cards-theft",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "royal ottawa nurse homicide",
+   "headline": "Ottawa police hold one person after nurse Neeraj Datta is killed at Royal Ottawa hospital",
+   "id": "story-2026-12-30-am-royal-ottawa-nurse-neeraj-datta-killed",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "california new year atmospheric river storm",
+   "headline": "Powerful storm floods parts of the Bay Area and closes Yosemite as California braces for more",
+   "id": "story-2026-12-30-am-california-atmospheric-river-yosemite-closure",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "world",
+   "topic": "turkey removes s400 missile systems",
+   "headline": "Turkey says its Russian S-400 missile defences have left the country, removing an obstacle to F-35 jets",
+   "id": "story-2026-12-30-am-turkey-russian-s400-systems-depart",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "business",
+   "topic": "uk nationwide house prices 2026",
+   "headline": "British house prices slip into annual decline to end 2026, Nationwide says",
+   "id": "story-2026-12-30-am-uk-house-prices-nationwide-2026",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "business",
+   "topic": "kering gucci leaked customer comments",
+   "headline": "Kering shares drop after leaked videos show luxury executives disparaging Gucci customers",
+   "id": "story-2026-12-30-am-kering-gucci-leaked-executive-comments",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "science",
+   "topic": "ophiocordyceps fungus dead ants borneo",
+   "headline": "In Borneo’s forests, a fungus leaves dead ants gripping leaves for 10 months or longer",
+   "id": "story-2026-12-30-am-borneo-fungus-ants-death-grip",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "science",
+   "topic": "black hole stars collision simulations",
+   "headline": "What happens when a black hole crashes into a giant star? Toronto-led simulations suggest a hybrid",
+   "id": "story-2026-12-30-am-toronto-black-hole-star-simulations",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "sony removes demon slayer ai fan movie",
+   "headline": "Sony removes 103-minute AI-generated Demon Slayer fan movie from social media",
+   "id": "story-2026-12-30-am-sony-demon-slayer-ai-fan-film",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "south korea frontier ai joint venture",
+   "headline": "South Korea approves a multibillion-dollar venture to develop advanced AI models",
+   "id": "story-2026-12-30-am-seoul-frontier-ai-venture-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "arijit singh scooter goa concert",
+   "headline": "Singer Arijit Singh swaps his car for a scooter to reach his Goa concert through traffic",
+   "id": "story-2026-12-30-am-arijit-singh-goa-scooter-traffic",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "messi antonella flood letter argentina",
+   "headline": "Lionel Messi responds to an 11-year-old girl’s letter asking for help for her flooded town",
+   "id": "story-2026-12-30-am-messi-argentina-flood-letter",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "nimes canal dog rescue indian tourist",
+   "headline": "A tourist climbs into a French canal to help a struggling dog before firefighters arrive",
+   "id": "story-2026-12-30-am-nimes-tourist-firefighters-rescue-dog",
+   "returning": false
+  },
+  {
+   "date": "2026-12-30",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at boston bruins",
+   "headline": "Edmonton Oilers at Boston Bruins",
+   "id": "story-2026-12-30-am-oilers-next",
    "returning": false
   }
  ]
