@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-30T16:18-06:00",
+ "updated": "2026-12-31T06:21-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -18578,6 +18578,150 @@
    "topic": "edmonton oilers at boston bruins",
    "headline": "Edmonton Oilers at Boston Bruins",
    "id": "story-2026-12-30-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta lotto max 90 million jackpot winner",
+   "headline": "Ticket sold in Alberta takes $90-million Lotto Max jackpot",
+   "id": "story-2026-12-31-am-lotto-max-alberta",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta care first auto insurance january 1",
+   "headline": "Alberta switches to Care-First auto insurance on New Year’s Day",
+   "id": "story-2026-12-31-am-care-first-insurance",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "ontario ford home invasion penalties self defence",
+   "headline": "Doug Ford presses Ottawa for tougher penalties and adult sentences for home invasions",
+   "id": "story-2026-12-31-am-ford-home-invasions",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "us canada auto tariffs january 1 deadline",
+   "headline": "Canadian auto industry waits to see whether Trump imposes 50% tariffs Friday",
+   "id": "story-2026-12-31-am-auto-tariff-deadline",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "world",
+   "topic": "kashmir gurez bandipora avalanche",
+   "headline": "Avalanche buries homes in remote Kashmir village, killing at least 65",
+   "id": "story-2026-12-31-am-kashmir-gurez-avalanche",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "world",
+   "topic": "turkey erzurum tortum tour bus crash",
+   "headline": "Tour bus drops off icy highway in eastern Turkey, killing 23",
+   "id": "story-2026-12-31-am-erzurum-tortum-coach-collision",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "world",
+   "topic": "kiribati new zealand first new year 2027",
+   "headline": "Kiribati and New Zealand ring in 2027 as the new year begins in the Pacific",
+   "id": "story-2026-12-31-am-pacific-new-year-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "business",
+   "topic": "oil prices rise trump considering iran strikes",
+   "headline": "Oil jumps after reports Trump is weighing renewed strikes on Iran",
+   "id": "story-2026-12-31-am-oil-iran-strikes-report",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "business",
+   "topic": "china hong kong stocks annual decline 2026",
+   "headline": "Final-day gains fail to spare Chinese and Hong Kong stocks from a losing 2026",
+   "id": "story-2026-12-31-am-china-stocks-2026",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "science",
+   "topic": "neon tetra fish skin cells lasers",
+   "headline": "Tiny lasers emerge from the shimmering skin cells of neon tetras",
+   "id": "story-2026-12-31-am-neon-tetra-lasers",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "science",
+   "topic": "mars salt crust hypothetical microbial survival",
+   "headline": "Could a few damp hours under a Martian salt crust shelter microbes?",
+   "id": "story-2026-12-31-am-mars-salt-crust",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "us agencies urge encryption upgrade ai discoveries",
+   "headline": "U.S. agencies urge faster switch to stronger encryption after AI labs’ findings",
+   "id": "story-2026-12-31-am-us-encryption-warning",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "france lecornu ai cyberattacks parliament websites",
+   "headline": "French prime minister warns of unprecedented wave of AI-enabled cyberattacks",
+   "id": "story-2026-12-31-am-france-ai-cyberattacks",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "dolly andhra pradesh police dog retirement",
+   "headline": "Indian police honour explosives-detection dog Dolly with a birthday retirement party",
+   "id": "story-2026-12-31-am-dolly-labrador-retirement",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "kashmir girl khadija feeds stray dogs snow",
+   "headline": "Young girl in snowy Kashmir makes sure stray dogs get a meal",
+   "id": "story-2026-12-31-am-kashmir-girl-stray-dogs",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at detroit red wings",
+   "headline": "Edmonton Oilers at Detroit Red Wings",
+   "id": "story-2026-12-31-am-oilers-next",
    "returning": false
   }
  ]
