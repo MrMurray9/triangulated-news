@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-31T06:21-06:00",
+ "updated": "2026-12-31T16:11-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -18722,6 +18722,168 @@
    "topic": "edmonton oilers at detroit red wings",
    "headline": "Edmonton Oilers at Detroit Red Wings",
    "id": "story-2026-12-31-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "edmonton 137 avenue 119 street fatal street racing collision",
+   "headline": "Suspected street racers strike turning car in northwest Edmonton, killing 23-year-old",
+   "id": "story-2026-12-31-pm-northwest-edmonton-fatal-racing-crash",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta lawyer jeffrey rath tallcree first nation trust ruling",
+   "headline": "Judge strips lawyer Jeff Rath’s corporation of First Nation trust and orders $14.4 million repaid",
+   "id": "story-2026-12-31-pm-tallcree-trust-court-ruling",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "order of canada december 2026 appointments",
+   "headline": "Marie-Philip Poulin and Carole Pope are among 79 newly named to the Order of Canada",
+   "id": "story-2026-12-31-pm-order-of-canada-december-appointments",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "neil young proposed canada united tour",
+   "headline": "Neil Young is considering touring smaller Canadian cities with the Chrome Hearts",
+   "id": "story-2026-12-31-pm-neil-young-canada-united-tour",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "us canada auto tariffs january 1 deadline",
+   "headline": "Trump raises U.S. tariff on Canadian cars and auto parts to 35%, below threatened 50%",
+   "id": "story-2026-12-31-pm-white-house-sets-35-percent-auto-duty",
+   "returning": true
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "world",
+   "topic": "lee zeldin acting us ambassador united nations",
+   "headline": "Trump gives EPA chief Lee Zeldin a second job as acting U.S. ambassador to the UN",
+   "id": "story-2026-12-31-pm-zeldin-acting-un-ambassador",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "world",
+   "topic": "sudan gedaref drone strike kills al jazeera cameraman",
+   "headline": "Drone attack on hotel in eastern Sudan kills Al Jazeera cameraman",
+   "id": "story-2026-12-31-pm-sudan-gedaref-hotel-cameraman",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "world",
+   "topic": "china xi jinping 2027 new year address",
+   "headline": "China’s Xi highlights economic resilience and AI advances in address welcoming 2027",
+   "id": "story-2026-12-31-pm-xi-new-year-message-2027",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "business",
+   "topic": "us 15 percent refined copper tariff 2027",
+   "headline": "U.S. to impose 15% tariff on imported refined copper starting Friday",
+   "id": "story-2026-12-31-pm-us-refined-copper-import-duty",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "business",
+   "topic": "us stock market final trading day 2026 annual close",
+   "headline": "Wall Street ends 2026 with a sell-off and its smallest yearly gains in four years",
+   "id": "story-2026-12-31-pm-wall-street-final-session-2026",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "science",
+   "topic": "dwarf planet haumea rocky core hubble moons",
+   "headline": "Peek inside an egg-shaped world beyond Neptune, thanks to two tiny moons",
+   "id": "story-2026-12-31-pm-haumea-interior-from-moons",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "fcc authorizes starcloud orbital data centre satellites",
+   "headline": "U.S. regulator clears plan for 88,000 satellites to run computing centres in orbit",
+   "id": "story-2026-12-31-pm-fcc-starcloud-orbital-constellation",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "five democratic governors ai safety framework",
+   "headline": "Five U.S. governors propose joint safeguards for advanced AI systems",
+   "id": "story-2026-12-31-pm-northeast-governors-ai-safeguards",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "bengaluru cubbon park cat rides remote controlled truck",
+   "headline": "A cat takes a leisurely tour of an Indian park in a remote-controlled truck",
+   "id": "story-2026-12-31-pm-bengaluru-cat-miniature-truck",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "dallas pistol senior shelter cat adopted colton carlyle",
+   "headline": "After 12 years in a Texas shelter, a shy cat named Pistol finally gets a home",
+   "id": "story-2026-12-31-pm-pistol-senior-cat-adopted",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "detroit sanitation worker levee perkins damari garbage truck",
+   "headline": "Detroit sanitation worker lets a boy who loves garbage trucks help on his route",
+   "id": "story-2026-12-31-pm-detroit-boy-garbage-truck-helper",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "bengaluru auto driver speaks russian to lisa singh pilots air show",
+   "headline": "Bengaluru auto-rickshaw driver surprises Russian passenger by speaking her language",
+   "id": "story-2026-12-31-pm-bengaluru-driver-speaks-russian",
+   "returning": false
+  },
+  {
+   "date": "2026-12-31",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at detroit red wings",
+   "headline": "Edmonton Oilers at Detroit Red Wings",
+   "id": "story-2026-12-31-pm-oilers-next",
    "returning": false
   }
  ]

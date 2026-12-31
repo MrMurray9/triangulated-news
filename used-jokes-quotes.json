@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-31T06:21-06:00",
+ "updated": "2026-12-31T16:11-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1306,6 +1306,14 @@
    "first_used": "2026-12-31",
    "editions": [
     "2026-12-31-morning"
+   ]
+  },
+  {
+   "text": "What did the duck say when she bought lipstick? Put it on my bill.",
+   "normalized": "what did the duck say when she bought lipstick put it on my bill",
+   "first_used": "2026-12-31",
+   "editions": [
+    "2026-12-31-evening"
    ]
   }
  ],
@@ -2809,6 +2817,15 @@
    "first_used": "2026-12-31",
    "editions": [
     "2026-12-31-morning"
+   ]
+  },
+  {
+   "text": "All sorts of mornings are interesting, don’t you think? You don’t know what’s going to happen through the day, and there’s so much scope for imagination.",
+   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), Chapter IV",
+   "normalized": "all sorts of mornings are interesting dont you think you dont know whats going to happen through the day and theres so much scope for imagination",
+   "first_used": "2026-12-31",
+   "editions": [
+    "2026-12-31-evening"
    ]
   }
  ]
