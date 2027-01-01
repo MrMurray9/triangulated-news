@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2026-12-31T16:11-06:00",
+ "updated": "2027-01-01T06:19-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1314,6 +1314,14 @@
    "first_used": "2026-12-31",
    "editions": [
     "2026-12-31-evening"
+   ]
+  },
+  {
+   "text": "What kind of tea is hardest to swallow? Reality.",
+   "normalized": "what kind of tea is hardest to swallow reality",
+   "first_used": "2027-01-01",
+   "editions": [
+    "2027-01-01-morning"
    ]
   }
  ],
@@ -2826,6 +2834,15 @@
    "first_used": "2026-12-31",
    "editions": [
     "2026-12-31-evening"
+   ]
+  },
+  {
+   "text": "Only that day dawns to which we are awake. There is more day to dawn. The sun is but a morning star.",
+   "attribution": "Henry David Thoreau, Walden (1854), “Conclusion”; text verified against the Project Gutenberg edition",
+   "normalized": "only that day dawns to which we are awake there is more day to dawn the sun is but a morning star",
+   "first_used": "2027-01-01",
+   "editions": [
+    "2027-01-01-morning"
    ]
   }
  ]

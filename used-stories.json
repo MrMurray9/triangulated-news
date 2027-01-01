@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2026-12-31T16:11-06:00",
+ "updated": "2027-01-01T06:19-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -18884,6 +18884,177 @@
    "topic": "edmonton oilers at detroit red wings",
    "headline": "Edmonton Oilers at Detroit Red Wings",
    "id": "story-2026-12-31-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary bmo refund scam senior",
+   "headline": "Calgary police and BMO stop suspected refund scam before senior loses money",
+   "id": "story-2027-01-01-am-calgary-refund-scam-bmo",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary ogden fatal assault march 2026",
+   "headline": "Edmonton arrest brings third murder charge in fatal Ogden assault",
+   "id": "story-2027-01-01-am-ogden-edmonton-arrest",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta government cyberattack service restoration",
+   "headline": "Letters will be mailed to Albertans whose data was exposed through wildfire system breach",
+   "id": "story-2027-01-01-am-alberta-wildfire-system-breach",
+   "returning": true
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "toronto 124 danforth avenue fire demolition",
+   "headline": "Crews begin dismantling fire-gutted building on Toronto’s Danforth Avenue",
+   "id": "story-2027-01-01-am-danforth-demolition",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "tim hortons 2026 most popular menu items",
+   "headline": "Double Double and Apple Fritter top Tim Hortons’ list of 2026 favourites",
+   "id": "story-2027-01-01-am-tim-hortons-2026-favourites",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "uk generational tobacco sales ban 2027",
+   "headline": "U.K. begins lifetime tobacco sales ban for anyone born in 2009 or later",
+   "id": "story-2027-01-01-am-uk-generational-tobacco-ban",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "indonesia central sulawesi parigi moutong flash floods",
+   "headline": "Rescuers search for 13 missing after flash floods kill four in Indonesia",
+   "id": "story-2027-01-01-am-sulawesi-flash-floods",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "california supreme court newsom death row commutations",
+   "headline": "California Supreme Court declines to approve Newsom’s broad plan to commute death sentences",
+   "id": "story-2027-01-01-am-california-death-row-commutations",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "world",
+   "topic": "us rotor act aviation safety law",
+   "headline": "New U.S. aviation law requires more aircraft to carry collision-avoidance tracking",
+   "id": "story-2027-01-01-am-rotor-act-aviation",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "business",
+   "topic": "us connected vehicle security act chinese cars ban",
+   "headline": "U.S. law bars Chinese-made vehicle sales for at least 15 years",
+   "id": "story-2027-01-01-am-us-chinese-vehicle-ban",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "business",
+   "topic": "us state minimum wage increases january 2027",
+   "headline": "Minimum wages rise today in 16 U.S. states",
+   "id": "story-2027-01-01-am-us-state-minimum-wages-2027",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "science",
+   "topic": "osiris apex earth ocean glint exoplanets",
+   "headline": "Ocean sparkle spotted by a passing spacecraft offers a clue for finding watery worlds",
+   "id": "story-2027-01-01-am-osiris-apex-ocean-glint",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "science",
+   "topic": "indoor biodiversity citizen science canada us",
+   "headline": "Volunteers catalogued nearly 2,100 kinds of creatures living indoors",
+   "id": "story-2027-01-01-am-indoor-biodiversity-citizens",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "new york raise act ai safety law 2027",
+   "headline": "New York now gives major AI developers 72 hours to report critical safety incidents",
+   "id": "story-2027-01-01-am-new-york-raise-act",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "china draft comprehensive ai law",
+   "headline": "China publishes draft AI law proposing fines and emergency shutdown powers",
+   "id": "story-2027-01-01-am-china-draft-ai-law",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "anil menon iss new year 2027 video india",
+   "headline": "Astronaut Anil Menon rings in 2027 with a view of India lit up at night",
+   "id": "story-2027-01-01-am-menon-new-year-from-orbit",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "blackstock california grandparents christmas sleepover facebook",
+   "headline": "Grandchildren revive decades-old sleepover tradition to surprise their grandparents",
+   "id": "story-2027-01-01-am-blackstock-grandparents-sleepover",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "manali blinkit rider rescues injured dog",
+   "headline": "Delivery rider pauses his rounds to carry an injured dog to safety in Manali",
+   "id": "story-2027-01-01-am-manali-delivery-rider-injured-dog",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at detroit red wings",
+   "headline": "Edmonton Oilers at Detroit Red Wings",
+   "id": "story-2027-01-01-am-oilers-next",
    "returning": false
   }
  ]
