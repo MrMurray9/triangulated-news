@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2027-01-01T06:19-06:00",
+ "updated": "2027-01-01T16:20-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -19055,6 +19055,150 @@
    "topic": "edmonton oilers at detroit red wings",
    "headline": "Edmonton Oilers at Detroit Red Wings",
    "id": "story-2027-01-01-am-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "northern alberta shootings dimitri prince arrest",
+   "headline": "Edmonton arrest ends days-long RCMP search in two northern Alberta shootings",
+   "id": "story-2027-01-01-pm-dimitri-prince-custody-edmonton",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "alberta",
+   "topic": "alberta saferoads two breath samples 2027",
+   "headline": "Alberta begins using two roadside breath samples, with the lower reading deciding penalties",
+   "id": "story-2027-01-01-pm-saferoads-roadside-alcohol-samples",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "canada",
+   "topic": "flamborough escaped baby zebra",
+   "headline": "Young zebra that spent a night loose near Hamilton is safely recovered",
+   "id": "story-2027-01-01-pm-flamborough-zebra-found",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "world",
+   "topic": "storm eric france january 2027",
+   "headline": "Storm Éric leaves hundreds of thousands of French households without power",
+   "id": "story-2027-01-01-pm-eric-winter-outages",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "world",
+   "topic": "pope leo 2027 world day of peace homily",
+   "headline": "Pope Leo XIV starts 2027 by warning against the ‘worship of power’",
+   "id": "story-2027-01-01-pm-leo-world-peace-day-homily",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "world",
+   "topic": "unifil lebanon withdrawal begins 2027",
+   "headline": "UN peacekeepers start a year-long exit from Lebanon as mission’s mandate ends",
+   "id": "story-2027-01-01-pm-unifil-lebanon-drawdown",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "business",
+   "topic": "canada pension plan contribution rate cut 2027",
+   "headline": "Canadians’ CPP deduction rate drops to 5.75% as contribution ceiling rises",
+   "id": "story-2027-01-01-pm-cpp-contribution-rate",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "business",
+   "topic": "eu full ban russian lng imports 2027",
+   "headline": "European Union ends Russian liquefied natural gas imports",
+   "id": "story-2027-01-01-pm-eu-russian-lng-halt",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "science",
+   "topic": "quadrantid meteor shower peak january 2027",
+   "headline": "Earth is about to plough through debris from asteroid 2003 EH1",
+   "id": "story-2027-01-01-pm-quadrantids-debris-asteroid",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "plaud ai recorder data breach",
+   "headline": "Maker of AI voice recorder Plaud says intruder accessed customers’ recordings and transcripts",
+   "id": "story-2027-01-01-pm-plaud-cloud-recordings",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "ai",
+   "topic": "colorado automated decision making ai law 2027",
+   "headline": "Colorado residents gain right to question automated decisions on jobs, loans and housing",
+   "id": "story-2027-01-01-pm-colorado-automated-decisions",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "tesla optimus gen 3 soccer video",
+   "headline": "Tesla’s humanoid robots trade soccer goals and carry a couch in widely viewed clips",
+   "id": "story-2027-01-01-pm-tesla-humanoids-football",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "nashville i65 small dog rescue facebook",
+   "headline": "Nashville motorists stop traffic to save a small dog running on the interstate",
+   "id": "story-2027-01-01-pm-nashville-interstate-puppy",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "pawnee oklahoma police students prank war",
+   "headline": "Friendly prank war between Oklahoma police and students spreads to Wyoming",
+   "id": "story-2027-01-01-pm-pawnee-prank-rivalry",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "viral",
+   "topic": "bhopal santosh patel arvind prajapati wedding reunion",
+   "headline": "Police officer recognizes long-lost childhood friend performing at a wedding",
+   "id": "story-2027-01-01-pm-bhopal-wedding-reunion",
+   "returning": false
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "evening",
+   "section": "oilers",
+   "topic": "edmonton oilers at detroit red wings",
+   "headline": "Edmonton Oilers at Detroit Red Wings",
+   "id": "story-2027-01-01-pm-oilers-next",
    "returning": false
   }
  ]

@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2027-01-01T06:19-06:00",
+ "updated": "2027-01-01T16:20-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1322,6 +1322,14 @@
    "first_used": "2027-01-01",
    "editions": [
     "2027-01-01-morning"
+   ]
+  },
+  {
+   "text": "How do you catch a squirrel? Climb a tree and act like a nut.",
+   "normalized": "how do you catch a squirrel climb a tree and act like a nut",
+   "first_used": "2027-01-01",
+   "editions": [
+    "2027-01-01-evening"
    ]
   }
  ],
@@ -2843,6 +2851,15 @@
    "first_used": "2027-01-01",
    "editions": [
     "2027-01-01-morning"
+   ]
+  },
+  {
+   "text": "Fighting faults isn’t easy, as I know; and a cheery word kind of gives a lift.",
+   "attribution": "Louisa May Alcott, Little Women (1868), spoken by Jo March; text verified against the Project Gutenberg edition",
+   "normalized": "fighting faults isnt easy as i know and a cheery word kind of gives a lift",
+   "first_used": "2027-01-01",
+   "editions": [
+    "2027-01-01-evening"
    ]
   }
  ]
