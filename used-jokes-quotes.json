@@ -1,6 +1,6 @@
 {
  "_rules": "Ledger of every Joke of the day and Quote of the day ever published on Jaryd's News. Before choosing a new joke or quote, compare its normalized text (lowercase, curly/straight quotes removed, punctuation -> space, collapsed whitespace, leading and/but/so dropped) against every 'normalized' entry and 'variants' here; reject exact matches, near-duplicates (difflib ratio >= 0.85) or containment. Same punchline/premise in different words also counts as a repeat. After publishing, append the new entries (or the new edition id to 'editions') and commit with the edition.",
- "updated": "2027-01-01T16:20-06:00",
+ "updated": "2027-01-02T06:21-06:00",
  "jokes": [
   {
    "text": "What happened when the lion ate the comedian? He felt funny.",
@@ -1330,6 +1330,14 @@
    "first_used": "2027-01-01",
    "editions": [
     "2027-01-01-evening"
+   ]
+  },
+  {
+   "text": "What do you call a train carrying bubblegum? A chew-chew train.",
+   "normalized": "what do you call a train carrying bubblegum a chew chew train",
+   "first_used": "2027-01-02",
+   "editions": [
+    "2027-01-02-morning"
    ]
   }
  ],
@@ -2860,6 +2868,15 @@
    "first_used": "2027-01-01",
    "editions": [
     "2027-01-01-evening"
+   ]
+  },
+  {
+   "text": "The world looks like something God had just imagined for His own pleasure, doesn’t it?",
+   "attribution": "L. M. Montgomery, Anne of Green Gables (1908), spoken by Anne; text verified against the Project Gutenberg edition",
+   "normalized": "the world looks like something god had just imagined for his own pleasure doesnt it",
+   "first_used": "2027-01-02",
+   "editions": [
+    "2027-01-02-morning"
    ]
   }
  ]

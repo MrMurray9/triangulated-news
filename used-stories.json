@@ -1,6 +1,6 @@
 {
  "_rules": "Topic ledger: one entry per story/item per edition. Before building, compare candidate topics against the last 4 editions here; a repeated topic must carry a real verified update (new headline leading with it plus a What changed paragraph) and sit below new stories in its section. The same topic may not lead a section more than 2 editions in a row. Append every edition's entries after publishing.",
- "updated": "2027-01-01T16:20-06:00",
+ "updated": "2027-01-02T06:21-06:00",
  "stories": [
   {
    "date": "2026-10-18",
@@ -19199,6 +19199,186 @@
    "topic": "edmonton oilers at detroit red wings",
    "headline": "Edmonton Oilers at Detroit Red Wings",
    "id": "story-2027-01-01-pm-oilers-next",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "danielle smith 2027 election year priorities new year statement",
+   "headline": "Smith puts energy exports and health care at the top of her 2027 agenda",
+   "id": "story-2027-01-02-am-smith-election-year-priorities",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "calgary transit fares utilities fees increase 2027",
+   "headline": "Calgary transit riders and homeowners start paying higher city fees",
+   "id": "story-2027-01-02-am-calgary-fares-utility-fees",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "alberta",
+   "topic": "alberta regulated online gambling november revenue decline",
+   "headline": "Alberta’s online gambling market records its first monthly revenue dip",
+   "id": "story-2027-01-02-am-igaming-november-revenue",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "royal ottawa metal detectors nurse killing",
+   "headline": "Royal Ottawa adds metal detectors after nurse is killed on duty",
+   "id": "story-2027-01-02-am-royal-ottawa-security",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "manitoba workers compensation board cyberattack personal information",
+   "headline": "Manitoba workers’ compensation board confirms attackers leaked personal information",
+   "id": "story-2027-01-02-am-manitoba-workers-compensation-leak",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "canada",
+   "topic": "canada new years day polar bear plunges 2027",
+   "headline": "Thousands of Canadians greet 2027 with a jump into icy water",
+   "id": "story-2027-01-02-am-polar-plunges",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "us israel resume strikes iran january 2027 retaliation",
+   "headline": "Iran strikes back across the region after U.S. and Israel resume attacks",
+   "id": "story-2027-01-02-am-us-israel-iran-strikes-retaliation",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "jetblue fort lauderdale nose gear emergency landing",
+   "headline": "Five people hospitalized after JetBlue plane lands with nose gear up in Florida",
+   "id": "story-2027-01-02-am-jetblue-fort-lauderdale-nose-gear",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "washington east potomac park trump golf course approval",
+   "headline": "Federal planning panel approves Trump’s overhaul of Washington golf course",
+   "id": "story-2027-01-02-am-east-potomac-golf-approval",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "world",
+   "topic": "ukraine russia new year ceasefire ends january 2027",
+   "headline": "Missile alerts sound across Ukraine as New Year truce with Russia ends",
+   "id": "story-2027-01-02-am-ukraine-russia-new-year-truce-ends",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "business",
+   "topic": "airlines suspend middle east flights january 2027 iran",
+   "headline": "Airlines suspend Middle East flights as airspace closures disrupt travel",
+   "id": "story-2027-01-02-am-middle-east-airline-suspensions",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "business",
+   "topic": "china 2027 electric vehicle purchase subsidies",
+   "headline": "China restores electric vehicle rebates for 2027 and drops support for gas cars",
+   "id": "story-2027-01-02-am-china-ev-buyer-rebates",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "science",
+   "topic": "stockholm university new year resolutions year long study",
+   "headline": "Many people stick with New Year’s resolutions for a full year, Swedish study finds",
+   "id": "story-2027-01-02-am-swedish-new-year-resolutions-study",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "science",
+   "topic": "mcmaster zika mice sex differences man flu",
+   "headline": "A mouse study offers a clue to why two patients react differently to the same virus",
+   "id": "story-2027-01-02-am-mcmaster-sex-differences-viral-infection",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "anthropic claude sift chat titles location data",
+   "headline": "Anthropic apologizes for sending Claude chat titles to fraud-prevention firm",
+   "id": "story-2027-01-02-am-claude-sift-chat-titles",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "ai",
+   "topic": "california ab 1609 human customer service chatbots",
+   "headline": "Californians can now ask large companies to put a human on customer service",
+   "id": "story-2027-01-02-am-california-human-customer-service",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "mamdani adopts lovey dovey shelter cats gracie mansion",
+   "headline": "New York mayor who got allergy shots introduces two shelter cats",
+   "id": "story-2027-01-02-am-mamdani-shelter-cats",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "singapore takagi ramen night staff teenager",
+   "headline": "Singapore ramen shop’s night crew quietly looked after a teenager seeking shelter",
+   "id": "story-2027-01-02-am-takagi-ramen-night-crew",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "viral",
+   "topic": "texas beaumont women wrong house doorbell video",
+   "headline": "Three visitors walk into the wrong Texas house, then return to apologize to the camera",
+   "id": "story-2027-01-02-am-texas-wrong-house-doorbell",
+   "returning": false
+  },
+  {
+   "date": "2027-01-02",
+   "edition": "morning",
+   "section": "oilers",
+   "topic": "edmonton oilers at detroit red wings",
+   "headline": "Edmonton Oilers at Detroit Red Wings",
+   "id": "story-2027-01-02-am-oilers-next",
    "returning": false
   }
  ]
